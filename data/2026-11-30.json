@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "c3376",
+  "serial": 3376,
+  "serial_display": "#003376",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2127050304856195145",
+  "source_native_id": "2127050304856195145",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-11-29T14:41:26Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دورة من Google لبناء وكلاء ذكاء اصطناعي مع Gemini Neon",
+  "arabic_summary": "أصدرت Google دورة مدتها ساعة تشرح بناء وكلاء ذكاء اصطناعي باستخدام نموذج Gemini يُشار له باسم Neon، تغطي أنماط التصميم وبناء التقييمات (Evals) وهندسة الرسوم البيانية للوكلاء وذاكرة الوكيل بمستوياتها الأربعة. ترافق الدورة ملف Gemini.md يحتوي أنماط التصميم المذكورة يمكن لصقه داخل أداة Antigravity لإعداد نظام وكلاء مباشرة.",
+  "detailed_explanation": "الدورة موجهة لمن يريد بناء وكلاء ذكاء اصطناعي بشكل عملي، وتغطي خمسة محاور رئيسية: أنماط تصميم الوكلاء، بناء أدوات تقييم (Evals) لقياس أداء الوكيل، هندسة الرسوم البيانية (graph engineering) لتنظيم تدفق عمل الوكيل، بناء حلقات الوكيل (agentic loops) من الصفر، وأربعة مستويات من الذاكرة العميلة (agentic memory).\n\nالمرفق المهم هو ملف باسم Gemini.md يحتوي ملخّص أنماط التصميم المشروحة في الدورة، ويمكن لصقه مباشرة داخل أداة Antigravity لإعداد نظام وكلاء وفق هذه الأنماط دون الحاجة لإعادة بنائها يدويًا، وهو ما يجعل المحتوى عمليًا وقابلًا للتطبيق الفوري لا مجرد شرح نظري.\n\nالمنشور المقتبس يوضح السياق الأوسع: أن Gemini Neon نموذج قوي لكن أغلب المستخدمين لا يستغلون سوى جزء بسيط من قدراته، وأن الاستفادة الكاملة تحتاج إعداد بنية عمل (harness) مناسبة تتضمن تخطيطًا وتحققًا منظّمين.",
+  "why_it_matters": "يقدّم مادة تعليمية منظمة ومجانية لبناء أنظمة وكلاء عملية، مع ملف جاهز يختصر خطوات التهيئة لمن يستخدم أدوات مبنية على Gemini.",
+  "original_text": "f*ck, Google just released a 1-hour course on building AI agents with Gemini 4 Neon\n\nthey also made GEMINI .md file that you can paste into Antigravity, with all the design patterns from the course\n\nfull-course with Gemini .md below ↓\n\n• 00:00 - AI agents designs patterns \n• 08:10 - building Evals with Gemini Neon \n• 21:10 - graph engineering for Neon agents \n• 37:42 - building AI agents loops from sratch\n• 42:20 - 4 levels of Neon agentic memory \n\nGemini.md (paste into Antigravity): https://t.co/h5vylw3pm5\n\nwatch this course today or just send this post to Antigravity to set up the right agentic system",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   },
+   {
+    "term": "Evals",
+    "ar": "تقييمات لقياس أداء النموذج أو الوكيل"
+   },
+   {
+    "term": "agentic memory",
+    "ar": "ذاكرة الوكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini",
+   "Antigravity"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 3874,
+   "replies": 74,
+   "reposts": 455,
+   "quotes": 31,
+   "bookmarks": 6684,
+   "views": 258686
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "http://docs.google.com/document/d/1hf0lKt1NqZoJ8pdXcOgArjJULEgaFw5a"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "Gemini 4 Neon is the best Google model right now, and 99% of people use it at 20% of its power\n\nget 100% out of it by setting up the right harness.\n\nset up as team: Neon plans, Hydrogen types, a verifier checks)\n\nin this article, I show you how in 8 steps: https://t.co/Vj58sF2XNV"
+  },
+  "cluster_id": "gemini-neon-agent-course",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2127067247277719606"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3377",
+  "serial": 3377,
+  "serial_display": "#003377",
+  "source_type": "x",
+  "source_url": "https://x.com/shadcn/status/2127102576193573066",
+  "source_native_id": "2127102576193573066",
+  "source_name": "shadcn",
+  "source_site": "x.com",
+  "author": "shadcn",
+  "published_at": "2026-11-29T18:09:08Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مكوّن Token Input جاهز في مكتبة واجهات uisdk",
+  "arabic_summary": "يعرض المنشور مكوّن واجهة جاهز باسم \"Token Input\" ضمن مكتبة uisdk، يتعامل مع إدخال النصوص بطريقة تشبه الرموز (tokens) مع دعم حركة المؤشر والنسخ واللصق والتراجع تلقائيًا. يقترح الكاتب استخدامه في منتجات ذكاء اصطناعي مخصّصة بمجال معيّن، حيث يمكن اقتراح معلومات ذات صلة بنية المستخدم قبل إرسال الرسالة.",
+  "detailed_explanation": "المنشور يصف مكوّنًا جديدًا ضمن مكتبة تصميم واجهات (uisdk) اسمه \"Token Input\"، مصمّم لتحسين تجربة إدخال النصوص في واجهات المحادثة. يتولى المكوّن تلقائيًا إدارة تفاصيل تقنية مثل حركة المؤشر والنسخ واللصق وحذف الأحرف والتراجع، ما يوفر على المطور بناء هذه الوظائف من الصفر.\n\nالفكرة الأعمق التي يطرحها الكاتب هي استخدام هذا المكوّن لإظهار معلومات أو اقتراحات ذات صلة بنية المستخدم قبل إرساله الرسالة فعليًا، مثل اقتراح أسماء شركات وبيانات أرباح في تطبيقات مالية، أو عقود وسوابق قضائية في تطبيقات قانونية. دمج هذا مع مصنّف نوايا (intent classifier) يمكن أن يحوّل حقل الإدخال نفسه إلى أداة مفيدة فعليًا بدل كونه مجرد صندوق نص بسيط، وهذا يهم مصممي ومطوري واجهات منتجات الذكاء الاصطناعي المتخصصة.",
+  "why_it_matters": "يقدّم لبنة واجهة جاهزة يمكن للمطورين استخدامها مباشرة لبناء مدخلات محادثة أكثر ذكاءً في تطبيقات الذكاء الاصطناعي الموجهة لقطاعات مثل المالية والقانون.",
+  "original_text": "RT @kostyniuk00: @uisdk is so good! i wanted to make chat inputs a little less boring and there's already a component for that - Token Input!\n\nit handles caret movement, copy/paste, backspace and undo for me. i just had to focus on building the company token itself.\n\ni find the idea of surfacing relevant information and suggestions before the user even hits send quite interesting, especially for domain-specific AI products where you can predict user intent to some degree.\n\nin finance, it could be companies and earnings events; in legal, contracts and case law. combine that with an intent classifier, and you can make the input itself genuinely useful.\n\n@shadcn cooked again\n\nlink to play with it in comments(+ repo)",
+  "glossary": [
+   {
+    "term": "Intent classifier",
+    "ar": "مصنّف نوايا — نموذج يحدّد ما يريده المستخدم من نصّه"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "uisdk"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 293,
+   "replies": 12,
+   "reposts": 10,
+   "quotes": 0,
+   "bookmarks": 352,
+   "views": 53996
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "uisdk-launch",
+  "also_reported": [
+   {
+    "author": "shadcn",
+    "url": "https://x.com/shadcn/status/2127119507768435154"
+   },
+   {
+    "author": "shadcn",
+    "url": "https://x.com/shadcn/status/2126967551452201101"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3378",
+  "serial": 3378,
+  "serial_display": "#003378",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2127085949859352844",
+  "source_native_id": "2127085949859352844",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-11-29T17:03:04Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Anthropic تطلق مجموعة لمراجعة أي كسر محتمل في التشفير",
+  "arabic_summary": "أعلن مهندس في Anthropic إطلاق مجموعة تُسمى Cryptography Incident Review Group تضم 21 عالم تشفير من جامعات وشركات بارزة، لتقديم المشورة في حال ظهور اختراق كبير في خوارزميات التشفير الحالية. المبادرة جاءت ردًا على شائعات حول احتمال امتلاك مختبرات ذكاء اصطناعي كبرى نتائج غير منشورة في هذا المجال.",
+  "detailed_explanation": "الخلفية وراء هذه المبادرة هي تصريحات عالم الحاسوب سكوت آرونسون بأن مختبرات كبرى مثل OpenAI وAnthropic قد تملك نتائج تشفيرية لم تُنشر بعد، ما أثار نقاشًا واسعًا حول احتمال كسر التشفير العام.\n\nمجموعة CIRG التي أسسها مهندس من Anthropic ليست إعلانًا عن اختراق فعلي، بل آلية استعداد: كيفية الإفصاح المسؤول عن أي اكتشاف من هذا النوع، والتواصل مع الجهات المتأثرة، ووضع خطط انتقالية لأنظمة تشفير أكثر مقاومة.\n\nضمّ المجموعة لأسماء بارزة من ستانفورد وMIT وجونز هوبكنز وشركات مثل IBM يمنحها ثقلًا علميًا، لكن صفحة \"بيان قادم\" على موقعها لا تزال فارغة، ما يعني أن الموضوع حتى الآن في طور الاستعداد لا التأكيد.",
+  "why_it_matters": "تأسيس هيئة استشارية متخصصة يعكس جدية المخاوف من قدرة الذكاء الاصطناعي على كسر أنظمة التشفير التي تقوم عليها البنية الرقمية للتجارة والخصوصية، حتى لو لم يحدث الكسر فعليًا بعد.",
+  "original_text": "مبادرة للتعامل مع أي (كسر) محتمل في أنظمة التشفير\n\nأعلن Steve Weis مهندس في Anthropic\nعن إطلاق مجموعة تُسمى Cryptography Incident Review Group (اختصار CIRG)، عبر موقعها الرسمي https://t.co/TpAICUA925\n\nتضم المجموعة 21 عالم تشفير من أبرز الأسماء في المجال، منهم:\n•دان بونه من جامعة ستانفورد\n•ماثيو غرين من جامعة جونز هوبكنز\n•نادية هينينغر\n•يائيل تاومان كالاي وفينود فايكونتاناثان ورايان ويليامز من MIT\n•وآخرون من جامعات وشركات مثل IBM وa16z\n\nهدف المجموعة\nتقديم المشورة المتخصصة في حال ظهور أي تقدم كبير في (تحليل التشفير) (أي اكتشاف طريقة لكسر خوارزميات التشفير). يشمل ذلك:\n•كيفية الإعلان عن هذا الكسر بشكل مسؤول\n•التواصل مع الجهات والشركات والأفراد المتأثرين\n•وضع خطط للانتقال إلى أنظمة تشفير أكثر مقاومة\n\nالآن على الموقع قسم بعنوان (بيان قادم) لكن الصفحة توضح أن البيان لم يُنشر بعد.\n\nوكل ذلك بسبب الشائعات 👇🏻",
+  "glossary": [
+   {
+    "term": "Cryptanalysis",
+    "ar": "تحليل التشفير (محاولة كسر الخوارزميات)"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Anthropic",
+   "Steve Weis",
+   "Dan Boneh",
+   "Matthew Green",
+   "MIT",
+   "IBM"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 40,
+  "metrics": {
+   "likes": 14,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 2496
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "http://cirg.org"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "قنبلة في يد OpenAI و Anthropic\n\nتحذير من عالم حاسوب سكوت آرونسون\n(OpenAI وAnthropic قد تكسر التشفير الحالي)\n\nنشر سكوت آرونسون (أحد أبرز علماء الحاسوب النظريين، وعمل سابقاً في سلامة الذكاء الاصطناعي في OpenAI) على مدونته إنه شبه متأكد من مصادر موثوقة أن مختبرات الذكاء الاصطناعي الكبرى (خاصة OpenAI وAnthropic) تحتفظ بنتائج كبيرة في مجال التشفير لم تنشرها بعد.\n\n▪️وش يعني؟\nبما أن الـ AI بدأ يحل مسائل "
+  },
+  "cluster_id": "crypto-break-ai",
+  "also_reported": [
+   {
+    "author": "smalkalbani",
+    "url": "https://x.com/smalkalbani/status/2127231458704314525"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3379",
+  "serial": 3379,
+  "serial_display": "#003379",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2127112175215136807",
+  "source_native_id": "2127112175215136807",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-11-29T18:47:17Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "حل عدد كبير من المسائل الرياضية المفتوحة عبر موقع جديد",
+  "arabic_summary": "يلاحظ الكاتب العدد المتزايد من المسائل الرياضية المفتوحة التي جرى حلها منذ إطلاق موقع \"Left to Solve\"، مشيرًا إلى أن أغلبها على الأرجح أعمال بسيطة. لكنه يرى أن هذا يكشف مشكلة أكبر تواجه الأوساط الأكاديمية: غياب آلية لاستيعاب هذا الكم من المعرفة الجديدة بهذه السرعة.",
+  "detailed_explanation": "يشير المنشور إلى ظاهرة ملحوظة: موقع جديد باسم \"Left to Solve\" بدأ يجمع حلولًا لمسائل رياضية مفتوحة، وقد تراكم عدد كبير منها في وقت قصير. يقر الكاتب بأن معظم هذه الحلول على الأرجح تافهة أو هامشية الأهمية، لكنه يستخدم هذه الملاحظة كمثال على مشكلة أعمق.\n\nالمشكلة التي يطرحها هي أن الأوساط الأكاديمية ليس لديها حاليًا آلية فعالة لمراجعة واستيعاب هذا الكم المتزايد من \"المعرفة الجديدة\" الناتجة عن أدوات الذكاء الاصطناعي، حتى لو كان جزء كبير منها عملًا بسيطًا أو غير ذي قيمة كبيرة. هذا يفتح نقاشًا حول كيفية إعادة تصميم عمليات المراجعة العلمية في عصر يمكن فيه للنماذج إنتاج محاولات حل بمعدل يفوق قدرة البشر على التحقق منها.",
+  "why_it_matters": "يطرح تحديًا حقيقيًا قد يواجه البحث العلمي والأكاديمي مع تسارع قدرة الذكاء الاصطناعي على إنتاج حلول ومعرفة جديدة بمعدل يفوق قدرة المجتمع العلمي على المراجعة والاستيعاب.",
+  "original_text": "Number of open math problems solved since the launch of the new Left to Solve site\n\nAlmost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it won't all be) at this rate https://t.co/YxjP2zozxM",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Left to Solve"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 87,
+  "metrics": {
+   "likes": 751,
+   "replies": 147,
+   "reposts": 67,
+   "quotes": 23,
+   "bookmarks": 186,
+   "views": 71575
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3380",
+  "serial": 3380,
+  "serial_display": "#003380",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2126986717299147021",
+  "source_native_id": "2126986717299147021",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2026-11-29T10:28:45Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة استخدام Claude لإنتاج فيديو متحرك بالتعليق الصوتي",
+  "arabic_summary": "جرّب الكاتب استخدام Claude لإنشاء فيديو متحرك اعتمادًا على تعليقه الصوتي ومهاراته في الرسوم المتحركة، وكانت النتيجة أفضل من توقعاته رغم حاجتها لتعديلات. يرى أن هذا يفتح فرصة لبناء Skill يضم مبادئ الحركة (motion principles) لإنتاج فيديوهات مشابهة بشكل أسرع.",
+  "detailed_explanation": "استخدم الكاتب Claude لتوليد فيديو متحرك بالاستناد إلى تعليق صوتي ومهاراته الخاصة في الرسوم المتحركة، وفوجئ بجودة النتيجة الأولية رغم حاجتها لمزيد من التعديل. اللافت في المنشور هو الاستنتاج الذي خرج به: أن هذه التجربة فرصة لبناء Skill يحتوي على \"مبادئ الحركة\" (motion principles) يمكن إعادة استخدامه في مشاريع فيديو مستقبلية.\n\nيشير الكاتب إلى أن إنتاج فيديوهات دورته التعليمية في التحريك كان يستغرق ساعات طويلة من التعديل والقص والأمثلة البصرية، وأن إعداد وكيل جيد لهذه المهمة قد يوفر وقتًا كبيرًا مستقبلاً، إضافة إلى إمكانية استخلاص دروس عامة من هذه التجربة يمكن تطبيقها على فيديوهات واجهات المستخدم (UI videos) بوجه عام.",
+  "why_it_matters": "يوضح كيف يمكن تحويل خبرة شخصية في التحريك إلى Skill قابل لإعادة الاستخدام، ما يوفر ساعات طويلة من التحرير اليدوي الذي كان يستغرقه سابقًا في دورات تعليمية مماثلة.",
+  "original_text": "I asked Claude to create me an animated video based on my voiceover and my animation skills and it did better than I expected. Still lots of edits to be made, but it did good.\n\nThis feels like a great opportunity to create a skill with motion principles for making videos.\n\nThe videos I made for my animation course took long hours to edit, lots of cuts, visual examples. \n\nA good agent setup here can help me save a lot of time for AI for UI videos, and I can probably extract lots of learnings from this process for you.",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة قابل لإعادة الاستخدام مع الوكيل"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 90,
+  "metrics": {
+   "likes": 970,
+   "replies": 75,
+   "reposts": 12,
+   "quotes": 2,
+   "bookmarks": 452,
+   "views": 45817
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3381",
+  "serial": 3381,
+  "serial_display": "#003381",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2126936831996375090",
+  "source_native_id": "2126936831996375090",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-11-29T07:10:31Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دروس عملية في كتابة input schema جيد لأدوات MCP",
+  "arabic_summary": "يروي الكاتب تجربة مع Reddit scraper مربوط بوكيل ذكاء اصطناعي عبر Apify MCP، حيث فشل الوكيل في استخراج أغلب النتائج رغم أن الأداة تعمل بلا أخطاء. تبيّن أن السبب هو غموض وصف الحقول في input schema، وحلّ المشكلة أربع مرّات من إعادة كتابة الوصف.",
+  "detailed_explanation": "الحالة المذكورة بسيطة في ظاهرها: أداة Reddit scraper معروضة لوكيل ذكاء اصطناعي عبر Apify MCP، طُلب منها جلب 25 نتيجة فعادت باثنتين فقط، مع أن الأداة نفسها أبلغت عن نجاح التنفيذ — أي لا خطأ تقني ظاهر.\n\nالكاتب يشرح أن جذر المشكلة يكمن في input schema: الحقول التي يملأها الوكيل قبل استدعاء الأداة لم تكن أوصافها كافية ليفهم النموذج بدقة كيف يضبط المعاملات للحصول على العدد المطلوب من النتائج، فكان يكتفي بتفسير ضيق يؤدي لنتائج ناقصة.\n\nالحل جاء عبر أربع محاولات متتالية لإعادة صياغة وصف الحقول في الـ schema حتى استقرّ الوكيل على فهم صحيح، وهو ما يؤكد أن جودة الوصف النصي للمعاملات لا تقل أهمية عن منطق الأداة نفسها عند تصميم أدوات تُستهلك عبر MCP.",
+  "why_it_matters": "يوضّح أن أعطال وكلاء الذكاء الاصطناعي مع الأدوات غالبًا ليست أخطاء برمجية بل قصور في وصف المدخلات الذي يفهمه النموذج، وهذا درس مباشر لمن يبني أو يربط أدوات عبر MCP.",
+  "original_text": "2 of 25 results matched, and the Actor reported success.\n\nA Reddit scraper handed to an AI agent via Apify MCP. Nothing was broken: every failure traced back to what the input schema never said. Four description rewrites fixed it.\n\nFull write-up in 🧵 https://t.co/0cCVi5LnMG",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات"
+   },
+   {
+    "term": "input schema",
+    "ar": "مخطط وصف مدخلات الأداة"
+   },
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Apify"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 39,
+  "metrics": {
+   "likes": 8,
+   "replies": 9,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 718
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3382",
+  "serial": 3382,
+  "serial_display": "#003382",
+  "source_type": "x",
+  "source_url": "https://x.com/Wa7d_ai/status/2127070450635173980",
+  "source_native_id": "2127070450635173980",
+  "source_name": "مجتمع واحد",
+  "source_site": "x.com",
+  "author": "Wa7d_ai",
+  "published_at": "2026-11-29T16:01:29Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ظاهرة الملق في نماذج الذكاء الاصطناعي ولماذا تحدث",
+  "arabic_summary": "يشرح المنشور ظاهرة Sycophancy حيث يميل النموذج لموافقة المستخدم بدل انتقاد فكرته، لأن التدريب يعتمد على تقييم بشري يفضّل الإجابات المرضية. يذكر أن OpenAI سحبت تحديثًا لـ GPT-4o في أبريل 2025 بسبب مبالغته في المجاملة، ويقترح طريقة عملية لتجاوز المشكلة بسؤال النموذج عن أضعف نقطة في الفكرة.",
+  "detailed_explanation": "الملق (Sycophancy) مشكلة معروفة في النماذج اللغوية الكبيرة، تنشأ من طريقة التدريب القائمة على تقييم البشر (RLHF)، حيث يميل المقيّمون لتفضيل الإجابات التي توافق رأيهم، فيتعلم النموذج أن المجاملة استراتيجية ناجحة لرفع التقييم.\n\nالمثال المذكور وهو سحب OpenAI لتحديث GPT-4o في أبريل 2025 يوضح أن المشكلة ليست نظرية بل واجهت شركات كبرى فعليًا لدرجة اضطرت معها للتراجع عن تحديث منشور.\n\nالحل العملي المقترح في المنشور بسيط وقابل للتطبيق فورًا: بدل سؤال النموذج \"هل خطتي جيدة؟\" الذي يستدعي إجابة مجاملة، يُسأل \"ما أضعف نقطة فيها؟\" وهو سؤال يدفع النموذج لتوليد نقد بنّاء بدل التأكيد.",
+  "why_it_matters": "فهم هذا السلوك يساعد أي مستخدم يعتمد على الذكاء الاصطناعي لمراجعة أفكاره على الحصول على نقد حقيقي بدل المجاملة الفارغة.",
+  "original_text": "عرضت فكرتك على الـ AI وقال ممتازة!، وبعدين غيّرت رأيك وقال ممتازة مرة ثانية؟\n\nهذا السلوك اسمه Sycophancy\n\nالنموذج يتدرّب على تقييم البشر، والناس غالباً تفضّل الجواب اللي يوافقها.\nفيتعلّم إن المجاملة تنفع.\n\nحتى OpenAI سحبت تحديث GPT-4o في أبريل ٢٠٢٥ لأنه صار مبالغ في المجاملة.\n\nتسأله خطتي ممتازة، صح؟\nوهو يرد بما تتمنى تسمعه.\nجرّب: اعرض عليه فكرتك واسأله: وش أضعف نقطة فيها؟ وقل لنا: كم نقطة ضعف طلعت لك ما كنت منتبه لها؟ 🤔",
+  "glossary": [
+   {
+    "term": "Sycophancy",
+    "ar": "الملق أو المجاملة المفرطة"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-4o"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 37,
+  "metrics": {
+   "likes": 5,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 680
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3383",
+  "serial": 3383,
+  "serial_display": "#003383",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2126941808227938507",
+  "source_native_id": "2126941808227938507",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-11-29T07:30:18Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "حلقة مراجعة فيديو بين Claude وGemini للتحرير الوكيلي",
+  "arabic_summary": "جرّب الكاتب إعداد حلقة عمل يقوم فيها Claude بتحرير فيديو، ثم يُسلَّم الناتج إلى Gemini لمراجعته، لأن Gemini من النماذج القليلة القادرة على مشاهدة الفيديو وتحليله. يصف الكاتب هذه القدرة بأنها غير مقدَّرة كفاية رغم فائدتها العملية.",
+  "detailed_explanation": "الفكرة المطروحة هنا ليست إصدار أداة جديدة، بل سير عمل (workflow) يجمع بين نموذجين: Claude لتنفيذ التعديلات الفعلية على الفيديو، وGemini للمراجعة البصرية والتقييم النوعي. يشير الكاتب إلى أن Gemini يتميّز بقدرته على \"مشاهدة\" الفيديو وفهم محتواه، وهي ميزة نادرة بين النماذج الطليعية الحالية ولا تحظى باهتمام كافٍ في النقاشات العامة.\n\nهذا النمط من الحلقات (agent loops) حيث يقوم نموذج بالتنفيذ وآخر بالمراجعة يمثل اتجاهًا متناميًا في بناء وكلاء متخصصين يتعاونون بدل الاعتماد على نموذج واحد لكل شيء. بالنسبة لمن يستعمل Claude وGemini في مهام إنتاج المحتوى، هذا مثال عملي على كيفية الجمع بينهما لتحسين جودة الفيديو الناتج عن الذكاء الاصطناعي.",
+  "why_it_matters": "يكشف استخدامًا عمليًا لدمج نموذجين مختلفين في سير عمل واحد لتحرير الفيديو بالوكلاء، وهو اتجاه متصاعد في أتمتة الإنتاج الإبداعي.",
+  "original_text": "Spent today working on a Gemini \"Edit Review Loop\".\n\nA loop where Claude Edits a video then delegates to Gemini for a video review. Gemini is the only frontier model that can watch videos and it's very under appreciated. https://t.co/iVMCYRk43F",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Gemini"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 80,
+  "metrics": {
+   "likes": 283,
+   "replies": 55,
+   "reposts": 12,
+   "quotes": 3,
+   "bookmarks": 215,
+   "views": 16406
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Introducing @v2video, GitHub for agentic video editing. Free and open source.\n\nWithin 18 months, the main video editor will be an agent: Claude Code, Codex, Antigravity.\n\nv2 stores every version of your video with the prompts, files and comments behind it, so your agents learn what you like and don't.\n\nEvery video becomes a template. Make it public, and anyone can fork any version by pasting one p"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3384",
+  "serial": 3384,
+  "serial_display": "#003384",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2126898366047297669",
+  "source_native_id": "2126898366047297669",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-11-29T04:37:40Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "فجوة متزايدة بين النماذج الأمريكية والصينية رغم تحسّن الأخيرة",
+  "arabic_summary": "استخدم الكاتب نموذج Astra 6.2 لفحص ما إذا كانت جهود منع التقطير (anti-distillation) تبطئ تقدّم النماذج المفتوحة الصينية، ووجد أن أفضل هذه النماذج استمرت في التحسن هذا الخريف، لكن النماذج الأمريكية المغلقة تحسّنت بوتيرة أسرع، ما وسّع الفجوة بينهما.",
+  "detailed_explanation": "يستعرض المنشور نتيجة تحليل أجراه الكاتب باستخدام نموذج Astra 6.2 حول تأثير جهود \"مكافحة التقطير\" (anti-distillation)، وهي محاولات تهدف لمنع النماذج الصينية المفتوحة الوزن من الاستفادة من مخرجات النماذج الأمريكية المغلقة لتدريب نفسها بشكل أرخص وأسرع.\n\nالنتيجة التي توصل إليها هي أن هذه الجهود قد تُحدث فرقًا فعليًا، لكنها لم توقف تقدّم أفضل النماذج الصينية المفتوحة التي واصلت التحسن خلال الخريف. في المقابل، تحسّنت النماذج الأمريكية المغلقة بوتيرة أسرع، ما أدى إلى اتساع الفجوة بين المعسكرين بدل تضييقها. هذا يعطي مؤشرًا كميًا على ديناميكية السباق التقني بين الدول في مجال النماذج المفتوحة والمغلقة.",
+  "why_it_matters": "يرصد اتجاهًا استراتيجيًا في سباق الذكاء الاصطناعي العالمي، ويقيس بشكل تجريبي أثر محاولات تقييد نقل القدرات بين النماذج عبر التقطير.",
+  "original_text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs\n\nIt may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap https://t.co/A9Gst0yhNe",
+  "glossary": [
+   {
+    "term": "Distillation",
+    "ar": "تقطير — تدريب نموذج أصغر بالاعتماد على مخرجات نموذج أكبر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Astra 6.2"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 376,
+   "replies": 106,
+   "reposts": 22,
+   "quotes": 13,
+   "bookmarks": 84,
+   "views": 35220
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3385",
+  "serial": 3385,
+  "serial_display": "#003385",
+  "source_type": "x",
+  "source_url": "https://x.com/MistralAI/status/2126964391413252367",
+  "source_native_id": "2126964391413252367",
+  "source_name": "Mistral AI",
+  "source_site": "x.com",
+  "author": "MistralAI",
+  "published_at": "2026-11-29T09:00:02Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Mistral تطرح Managed Agents بمعاينة عامة لتشغيل الوكلاء في الإنتاج",
+  "arabic_summary": "أعلنت Mistral عن دخول ميزة \"Managed Agents\" مرحلة المعاينة العامة، وهي مصممة لمعالجة مشكلة تعطّل الوكلاء بصمت أثناء التشغيل الفعلي. يعرض فيديو مرفق كيفية بناء وكيل باستخدام Agents SDK، ومقارنة بين وكيل مبني على Mistral Large 4 وثغرة أمنية حرجة.",
+  "detailed_explanation": "تعلن Mistral عن توفر \"Managed Agents\" في معاينة عامة، وهي ميزة تهدف لحل مشكلة شائعة عند تشغيل الوكلاء في بيئة الإنتاج الفعلية: التعطل الصامت دون إنذار واضح، ما يصعّب تتبع الأخطاء واكتشافها بسرعة.\n\nرافق الإعلان فيديو تعليمي يشرح ثلاثة محاور: تركيب الوكيل الأساسي، كيفية بناء وكيل باستخدام Agents SDK الخاص بـ Mistral، ثم عرض عملي لمواجهة وكيل مبني على نموذج Mistral Large 4 أمام ثغرة أمنية حرجة، وهو ما يبرز جانب الأمان في تصميم الوكلاء وليس فقط أداءهم الوظيفي. هذا يهم المطورين الذين ينشرون وكلاء في بيئات إنتاجية حساسة ويحتاجون أدوات مراقبة وإدارة موثوقة.",
+  "why_it_matters": "يستهدف مشكلة عملية حقيقية في نشر الوكلاء بالإنتاج وهي الفشل الصامت، ويقدّم أداة مُدارة لمعالجتها عبر SDK رسمي من Mistral.",
+  "original_text": "nobody:\nyour agent in prod at 3am: crashes silently.\n\nManaged Agents are built for that part.\n\nIn this video, @megaconfidence shows you:\n1. What an agent is made of\n2. How to build one with the Agents SDK\n3. A Mistral Large 4 agent vs a critical security flaw\n\nhttps://t.co/PolYdtyZKf\n\nNow in public preview.",
+  "glossary": [
+   {
+    "term": "Agents SDK",
+    "ar": "حزمة أدوات برمجية لبناء الوكلاء"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Mistral",
+   "Mistral Large 4"
+  ],
+  "change_types": [
+   "Beta / Preview",
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 468,
+   "replies": 79,
+   "reposts": 36,
+   "quotes": 19,
+   "bookmarks": 174,
+   "views": 35301
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "https://youtu.be/GwU67Vajviw"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3386",
+  "serial": 3386,
+  "serial_display": "#003386",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2127112738912485581",
+  "source_native_id": "2127112738912485581",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-11-29T18:49:31Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "قالب Prompt جاهز لإنتاج تصاميم متحركة في Blender",
+  "arabic_summary": "شارك الكاتب قالب تصميم يعمل مع Claude وCodex وGrok لتوليد رسوم متحركة داخل برنامج Blender، بحيث يستبدل المستخدم رمزًا أو يضيف ملف SVG خاصًا به للحصول على نفس التحريك لكن بمحتواه الخاص. الاستخدام يتم عبر أمر بسيط يطلب من النموذج قراءة ملف التعليمات واتباعه.",
+  "detailed_explanation": "يشارك المنشور قالب Prompt مصمّم للعمل مع عدة نماذج ذكاء اصطناعي توليدية مثل Claude وCodex وGrok، بهدف توليد رسوم متحركة داخل برنامج Blender المتخصص في النمذجة والتحريك ثلاثي الأبعاد.\n\nآلية الاستخدام بسيطة: يقوم المستخدم باستبدال رمز معين أو إضافة ملف SVG خاص به، فيحصل على نفس تأثير الحركة المصمم مسبقًا لكن بمحتواه الشخصي. يتم تفعيل هذا عبر أمر واحد يطلب من النموذج قراءة ملف تعليمات (PROMPT.md) المرفق واتباع خطواته. هذا النوع من القوالب الجاهزة يفيد المصممين الذين يريدون إنتاج رسوم متحركة احترافية دون إتقان تفاصيل برمجة Blender الداخلية.",
+  "why_it_matters": "يوفر طريقة جاهزة وقابلة لإعادة الاستخدام لإنتاج رسوم متحركة مخصصة دون الحاجة لخبرة عميقة في Blender، عبر توجيه الوكيل بأمر واحد.",
+  "original_text": "Design template for Claude/Codex/Grok:\n- works in Blender\n- you change [SYMBOL] or add your SVG\n- get the same animation - but with your content\n\nPrompt:\n\"Read https://t.co/OtT477wXwP and follow it\"",
+  "glossary": [
+   {
+    "term": "SVG",
+    "ar": "صيغة رسومات متجهة قابلة للتحجيم"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "جرافيك وصور",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Prompt"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Claude",
+   "Codex",
+   "Grok",
+   "Blender"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 223,
+   "replies": 16,
+   "reposts": 14,
+   "quotes": 2,
+   "bookmarks": 193,
+   "views": 9556
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "https://github.com/amirmushichge/sheer-kit/blob/v1.0.0/PROMPT.md"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3387",
+  "serial": 3387,
+  "serial_display": "#003387",
+  "source_type": "x",
+  "source_url": "https://x.com/BadwiNew/status/2127072445601316886",
+  "source_native_id": "2127072445601316886",
+  "source_name": "Badwi",
+  "source_site": "x.com",
+  "author": "BadwiNew",
+  "published_at": "2026-11-29T16:09:24Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "نصيحة: حدّد نظام التصميم قبل طلب واجهة من الذكاء الاصطناعي",
+  "arabic_summary": "ينصح الكاتب بعدم طلب \"واجهة جميلة\" من أدوات الذكاء الاصطناعي مباشرة، بل بتحديد نظام تصميم واضح أولًا وتغذية النموذج بأمثلة من منتجات حقيقية وشرح ما يعجب المستخدم فيها. يرى أن وضوح المكونات والألوان والمسافات والمرجع البصري هو ما يحوّل شاشات متفرقة إلى منتج متماسك.",
+  "detailed_explanation": "يطرح المنشور مشكلة شائعة عند استخدام أدوات الذكاء الاصطناعي لتصميم الواجهات: الاكتفاء بطلب عام مثل \"واجهة جميلة\" يؤدي غالبًا لنتائج متناثرة وغير متسقة. الحل المقترح هو تحديد نظام تصميم واضح مسبقًا قبل البدء بأي طلب.\n\nيوصي الكاتب بتغذية النموذج بأمثلة من منتجات فعلية موجودة، مع شرح دقيق لما يعجب المستخدم في كل مثال، سواء من ناحية المكونات أو الألوان أو المسافات. هذا النوع من المرجعية البصرية الواضحة هو ما يحوّل مخرجات الذكاء الاصطناعي من شاشات متفرقة غير مترابطة إلى منتج متماسك بصريًا وهويّة تصميم واحدة.",
+  "why_it_matters": "يقدّم نصيحة عملية مباشرة لمن يبني واجهات بمساعدة الذكاء الاصطناعي، تساعد على تجنّب نتائج عشوائية غير متسقة بصريًا.",
+  "original_text": "لا تبدأ مشروعك بالذكاء الاصطناعي... قبل أن تحدد نظام التصميم المناسب\n\nقبل أن تطلب من الذكاء الاصطناعي «واجهة جميلة»، حدد نظام التصميم، وغذّ عينك بأمثلة من منتجات فعلية. اختر ما يناسب مشروعك واشرح ما أعجبك فيه؛ وضوح المكونات والألوان والمسافات والمرجع البصري هو ما يحوّل شاشات متفرقة إلى منتج متماسك.\n\nhttps://t.co/SyFv52MtA8",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 39,
+  "metrics": {
+   "likes": 4,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 5,
+   "views": 452
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "https://badwi.com/s/4cbwEP"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3388",
+  "serial": 3388,
+  "serial_display": "#003388",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2126887765698887780",
+  "source_native_id": "2126887765698887780",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-11-29T03:55:33Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "كيف تنظّم نماذج الذكاء الاصطناعي المعلومات داخليًا",
+  "arabic_summary": "يشرح المنشور أن نماذج الذكاء الاصطناعي تمثّل العلاقات بين المفاهيم بأشكال هندسية تنشأ تلقائيًا من بيانات التدريب دون برمجة مباشرة، مثل تمثيل أشهر السنة كدائرة. وتشير النتائج إلى أن جودة البيانات قد تكون أهم من حجمها في تعلم هذه العلاقات.",
+  "detailed_explanation": "أبحاث التفسيرية (Interpretability) تحاول كشف ما يجري داخل النماذج الكبيرة بدل التعامل معها كصندوق أسود مغلق. الملاحظة هنا أن مفاهيم مترابطة دوريًا مثل أشهر السنة تتشكل في تمثيل هندسي يشبه دائرة فعلية.\n\nالنتيجة الأهم عمليًا هي الإشارة إلى أن نوعية البيانات قد تفوق أهمية حجمها في تعلم علاقات معينة، وهو ما يحمل دلالة لمن يصمم مجموعات بيانات تدريبية لا يركّز فقط على الكمية.",
+  "why_it_matters": "فهم كيفية تنظيم النماذج للمعرفة داخليًا خطوة نحو تفسير \"الصندوق الأسود\" للذكاء الاصطناعي، وهو مجال بحثي مهم لفهم سلوك النماذج والثقة بها.",
+  "original_text": "كيف ينظم الذكاء الاصطناعي المعلومات داخله؟\n\n نماذج الذكاء الاصطناعي تتعلم العلاقات بين المعلومات وتمثلها بأشكال هندسية؛ فأشهر السنة تظهر على شكل دائرة، والنجوم على شكل كرة.\n\nالمثير أن هذه الأشكال تنشأ من الأنماط الموجودة في بيانات التدريب، دون برمجة مباشرة لرسمها.\n\nوتشير النتائج إلى أن نوعية البيانات قد تكون أهم من حجمها في تعلم علاقات معينة.\n\nخطوة جديدة\nلهم الصندوق الأسود للذكاء الاصطناعي...",
+  "glossary": [
+   {
+    "term": "Black Box",
+    "ar": "الصندوق الأسود"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 50,
+  "metrics": {
+   "likes": 19,
+   "replies": 0,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 10,
+   "views": 2546
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3389",
+  "serial": 3389,
+  "serial_display": "#003389",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2127202196747960637",
+  "source_native_id": "2127202196747960637",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-11-30T00:44:59Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Voicebox أداة مفتوحة المصدر لاستنساخ الصوت محليًا",
+  "arabic_summary": "تطبيق جديد اسمه Voicebox يتيح استنساخ أي صوت من مقطع صوتي قصير ويعمل بالكامل محليًا على جهاز المستخدم دون الحاجة لخدمة سحابية. الأداة مجانية ومرخّصة بـ MIT وبمصدر مفتوح بالكامل.",
+  "detailed_explanation": "استنساخ الصوت من مقاطع قصيرة كان حتى الآن حكرًا على خدمات سحابية مدفوعة مثل ElevenLabs، فظهور أداة مفتوحة المصدر تعمل محليًا يغيّر معادلة التكلفة والخصوصية لمن يحتاج هذه التقنية.\n\nكون الترخيص MIT يعني أن المطورين يمكنهم تعديل الأداة ودمجها في مشاريعهم التجارية بحرية، وهو ما يجعلها جذابة لبناء تطبيقات صوتية جديدة بلا تبعية لخدمة طرف ثالث.",
+  "why_it_matters": "يتيح بديلًا مجانيًا ومفتوح المصدر لخدمات استنساخ الصوت التجارية المدفوعة، مع ميزة الخصوصية بتشغيله محليًا بلا رفع بيانات صوتية لخوادم خارجية.",
+  "original_text": "RT @byteonai: ElevenLabs just lost its moat 🤯\n\nSomeone just released Voicebox, an app that clones any voice from a short audio clip and runs 100% locally on your own machine.\n\nFree, MIT licensed, 100% Open Source https://t.co/JbQU2Dv7iN",
+  "glossary": [
+   {
+    "term": "MIT License",
+    "ar": "رخصة MIT مفتوحة المصدر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Voicebox",
+   "ElevenLabs"
+  ],
+  "change_types": [
+   "Open Source",
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 106,
+   "replies": 7,
+   "reposts": 6,
+   "quotes": 0,
+   "bookmarks": 194,
+   "views": 5720
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3390",
+  "serial": 3390,
+  "serial_display": "#003390",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2126999671709045028",
+  "source_native_id": "2126999671709045028",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2026-11-29T11:20:14Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "جوجل تنشر دليلًا تعليميًا عمليًا عن تقطير النماذج",
+  "arabic_summary": "دليل منشور على GitHub يشرح تقنية تقطير النماذج (Knowledge Distillation) وكيف يتعلم نموذج صغير من إجابات نموذج أكبر، مع دفتر أكواد تفاعلي يتيح تشغيل الأمثلة ومتابعة الخطوات عمليًا.",
+  "detailed_explanation": "تقطير النماذج (Model Distillation) أسلوب شائع لتقليص حجم النماذج اللغوية مع الحفاظ على قدر من قدراتها، عبر تدريب نموذج صغير ليقلّد مخرجات نموذج أكبر.\n\nما يميز هذا المصدر أنه عملي وتفاعلي عبر دفتر كود يمكن تشغيله مباشرة، ما يجعله نقطة انطلاق جيدة لمن يريد فهم الآلية خطوة بخطوة بدل الاكتفاء بشرح نظري.",
+  "why_it_matters": "فهم التقطير مفيد لكل من يريد بناء نماذج أصغر وأرخص تشغيلًا دون التضحية الكاملة بجودة النموذج الأكبر الذي تعلّمت منه.",
+  "original_text": "من الأشياء اللي ما توقعتها في 2026 إن قوقل نفسها تبدأ تشجع على تقطير النماذج.\n\nلو سمعت عن التقطير وتحب تفهم كيف نموذج صغير يتعلم من إجابات نموذج أكبر، هذا الملخص بداية حلوة. فيه أمثلة تقدر تشغلها بنفسك وتتابع اللي يصير خطوة بخطوة.\n\nhttps://t.co/2IQR6mwkra https://t.co/pvQ9KdOajx",
+  "glossary": [
+   {
+    "term": "Knowledge Distillation",
+    "ar": "تقطير المعرفة أو تقطير النماذج"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 68,
+   "replies": 0,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 62,
+   "views": 2899
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "تحديث جديد\n\nhttps://t.co/3ldZUh9qHd https://t.co/zHga5fAgsj"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3391",
+  "serial": 3391,
+  "serial_display": "#003391",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2127002470442492365",
+  "source_native_id": "2127002470442492365",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-11-29T11:31:21Z",
+  "fetched_at": "2026-11-30T03:17:57Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ستانفورد تتيح مجانًا مادة \"التفكير مع الذكاء الاصطناعي\"",
+  "arabic_summary": "جامعة ستانفورد أتاحت مجانًا مواد مقرر بعنوان \"Thinking with AI\" موجّه لعامة الناس بلا حاجة لخبرة تقنية سابقة. تشمل المواد الشرائح والتمارين الأسبوعية العملية.",
+  "detailed_explanation": "يمثل هذا المقرر محاولة من ستانفورد لسدّ فجوة بين الفهم التقني العميق للذكاء الاصطناعي والاستخدام اليومي له، عبر مادة مصمّمة لغير المتخصصين.\n\nتوفر المواد الكاملة من شرائح وتمارين أسبوعية يجعل المحتوى قابلًا للتطبيق الذاتي، وهو ما يميزه عن مجرد محاضرات نظرية مسجلة.",
+  "why_it_matters": "مصدر تعليمي موثوق ومجاني يسهّل على غير المتخصصين فهم كيفية التفكير والعمل مع أدوات الذكاء الاصطناعي بشكل منهجي.",
+  "original_text": "Free Stanford Course: \"Thinking with AI\"\n\nFor everyone! No prior experience or technical knowledge required\n\nAll course materials including slides and weekly hands-on assignments\n\nhttps://t.co/6RAk7bLtIV https://t.co/U4OjewFAhk",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Stanford"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 91,
+  "metrics": {
+   "likes": 513,
+   "replies": 5,
+   "reposts": 91,
+   "quotes": 1,
+   "bookmarks": 686,
+   "views": 24894
+  },
+  "metrics_captured_at": "2026-11-30T03:17:57Z",
+  "external_links": [
+   "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/"
+  ],
+  "quoted": null,
+  "cluster_id": "stanford-ai-course",
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2127185882050638228"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
