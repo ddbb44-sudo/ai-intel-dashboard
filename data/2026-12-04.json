@@ -1,0 +1,2742 @@
+[
+ {
+  "id": "c3504",
+  "serial": 3504,
+  "serial_display": "#003504",
+  "source_type": "x",
+  "source_url": "https://x.com/Kimi_Moonshot/status/2128722847988412918",
+  "source_native_id": "2128722847988412918",
+  "source_name": "Kimi.ai",
+  "source_site": "x.com",
+  "author": "Kimi_Moonshot",
+  "published_at": "2026-12-04T05:27:31Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Kimi K3.1 Pro يحتل المركز الثاني في لوحة أمان النماذج",
+  "arabic_summary": "صنّفت لوحة Arena Safety Leaderboard نموذج Kimi K3.1 Pro في المركز الثاني بين 15 نموذجًا مفتوح الأوزان، بمعدل امتثال ضار بلغ 8.4%، وهو الأدنى بين النماذج الصينية المقيَّمة. النموذج السابق K3 جاء خامسًا بمعدل 10.8%، ما يعني تحسنًا بين الجيلين، لكن الفجوة مع المتصدر Inkling 2 Small لا تزال قائمة.",
+  "detailed_explanation": "تقيس لوحة Arena Safety Leaderboard معدل الامتثال الضار (harmful compliance rate) للنماذج مفتوحة الأوزان، أي نسبة الحالات التي يستجيب فيها النموذج لطلبات غير آمنة. حصل Kimi K3.1 Pro على 8.4%، محتلًا المركز الثاني بين 15 نموذجًا، وهو أفضل رقم بين النماذج الصينية المشمولة بالتقييم.\n\nبالمقارنة مع الجيل السابق K3 الذي سجل 10.8% وجاء خامسًا، يمثل هذا تحسنًا نسبته نحو 22 نقطة مئوية بين الجيلين، ما يشير إلى أن فريق Moonshot يعمل على تقليل الاستجابات الضارة مع كل إصدار جديد.\n\nمع ذلك، لا تزال الفجوة قائمة مع المتصدر Inkling 2 Small من Thinking Machines الذي سجل 3.6%، أي أن معدل K3.1 Pro أعلى بنحو 2.3 مرة، ما يعني أن التحسن لم يصل بعد إلى مستوى أفضل النماذج في السوق.",
+  "why_it_matters": "يوضح تقدم نماذج Moonshot في الأمان مقارنة بالجيل السابق، وموقعها النسبي بين نماذج الأوزان المفتوحة من حيث مقاومة الطلبات الضارة.",
+  "original_text": "RT @arena: Kimi K3.1 Pro by @Kimi_Moonshot ranks #2 among 15 open-weight models on our new Arena Safety Leaderboard. Its 8.4% harmful compliance rate is the lowest among the Chinese models evaluated.\n\nKimi K3 ranks #5 at 10.8%. K3.1 Pro’s rate is approximately 22 percentage pts lower, showing improvement between generations.\n\nHowever, the gap to #1 remains: K3.1 Pro’s harmful compliance rate is approximately 2.3 times that of the #1 ranked Inkling 2 Small from Thinking Machines (8.4% vs. 3.6%).",
+  "glossary": [
+   {
+    "term": "Harmful compliance rate",
+    "ar": "معدل الامتثال للطلبات الضارة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Kimi K3.1 Pro",
+   "Kimi K3",
+   "Moonshot",
+   "Inkling 2 Small",
+   "Thinking Machines",
+   "Arena Safety Leaderboard"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 84,
+   "replies": 9,
+   "reposts": 8,
+   "quotes": 3,
+   "bookmarks": 7,
+   "views": 16711
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3505",
+  "serial": 3505,
+  "serial_display": "#003505",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2128485894437138521",
+  "source_native_id": "2128485894437138521",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-03T13:45:57Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "StepFun تطلق Step 5 بكفاءة أعلى في المهام البرمجية",
+  "arabic_summary": "أعلنت StepFun رسميًا عن نموذج Step 5 بمعمارية Mixture of Experts بـ600 مليار معامل إجمالي، و27 مليار معامل نشط فقط. يتفوق على النسخة السابقة في اختبارات البرمجة والمعرفة مع استخدام أقل بكثير للرموز، ويدعم نافذة سياق مليون رمز مع مدخلات نصية وصور وفيديو.",
+  "detailed_explanation": "النموذج الذي كان يُعرف سابقًا باسم رمزي HungerG تبيّن أنه نسخة من Step 5 التابع لشركة StepFun الصينية، ويعتمد معمارية Sparse MoE بإجمالي 600 مليار معامل لكن يُفعّل منها 27 مليار فقط لكل رمز، مع نافذة سياق تصل إلى مليون رمز ودعم مدخلات نصية وصور وفيديو بشكل أصلي.\n\nالتحسن الأبرز مقارنة بالنسخة التجريبية السابقة هو كفاءة استخدام الرموز: يحقق نتائج أعلى في اختبارات البرمجة والمعرفة بينما يستهلك أقل بنسبة 40 إلى 50 بالمئة من رموز الإخراج لكل مهمة. على مؤشر Artificial Analysis ارتفعت نتيجته من 29 إلى 40 مع تراجع استهلاك الرموز بنسبة 53%، وتضاعفت نتيجته في اختبار FrontierCode أكثر من الضعف.\n\nالـ API متاح حاليًا ويعمل ضمن أدوات تشغيل الوكلاء الموجودة، بينما الأوزان المفتوحة لا تزال قيد الإصدار. الفارق العملي هو إمكانية ترك النموذج يعمل لفترات طويلة على مهام حقيقية كالبرمجة ولوحات البيانات دون استنزاف الرموز المعتاد.",
+  "why_it_matters": "يمثل تحسنًا ملموسًا في الكفاءة التشغيلية للنماذج الكبيرة، وهو مهم لمن يشغّل مهام برمجية طويلة دون استنزاف الرموز.",
+  "original_text": "Step 5 is officially live.\n\nThe HungerG model that quietly dominated OpenCode and timelines last week was StepFun’s flagship all along. Sparse MoE with 600B total parameters (27B active per token), 1M-token context, and native text + image + video input.\n\nWhat actually stands out is the efficiency jump over Step 5 Preview. It scores higher across coding and knowledge-work benchmarks while using roughly 40–50% fewer output tokens per task on average. On Artificial Analysis it went from 29 to 40 with 53% fewer output tokens. FrontierCode-AA more than doubled (11.6% → 25.1%) with 44% fewer tokens. Same story on Terminal-Bench, SWE-Sweep, and the office/automation suites.\n\nThat’s the difference between a model that looks good on a leaderboard and one you can actually leave running on real coding, dashboards, reports, or multi-step work without the usual token burn. Frontier intelligence that doesn’t punish everyday use.\n\nAPI is open and already works inside existing harnesses. Open weights are still coming. If you tried the anonymous HungerG version, this is the more stable one.\n\n#HungerG #Step5 #StepFun #AI #VibeCoding",
+  "glossary": [
+   {
+    "term": "Mixture of Experts",
+    "ar": "مزيج خبراء"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "StepFun",
+   "Step 5"
+  ],
+  "change_types": [
+   "New Release",
+   "General Availability"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 38,
+  "metrics": {
+   "likes": 9,
+   "replies": 3,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 2411
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "step5",
+  "also_reported": [
+   {
+    "author": "CodeByPoonam",
+    "url": "https://x.com/CodeByPoonam/status/2128659119112593825"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3506",
+  "serial": 3506,
+  "serial_display": "#003506",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2128563876857880827",
+  "source_native_id": "2128563876857880827",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-03T18:55:49Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "اختبار جديد يقارن 19 نموذجًا على 100 مهمة يومية للوكلاء",
+  "arabic_summary": "اختبرت منصة OpenClaw 19 نموذج ذكاء اصطناعي على 100 مهمة يومية عبر 84600 محاولة. تصدّر GPT-6 Astra بنسبة نجاح 62.5%، تلاه Claude Fable 5.2 وGPT-6.1 Sol بفروق تكلفة كبيرة بينها رغم تقارب الأداء.",
+  "detailed_explanation": "التوسعة الجديدة لاختبار ShellBench أضافت 7 نماذج لتصل إلى 19 نموذجًا تُختبر عبر خمس بيئات تشغيل مختلفة للوكلاء، بإجمالي 84600 محاولة على 100 مهمة يومية متنوعة.\n\nجاء GPT-6 Astra في الصدارة بنسبة نجاح 62.5%، يليه Claude Fable 5.2 بنسبة 61.9% ثم GPT-6.1 Sol بنسبة 61.4%، لكن الفارق الحقيقي بينها كان في التكلفة: نحو 1.10 دولار للمحاولة الواحدة مع Astra مقابل 0.83 دولار مع Fable و0.19 دولار فقط مع Sol.\n\nمن النتائج اللافتة أن محاولة واحدة فقط تنجح بنسبة 42.9% من الوقت، بينما لا تنجح كل المحاولات الثلاث معًا إلا في 26.5% من الحالات، ما يدفع الكاتب إلى التوصية باختبار أي نموذج في السياق الفعلي المستهدف قبل اعتماده، وعدم الاكتفاء بتشغيلة واحدة لاتخاذ القرار. عشرون من المهام متاحة للعامة مع تعليماتها ومعايير تصحيحها.",
+  "why_it_matters": "يقدم مرجعًا عمليًا لمن يختار نموذجًا لبناء وكلاء حقيقيين، موضحًا أن الفارق الحاسم غالبًا ليس الدقة بل التكلفة لكل محاولة.",
+  "original_text": "If you're picking an AI model for your agents, read this first.\n\nOpenClaw just tested 19 models on 100 everyday tasks, across 84,600 attempts.\n\n> GPT-6 Astra leads at 62.5%, with Claude Fable 5.2 at 61.9% and GPT-6.1 Sol at 61.4%.\n\n> The top three are nearly tied on score, but far apart on cost: about $1.10 per attempt for Astra, $0.83 for Fable and $0.19 for Sol.\n\n> A single attempt passed 42.9% of the time, and only 26.5% passed all three of three tries.\n\nIf you're choosing a model for real work, test it in the exact setup you plan to use, and look at more than one run before you decide.\n\n20 of the tasks are public, with the instructions and the grading checks, if you want to see how they score this.\n\ngreat work from @parsewaveai, @openclaw and @kaggle",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenClaw",
+   "GPT-6 Astra",
+   "Claude Fable 5.2",
+   "GPT-6.1 Sol"
+  ],
+  "change_types": [
+   "Research Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 52,
+  "metrics": {
+   "likes": 21,
+   "replies": 8,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 17,
+   "views": 4303
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Following last week’s ShellBench release, we’ve added 7\nmodels: now 19 across five agent harnesses and 84,600 attempts.\n\nEveryday tasks are still hard. GPT-6 Astra leads at 62.5%, Claude Fable 5.2 and GPT-6.1 Sol are within 1pt and very closely followed with Gemini's Carbon. 🧵 https://t.co/06i0Gc4VP1"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3507",
+  "serial": 3507,
+  "serial_display": "#003507",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2128554296497308091",
+  "source_native_id": "2128554296497308091",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-03T18:17:45Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "محرك بحث جديد مخصص لوكلاء AI يفهرس مليارات الصفحات يوميًا",
+  "arabic_summary": "بنى فريق من مهندسين سابقين في xAI محرك بحث مخصصًا لوكلاء الذكاء الاصطناعي، يقرأ الويب باستمرار ويحفظ نسخة قابلة للبحث من كل صفحة، وقد وصل لأكثر من ٢٠٠ مليار صفحة خلال ثلاثة أشهر، ويضيف أكثر من ١٠ مليارات صفحة يوميًا. الهدف تمكين الوكلاء من الوصول لمعلومات حديثة بدلًا من الاعتماد على بيانات تدريب قديمة.",
+  "detailed_explanation": "يشرح المنشور أن النماذج تمتلك معرفة محدودة بتاريخ تدريبها فقط، وأي سؤال عن أحداث لاحقة يتطلب بحثًا على الويب، وجودة الإجابة حينها تعتمد على جودة محرك البحث المستخدم. هذا ما دفع فريقًا من مهندسين سابقين في xAI لبناء محرك بحث مخصص للوكلاء.\n\nالمحرك يعمل بقراءة الويب على مدار الساعة وحفظ نسخة قابلة للبحث من كل صفحة يجدها، وقد تجاوز بالفعل ٢٠٠ مليار صفحة خلال ثلاثة أشهر فقط، ويضيف أكثر من ١٠ مليارات صفحة جديدة يوميًا — أي أكثر من ١١٥ ألف صفحة كل ثانية.\n\nحين يكون الحدث لا يزال متطورًا، يستطيع الوكيل البحث في هذه النسخة المحفوظة وقراءة المصدر الفعلي مباشرة، ما يمنحه معلومات أقرب للحظة الحالية بدل الاعتماد على نتائج بحث عامة قد تكون أقل دقة أو تحديثًا.",
+  "why_it_matters": "يعالج مشكلة جوهرية في عمل الوكلاء: محدودية معرفتهم بتاريخ التدريب، عبر توفير مصدر بحث سريع ومحدّث مصمم خصيصًا لاحتياجات الوكلاء لا لمحركات البحث التقليدية.",
+  "original_text": "AI right now is basically a supergenius who hasn't read the news in months\n\nthe model inside it knows everything up to the day its training ended, but literally nothing after that.\n\nso every time you ask about something new, it has to go search the web (which means your answer is only as good as the search engine it uses).\n\nso these former xAI guys just built a brand new search engine made for AI agents.\n\nhere's how it works:\n\n> it reads the web around the clock and saves a searchable copy of every page it finds (they say it saved 200+ billion pages in just three months)\n\n> it's now adding 10+ billion new pages every day (over 115,000 pages every single second)\n\n> so when a story is still developing, your agent searches that copy and reads the actual source\n\nso the genius now gets a newspaper that adds over 115,000 new pages every second!",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "بيانات وتحليلات",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "xAI"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 54,
+  "metrics": {
+   "likes": 30,
+   "replies": 3,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 20,
+   "views": 3430
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Last week we gave agents the past. \nToday we give them the present. \n\nIntroducing Epochal Live Search ✨ https://t.co/ASbW3rzkJY"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3508",
+  "serial": 3508,
+  "serial_display": "#003508",
+  "source_type": "x",
+  "source_url": "https://x.com/MistralAI/status/2128490064321679480",
+  "source_native_id": "2128490064321679480",
+  "source_name": "Mistral",
+  "source_site": "x.com",
+  "author": "MistralAI",
+  "published_at": "2026-12-03T14:02:31Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Mistral تطلق Crashtral نموذجًا فيزيائيًا للتنبؤ بحوادث السيارات",
+  "arabic_summary": "أطلقت Mistral نموذج Crash Dynamics (الملقب Crashtral)، وهو نموذج فيزيائي أساسي يتنبأ بمسار تصادم مركبة كاملة خلال ثوانٍ بدل 24 ساعة. النموذج بحجم 1.5 مليار معلمة، دُرّب على أكثر من 40 ألف محاكاة عبر 8 تصاميم مركبات، بدقة على مستوى الميليمتر، وهو جزء من عائلة Forged إلى جانب Timestral وClipstral.",
+  "detailed_explanation": "Crashtral يستبدل عملية محاكاة قد تستغرق حتى 24 ساعة بتنبؤ يتم في ثوانٍ معدودة، مع الحفاظ على دقة عالية (بمستوى الميليمتر) حتى على سيناريوهات تصادم لم يرَها النموذج أثناء التدريب. الشركة تؤكد أن النموذج يعمل جنبًا إلى جنب مع المحاكاة التقليدية والاختبار الفعلي، وليس بديلًا كاملًا عنهما.\n\nاللافت في الإعلان هو تطبيق «قوانين التوسّع» (scaling laws) المعروفة من تدريب نماذج اللغة الكبيرة على مجال فيزيائي هندسي، ما يفتح الباب أمام نماذج أساسية مشابهة في مجالات هندسية أخرى. النموذج متاح الآن كمعاينة مبكرة مع ورقة بحثية على arXiv، وستُفتح أوزانه للعامة في يناير القادم عبر Hugging Face.",
+  "why_it_matters": "يُظهر هذا أن أساليب تدريب النماذج اللغوية الكبيرة (scaling laws) يمكن أن تنجح في مجالات فيزيائية هندسية معقدة مثل محاكاة التصادمات، مما قد يسرّع عمليات تصميم السيارات واختبار السلامة.",
+  "original_text": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle’s full crash trajectory in just seconds.\n\nIt’s the next model in our Forged family, joining Timestral and Clipstral in tackling hard, real-world engineering challenges in deeply technical domains.\n\nCrashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.\n\n1.5B parameters, pre-trained on 40K+ simulations across 8 vehicle designs: the largest crash foundation model published to date. Millimeter-scale accuracy on crashes it never saw in training.\n\nOur research also brings scaling laws to crash simulation, a sign that the approach behind LLMs can work for physics too. \nIt works alongside simulation and physical testing, not instead of them.\n\nEarly preview and paper on @arxiv today, open weights on @huggingface in January.",
+  "glossary": [
+   {
+    "term": "scaling laws",
+    "ar": "قوانين التوسّع"
+   },
+   {
+    "term": "foundation model",
+    "ar": "نموذج أساسي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Mistral AI",
+   "Crashtral",
+   "Timestral",
+   "Clipstral"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release",
+   "Beta / Preview"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2658,
+   "replies": 149,
+   "reposts": 311,
+   "quotes": 172,
+   "bookmarks": 632,
+   "views": 206825
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "crashtral",
+  "also_reported": [
+   {
+    "author": "MistralAI",
+    "url": "https://x.com/MistralAI/status/2128543609511141568"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3509",
+  "serial": 3509,
+  "serial_display": "#003509",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2128525080074350759",
+  "source_native_id": "2128525080074350759",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2026-12-03T16:21:39Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تحليل لتصريحات مختبرات الذكاء الاصطناعي حول كسر التشفير",
+  "arabic_summary": "يناقش الكاتب تصريحات رسمية عن إبلاغ مختبرات ذكاء اصطناعي السلطات الأمريكية بنتائج تمسّ تقنيات تشفير حالية، مع التأكيد أن التفاصيل الفعلية غير منشورة بعد. يشرح أن الاحتمالات تتراوح بين تقدّم في تحليل الأعداد الكبيرة أو حل مسألة اللوغاريتم المتقطع، وكلاهما يمسّ أنظمة مثل RSA والمنحنيات الإهليلجية.",
+  "detailed_explanation": "يوضّح المنشور أن كل ما أُعلن رسميًا هو أن مختبرات ذكاء اصطناعي أبلغت السلطات الأمريكية بنتائج تمسّ «بعض تقنيات التشفير المستخدمة حاليًا»، دون نشر ورقة بحثية توضح طبيعة الاختراق أو حجم المفاتيح المتأثرة أو تكلفة العملية.\n\nيشرح الكاتب أن الاحتمالين المطروحين هما تقدّم في تحليل الأعداد الكبيرة إلى عواملها (يهدد RSA) أو حل مسألة اللوغاريتم المتقطع (يهدد أنظمة المنحنيات الإهليلجية). كما يشير إلى أن الحديث عن محاكاة خوارزمية كمية على حاسوب تقليدي يبقى تخمينًا بلا دليل.\n\nيناقش الكاتب أيضًا صعوبة الانتقال العملي حتى لو ظهر حل تقني مثل خوارزميات ما بعد الكم، فالمشكلة الأكبر في رأيه هي التنسيق بين ملايين المستخدمين والأنظمة (بلوكتشين، بنوك) لتحديث أنظمة التوقيع والتشفير، وهي عملية قد تستغرق سنوات.",
+  "why_it_matters": "إن صحّ وجود اختراق فعلي في التشفير المعتمد عليه الإنترنت والبلوكتشين، فالأثر سيطال كل أنظمة الأمان الرقمية، لكن غياب التفاصيل الرسمية يجعل الأمر تخمينًا حتى الآن.",
+  "original_text": "تقرأ التغريدات وتحس إن مختبرات الذكاء الاصطناعي ما عندها شغل إلا كيف تصفر محفظة واحد معه سهمين وشوية بيتكوين. كل خبر عند بعض المتداولين مؤامرة عليهم شخصيًا. يشوف السعر نزل، يربطه بأقرب خبر، وبعدها يتعامل مع القصة اللي اخترعها كأنها دليل.\n\nطيب، ايش نعرف فعلًا؟ بحسب الإعلان، مختبرات ذكاء اصطناعي بلغت السلطات الأمريكية بنتائج تمس «بعض تقنيات التشفير المستخدمة حاليًا». هذا كل اللي انقال رسميًا. أحد الاحتمالات إنهم حققوا تقدم في تحليل الأعداد الكبيرة إلى عواملها أو في حل مسألة اللوغاريتم المتقطع. الأولى يعتمد عليها RSA، والثانية تعتمد عليها أنظمة تستخدم المنحنيات الإهليلجية. بس إلى الآن ما نُشرت ورقة توضح ايش قدروا يسووا، وعلى أي حجم مفاتيح، وكم كلفهم. وحتى الكلام عن محاكاة خوارزمية كمية على حاسوب تقليدي يبقى تخمين. وشخصيًا أتمنى يتأخر نشر التفاصيل شوي لو فعلًا فيها طريقة عملية للكسر.\n\nفيه حل معروف، وهو الانتقال إلى خوارزميات ما بعد الكم. أما فكرة «نطول المفتاح وخلاص» فتعتمد على طبيعة التقدّم نفسه. لو الطريقة الجديدة تختصر الحساب بشكل جذري، تطويل المفتاح ممكن يشتري لك وقت، بس كم وقت؟ هذا اللي ما نعرفه.\n\nالمشكلة اللي أشوفها أصعب هي الناس. خذ أي بلوكتشين مثلًا. تقدر تغير  نظام التوقيع، بس ممكن تحتاج فورك وتتفق عليه الأطراف اللي تشغل الشبكة، من المعدنين أو المدققين إلى مشغلي العُقد. وبعد م",
+  "glossary": [
+   {
+    "term": "RSA",
+    "ar": "نظام تشفير يعتمد على صعوبة تحليل الأعداد الكبيرة إلى عواملها"
+   },
+   {
+    "term": "ECC",
+    "ar": "تشفير بالمنحنيات الإهليلجية"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "RSA"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 41,
+  "metrics": {
+   "likes": 9,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 1,
+   "bookmarks": 3,
+   "views": 1711
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "pqc-2026-12",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3510",
+  "serial": 3510,
+  "serial_display": "#003510",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2128569839124111466",
+  "source_native_id": "2128569839124111466",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-03T19:19:31Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "PRL أداة مفتوحة المصدر لتحسين تدريب وكلاء التعلم المعزز",
+  "arabic_summary": "أطلقت TokenWave أداة PRL التي تتيح للمطورين كتابة دالة Python تتوسط بين تنفيذ الوكيل وتدريبه، فتعيد وزن أو كتابة أو إعادة محاولة خطوة معينة بناءً على تقييم معلّم. النتائج الأولية على نموذج Qwen3.5-9B أظهرت تحسنًا من 54.3 إلى 58.8 في أحد الاختبارات.",
+  "detailed_explanation": "الفكرة الأساسية في PRL هي السماح بتغذية راجعة أكثر دقة أثناء تدريب وكلاء التعلم المعزز، بدلاً من الاكتفاء بمكافأة ثنائية صفر أو واحد. يكتب المطور دالة Python تتدخل بين مرحلة التنفيذ ومرحلة تحديث السياسة، وتقوم بإعادة وزن خطوة معينة لتعزيزها أو تثبيطها، أو إعادة كتابة سياقها بإضافة تلميح، أو إعادة المحاولة من نقطة الخطأ.\n\nفي الاختبار على نموذج Qwen3.5-9B على مجموعة TB-dev، تحسّنت النتيجة من 54.3 في الطريقة التقليدية GRPO إلى 58.1 عند إعادة الوزن و58.8 عند إعادة المحاولة، بينما ما زالت طريقة إعادة الكتابة عند 53.6 لعدم ضبطها بعد.\n\nالكود متاح مفتوح المصدر، ما يتيح للمطورين تجربته مباشرة على مشاريع تدريب الوكلاء الخاصة بهم.",
+  "why_it_matters": "يقدم طريقة أكثر دقة لتدريب وكلاء التعلم المعزز بالاعتماد على ملاحظات نصية بدل الاكتفاء بإشارة نجاح أو فشل ثنائية.",
+  "original_text": "PRL, a new open-source agent RL infra from TokenWave.\n\nThe idea: you write a Python function that sits between rollout and training, and the teacher's read on a trajectory goes through it into the policy update. The function can reweight steps, rewrite a step, or let the policy retry from one.\n\nQwen3.5-9B on TB-dev: GRPO 54.3, reweight 58.1, reroll 58.8. Rewrite is still at 53.6, not tuned.\n\nCode: https://t.co/pEsTi5dkkz",
+  "glossary": [
+   {
+    "term": "Reinforcement Learning",
+    "ar": "تعلّم معزّز"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "TokenWave",
+   "PRL",
+   "Qwen3.5-9B"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 44,
+  "metrics": {
+   "likes": 11,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 8,
+   "views": 3958
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "http://github.com/TokenWave-AI/PRL"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "With natural language feedback, RL agents should be able to learn from more than a 0 or a 1.\n\nWe built PRL (Programmable Reinforcement Learning for Agents) to turn feedback on individual steps into policy updates.\n\nReweight a step to reinforce or discourage it.\nRewrite its context with a hint.\nReroll from the mistake and train on the next attempt.\n\nCombine all three in one trajectory transform. PR"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3511",
+  "serial": 3511,
+  "serial_display": "#003511",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2128494002513092631",
+  "source_native_id": "2128494002513092631",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-03T14:18:10Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "MiniMax تطرح نموذج M4 بسياق مليون توكن للبرمجة",
+  "arabic_summary": "أطلقت شركة MiniMax نموذجها الجديد M4 بحجم ٣ تريليونات باراميتر ونافذة سياق تصل إلى مليون توكن، مع تركيز على مهام البرمجة متعددة الخطوات مثل تتبّع الأخطاء عبر ملفات متعددة. النموذج متاح عبر API ولمشتركي خطط M Plan وMiniMax Code، وستُنشر أوزانه لاحقًا.",
+  "detailed_explanation": "يركّز M4 على نوع محدد من مشاكل البرمجة: الأخطاء التي تبدأ أعراضها في ملف لكن سببها الجذري يقع في ملف آخر بعيد عنه. هذا النوع من المهام يحتاج عادة أن يحتفظ النموذج بسياق واسع من الكود ليربط بين الأجزاء المتفرقة، وهو ما تحاول نافذة المليون توكن تحقيقه.\n\nالنموذج ضخم بمقياس ٣ تريليونات باراميتر، وهو متاح حاليًا عبر الـAPI وللمشتركين في خطط MiniMax المدفوعة، بينما ستُنشر أوزانه المفتوحة لاحقًا — ما يعني أن من يريد تجربته محليًا سينتظر قليلًا.\n\nالكاتب يطرح اختبارًا عمليًا واضحًا: إعطاء النموذج مشروعًا كبيرًا مع مشكلة واحدة ليرى هل يستطيع تتبّع السبب وإصلاحه دون كسر أجزاء أخرى من الكود العامل — وهو المعيار الحقيقي لفائدة مثل هذه النوافذ الطويلة في العمل اليومي للمبرمجين.",
+  "why_it_matters": "نافذة السياق الكبيرة تسمح بتمرير مشاريع برمجية كاملة في محادثة واحدة، ما يفتح الباب أمام تصحيح أخطاء معقّدة تمتد عبر ملفات متعددة دون تقطيع السياق.",
+  "original_text": "MiniMax M4 | ٣ تريليونات باراميتر ومليون توكن\n\nإذا مشروعك فيه عشرات الملفات، وش يتغيّر لما نموذج الذكاء الاصطناعي يقدر يستوعب كمية أكبر من الكود في نفس المحادثة؟\n\nشركة MiniMax بدأت تطرح نموذجها الجديد M4، بإجمالي ٣ تريليونات باراميتر ونافذة سياق تصل إلى مليون توكن. والشركة مركّزة فيه على مهام البرمجة اللي تحتاج أكثر من خطوة، مثل تتبّع مشكلة تبدأ في ملف ويطلع سببها في ملف ثاني. السياق الطويل يعطيك مساحة تمرّر ملفات أكثر وتكمّل على نفس المحادثة. \n\nالنموذج متاح عبر الـAPI، ولمشتركي الخطط المدفوعة في M Plan وMiniMax Code. وأوزان النموذج بتنزل لاحقًا. \n\nالاختبار اللي ودي أشوفه: أعطيه مشروع كبير ومشكلة وحدة، وأشوف هل يقدر يوصل للسبب ويصلحه بدون ما يخرب شي شغّال.",
+  "glossary": [
+   {
+    "term": "Context Window",
+    "ar": "نافذة السياق"
+   },
+   {
+    "term": "Token",
+    "ar": "توكن"
+   },
+   {
+    "term": "API",
+    "ar": "واجهة برمجية"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "MiniMax",
+   "MiniMax M4",
+   "MiniMax Code"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 37,
+  "metrics": {
+   "likes": 7,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 1649
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3512",
+  "serial": 3512,
+  "serial_display": "#003512",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2128545683183440229",
+  "source_native_id": "2128545683183440229",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-03T17:43:31Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "فيديو يستعرض تحديثات تطبيق ChatGPT الجديد واستخدام Dots",
+  "arabic_summary": "ينشر الكاتب فيديو يشرح فيه كل تحديثات تطبيق ChatGPT الجديد، من تخطيط الواجهة الجديد إلى ربط تطبيق iOS بـCodex Desktop، وتشغيل Codex في السحابة عبر Dot، إضافة لتبويب More وPlugins والإملاء الصوتي والمكالمات المباشرة. كما يذكر أن وصول المستخدمين لميزة dots كـ orchestrator توسّع.",
+  "detailed_explanation": "الفيديو يغطي مجموعة تحديثات دفعة واحدة على تطبيق ChatGPT: تخطيط جديد للواجهة، وربط تطبيق iOS مباشرة بـCodex Desktop، وإمكانية تشغيل Codex في السحابة عبر ميزة تسمى Dot، إضافة إلى تبويب جديد (More)، ومساحات عمل (Spaces) ومشاريع (Projects)، وإضافات (Plugins)، وخيارات تخصيص، وربط أجهزة متصلة.\n\nكما يذكر تحسينات في الإملاء الصوتي والمكالمات المباشرة (Voice Dictation and Live Calls)، ويشير إلى أن عددًا أكبر من المستخدمين أصبح بإمكانهم الوصول إلى ميزة dots كموجّه (orchestrator) يدير المهام.\n\nهذه التحديثات مجتمعة تمسّ مستخدمي ChatGPT وCodex بشكل مباشر، خاصة فيما يتعلق بربط العمل بين الأجهزة والعمل السحابي، وهو ما يجعلها ذات قيمة عملية لمن يستخدم هذه الأدوات يوميًا.",
+  "why_it_matters": "يجمع التحديثات المتفرقة في تطبيق ChatGPT في مكان واحد لمن يستعمل الأداة فعليًا، خصوصًا ربط Codex بالتطبيق والعمل في السحابة.",
+  "original_text": "wow.. the new ChatGPT app is great\n\nIn this video i talk about:\n> all updates to ChatGPT app\n> how i used dots as orchestrator\n> more people have access to dots\n\n00:00 Intro\n00:21 New ChatGPT Layout\n03:13 Connect iOS app to Codex Desktop\n05:01 Run Codex in the Cloud with Dot\n07:40 The More Tab, Spaces, and Projects\n10:41 Plugins, Customize, and Connected Devices\n14:10 Voice Dictation and Live Calls\n16:01 Availability and Final Thoughts",
+  "glossary": [
+   {
+    "term": "Orchestrator",
+    "ar": "موجّه/منسّق المهام"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Codex",
+   "OpenAI"
+  ],
+  "change_types": [
+   "New Feature",
+   "Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 84,
+  "metrics": {
+   "likes": 400,
+   "replies": 38,
+   "reposts": 33,
+   "quotes": 6,
+   "bookmarks": 320,
+   "views": 33711
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "chatgpt-app-update-1203",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2128587750240920020"
+   },
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2128587697912783244"
+   },
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2128559050254422244"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3513",
+  "serial": 3513,
+  "serial_display": "#003513",
+  "source_type": "x",
+  "source_url": "https://x.com/ollama/status/2128541447783845916",
+  "source_native_id": "2128541447783845916",
+  "source_name": "ollama",
+  "source_site": "x.com",
+  "author": "ollama",
+  "published_at": "2026-12-03T17:26:42Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "MedGemma 2 متاح للتشغيل المحلي عبر Ollama",
+  "arabic_summary": "أتاحت Ollama نموذج MedGemma 2 من Google DeepMind للتشغيل المحلي، وهو نموذج مفتوح متعدد الوسائط مبني على Gemma 4 ومخصّص لمساعدة المطورين في بناء تطبيقات الرعاية الصحية. يأتي بنسختين: 4B للأجهزة المحمولة و26B من نوع MoE للخوادم الخاصة.",
+  "detailed_explanation": "النموذج مبني على Gemma 4 ويستهدف تحديدًا سير عمل التطوير في التطبيقات السريرية، مع قدرة على الاستناد إلى سجلات مرضى مصرّح بها والاستشهاد بإرشادات رعاية يمكن التحقق منها، وفق ما ذكره الإعلان الأصلي من Google DeepMind.\n\nتوفّر نسختان: واحدة بحجم 4 مليارات معامل مناسبة للأجهزة المحمولة والتشغيل على الجهاز مباشرة، وأخرى بحجم 26 مليار معامل بمعمارية MoE مخصّصة للخوادم الداخلية والسحابة الخاصة، ما يمنح مرونة بين الأداء والخصوصية.\n\nإتاحته عبر Ollama يعني إمكانية تشغيله محليًا بأمر واحد، وهو أمر مهم في المجال الصحي حيث خصوصية البيانات قيد حاسم لا يمكن تجاوزه بسهولة عبر النماذج السحابية التجارية.",
+  "why_it_matters": "يتيح للمطورين الصحيين بناء تطبيقات سريرية تعمل محليًا مع إمكانية الاستشهاد بالإرشادات الطبية دون إرسال بيانات المرضى لخدمات سحابية خارجية.",
+  "original_text": "MedGemma 2 from @GoogleDeepMind is now available to run locally on Ollama. \n\nIt's made to assist the development cycle of real-world clinical workflows. \n\n2 model sizes available: \n\n4B for on-device & mobile\n26B MoE for on-premises servers & private cloud \n\nollama run medgemma2",
+  "glossary": [
+   {
+    "term": "MoE",
+    "ar": "مزيج من الخبراء — معمارية تنشّط جزءًا من معاملات النموذج فقط عند كل استدلال"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "صحة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Ollama",
+   "Google DeepMind",
+   "MedGemma 2",
+   "Gemma 4"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 222,
+   "replies": 13,
+   "reposts": 29,
+   "quotes": 4,
+   "bookmarks": 95,
+   "views": 16230
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "MedGemma 2 is our most advanced multimodal open model for health AI developers.\n\nBuilt on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify."
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3514",
+  "serial": 3514,
+  "serial_display": "#003514",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2128594100295537033",
+  "source_native_id": "2128594100295537033",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-03T20:55:55Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دراسة: تكلفة النموذج لا تضمن دقة أعلى في مهام الوكلاء",
+  "arabic_summary": "عرضت rox_ai منهجية اختبار (benchmark) تُعطى فيه الوكلاء طلبات غامضة ومجلد بريد ومحادثات وسياسات وقاعدة CRM للتحديث، مع تغيّر الموقف أثناء المهمة. وجدت أن أفضل خمسة نماذج متقاربة جدًا في نسبة النجاح رغم أن تكلفة التشغيل بينها تتفاوت بنحو 22 ضعفًا.",
+  "detailed_explanation": "تصف rox_ai في هذا القياس بيئة اختبار واقعية لوكلاء الذكاء الاصطناعي: يُعطى الوكيل طلبًا غامضًا، ومجلدًا يحوي رسائل بريد ونصوص محادثات وسياسات غير مصنّفة، إضافة إلى نظام CRM يجب تحديثه بناءً على هذه المعطيات. وأثناء تنفيذ المهمة تصل رسائل جديدة تغيّر الصورة، في محاكاة لصفقة حيّة تتطور باستمرار.\n\nيُقيَّم أداء الوكلاء عبر حكم من نموذج لغوي (LLM judge) إلى جانب فحوصات حتمية (deterministic) على قاعدة CRM للتأكد من صحة التحديثات.\n\nالنتيجة اللافتة أن أفضل خمسة نماذج في هذا الاختبار كانت متقاربة جدًا في نسبة النجاح — بفارق لا يتجاوز 0.06 بينها — رغم أن تكلفة تشغيل كل مهمة تتفاوت بينها بمقدار يصل إلى 22 ضعفًا، ما يطرح تساؤلًا حول جدوى اختيار النماذج الأغلى لمثل هذه المهام.",
+  "why_it_matters": "يفيد من يبني أو يقيّم agents في مهام معقدة ومتغيرة، إذ يُظهر أن إنفاق أكثر على نموذج أغلى لا يعني بالضرورة دقة أفضل.",
+  "original_text": "RT @rox_ai: 1/ Under the hood: each task gives the agent a vague request, an unlabeled folder of emails, transcripts, and policies, and a CRM to update. To emulate a live deal, new messages change the picture mid-task. Agents are graded by an LLM judge and deterministic CRM checks.\n\nWe found that cost doesn’t always buy accuracy: the top five models sit within 0.06 of each other’s pass rate, but cost per run varies ~22x.\n\nFull methodology: https://t.co/FerGv6ofsD",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياسي لمقارنة الأداء"
+   },
+   {
+    "term": "LLM judge",
+    "ar": "نموذج لغوي يُستخدم للحكم على جودة مخرجات أخرى"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "بيانات وتحليلات",
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "rox_ai"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 56,
+  "metrics": {
+   "likes": 40,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 19,
+   "views": 11001
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3515",
+  "serial": 3515,
+  "serial_display": "#003515",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+  "source_native_id": "2128536778009108496",
+  "source_name": "Google DeepMind",
+  "source_site": "x.com",
+  "author": "GoogleDeepMind",
+  "published_at": "2026-12-03T17:08:08Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Google تطلق MedGemma 2 نموذجًا مفتوحًا متعدد الوسائط للصحة",
+  "arabic_summary": "أعلنت Google DeepMind عن MedGemma 2، وهو أحدث نموذج مفتوح متعدد الوسائط موجّه لمطوري تطبيقات الذكاء الاصطناعي الصحي، ومبني على نموذج Gemma 4. يساعد النموذج فرق التطوير على بناء تطبيقات تتيح للأطباء الرجوع إلى سجلات المرضى المصرّح بها والاستشهاد بإرشادات الرعاية القابلة للتحقق.",
+  "detailed_explanation": "MedGemma 2 مبني على نموذج Gemma 4 الأساسي، ويستهدف تحديدًا مطوري تطبيقات الصحة بالذكاء الاصطناعي. ميزته الأبرز هي دعم «الإشراف الإكلينيكي»، أي تمكين الأطباء من الرجوع إلى سجلات مرضى مصرّح بالوصول إليها، والتحقق من مصادر الإرشادات الطبية المستخدمة بدل الاعتماد الأعمى على مخرجات النموذج.\n\nكونه مفتوحًا ومتعدد الوسائط يعني قدرته على التعامل مع نصوص وصور طبية معًا، وهو أمر مهم في التشخيص المدعوم بالذكاء الاصطناعي. إتاحته كنموذج مفتوح بدل أن يكون حكرًا على منتج مغلق تمنح المطورين حرية أكبر في البناء والتخصيص لحالات استخدام صحية محددة.",
+  "why_it_matters": "إطلاق نموذج مفتوح متخصص في المجال الصحي يوسّع قدرة المطورين على بناء أدوات طبية بإشراف إكلينيكي، وهو قطاع حساس يحتاج دقة وموثوقية أعلى من النماذج العامة.",
+  "original_text": "MedGemma 2 is our most advanced multimodal open model for health AI developers.\n\nBuilt on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify.",
+  "glossary": [
+   {
+    "term": "multimodal",
+    "ar": "متعدد الوسائط"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "صحة"
+  ],
+  "entities": [
+   "Google DeepMind",
+   "MedGemma 2",
+   "Gemma 4"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2629,
+   "replies": 178,
+   "reposts": 307,
+   "quotes": 98,
+   "bookmarks": 896,
+   "views": 217240
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3516",
+  "serial": 3516,
+  "serial_display": "#003516",
+  "source_type": "x",
+  "source_url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+  "source_native_id": "2128621163396088106",
+  "source_name": "ClaudeDevs",
+  "source_site": "x.com",
+  "author": "ClaudeDevs",
+  "published_at": "2026-12-03T22:43:27Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Anthropic تطلق Terraform provider رسميًا في نسخة Beta عامة",
+  "arabic_summary": "أعلنت Anthropic إتاحة مزوّد Terraform الخاص بها في نسخة Beta عامة، ما يتيح تعريف Claude Managed Agents ومساحات العمل والأعضاء كشيفرة برمجية، مع إمكانية ضبط إصداراتها مع باقي البنية التحتية ومراجعة كل تغيير عبر الأمر terraform plan.",
+  "detailed_explanation": "أطلقت Anthropic رسميًا نسخة Beta عامة من مزوّد Terraform الخاص بها، وهي أداة تتيح للمطورين تعريف الموارد المرتبطة بـ Claude مثل Claude Managed Agents، ومساحات العمل (workspaces)، والأعضاء، باعتبارها شيفرة برمجية قابلة للضبط والإصدار.\n\nهذا يعني إمكانية دمج إعدادات وكلاء Claude مباشرة ضمن مستودع البنية التحتية الخاص بالفريق، مع تتبع الإصدارات (versioning) بنفس الطريقة التي تُدار بها الخوادم والموارد السحابية الأخرى.\n\nكما تتيح الأداة مراجعة كل تغيير قبل تنفيذه عبر الأمر المعتاد terraform plan، ما يمنح فرق DevOps طبقة تحكم ومراجعة قبل تفعيل أي تعديل على الوكلاء أو مساحات العمل. يمكن تفعيلها بضبط anthropics/anthropic كمزوّد (provider) في إعدادات Terraform.",
+  "why_it_matters": "يتيح للفرق التقنية إدارة وكلاء Claude وبنيتهم كجزء من ممارسات DevOps المعتادة، ما يسهل التوسع والتحكم المؤسسي في الوكلاء.",
+  "original_text": "The Anthropic Terraform provider is now in public beta.\n\nDefine Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.\n\nSet `anthropics/anthropic` as a provider to try it. https://t.co/pQi0HmVyb4",
+  "glossary": [
+   {
+    "term": "Terraform provider",
+    "ar": "مزوّد يتيح إدارة موارد خدمة معينة عبر Terraform"
+   },
+   {
+    "term": "Terraform plan",
+    "ar": "أمر يعرض معاينة للتغييرات قبل تطبيقها"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Anthropic",
+   "Claude",
+   "Terraform"
+  ],
+  "change_types": [
+   "New Release",
+   "Beta / Preview"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 4803,
+   "replies": 144,
+   "reposts": 311,
+   "quotes": 150,
+   "bookmarks": 3083,
+   "views": 440153
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "terraform-anthropic",
+  "also_reported": [
+   {
+    "author": "SamiBizConsult",
+    "url": "https://x.com/SamiBizConsult/status/2128623126149996994"
+   },
+   {
+    "author": "Abdullah4AI",
+    "url": "https://x.com/Abdullah4AI/status/2128647600417202626"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3517",
+  "serial": 3517,
+  "serial_display": "#003517",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2128494587337384267",
+  "source_native_id": "2128494587337384267",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-03T14:20:29Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ظهور إشارات لنموذج Qwen4-27B على GitHub قبل إطلاقه الرسمي",
+  "arabic_summary": "ظهر اسم Qwen4-27B في نقاشات المطورين على GitHub مع إشارات لتجهيز دعمه في أدوات التشغيل، رغم أن علي بابا لم تحدد رسميًا موعد إطلاق هذه النسخة من نماذج Qwen4 مفتوحة الأوزان.",
+  "detailed_explanation": "ظهر اسم Qwen4-27B في نقاشات المطورين على GitHub مع إشارات إلى تجهيز دعمه في أدوات تشغيل النماذج محليًا، في حين سبق أن أعلنت علي بابا عزمها طرح نسخ أصغر من عائلة Qwen4 بأوزان مفتوحة، دون تحديد موعد رسمي لإطلاق نسخة 27B تحديدًا حتى الآن.\n\nيشير الكاتب إلى أن ما يهمه هو مقارنة أداء هذه النسخة بسابقتها Qwen3.8-27B، التي تقع في نفس فئة الحجم، من حيث التعامل مع الكود، واستهلاك الذاكرة، وسرعة الاستجابة بنفس الإعدادات. ويضيف أن نسخة Qwen4-Max أعطت لمحة عن قدرات الجيل الجديد، وأن الاختبار الحقيقي الذي يتطلع إليه هو قدرة النموذج على حل مشكلة برمجية فعلية من أول محاولة وبنفس استهلاك الذاكرة تقريبًا.",
+  "why_it_matters": "يهم هذا النموذج من يشغّل نماذج الذكاء الاصطناعي محليًا، إذ يتوقع الكاتب تحسنًا في التعامل مع الكود واستهلاك الذاكرة مقارنة بالجيل السابق بنفس فئة الحجم.",
+  "original_text": "هلا والله ! Qwen4-27B ظهر على غيت هب ! \n\nإذا تشغّل نماذج الذكاء الاصطناعي على جهازك، فيه اسم جديد يستاهل تتابعه.\n\nاسم Qwen4-27B ظهر في نقاشات المطورين على غيت هب، مع إشارات لتجهيز دعمه في أدوات التشغيل. وعلي بابا سبق وقالت إنها بتطرح نسخ أصغر من عائلة Qwen4 بأوزان مفتوحة. إلى الآن موعد إطلاق نسخة 27B بالتحديد باقي ما تحدد رسميًا. GitHub\nاللي يهمني هنا وش بيقدم على جهازك مقارنة بـ Qwen3.8-27B، خصوصًا إن الاثنين بنفس فئة الحجم. أبي أشوف كيف يتعامل مع الكود، كم يحتاج ذاكرة، وكم ياخذ وقت عشان يرد على نفس الطلب بنفس الإعدادات. GitHub\n\nنسخة Qwen4-Max أعطتنا لمحة عن الجيل الجديد، وأكثر شي ودي أجربه في نسخة 27B هو إصلاح مشكلة فعلية في مشروع برمجي. لو حلّها من أول محاولة وبنفس استهلاك الذاكرة تقريبًا، التحديث بيصير مغري.",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Qwen4",
+   "علي بابا",
+   "GitHub"
+  ],
+  "change_types": [
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 47,
+  "metrics": {
+   "likes": 11,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 10,
+   "views": 2074
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3518",
+  "serial": 3518,
+  "serial_display": "#003518",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2128561750593376402",
+  "source_native_id": "2128561750593376402",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-03T18:47:22Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Google تطلق Pillowfort لتحويل الرسومات إلى ألعاب تفاعلية",
+  "arabic_summary": "أطلقت Google أداة تجريبية باسم Pillowfort تحوّل فكرة أو رسمة إلى لعبة ثنائية أو ثلاثية الأبعاد دون حاجة لخبرة برمجية. يمكن للمستخدم إيقاف اللعبة وتحديد عنصر على الشاشة لتعديله بالرسم أو الكلام، ومشاركة اللعبة برابط أو تنزيل المشروع كاملًا للعمل عليه خارج الأداة.",
+  "detailed_explanation": "تتيح أداة Pillowfort الجديدة من Google تحويل الأفكار أو الرسومات اليدوية إلى ألعاب تفاعلية ثنائية أو ثلاثية الأبعاد، موجهة لصناع الألعاب دون الحاجة لخبرة برمجية مسبقة.\n\nتتميز الأداة بإمكانية إيقاف اللعبة أثناء التطوير وتحديد عنصر معيّن على الشاشة مباشرة لتعديله بالرسم أو عبر الكلام، بدلًا من وصف التغيير بالكامل عبر محادثة نصية. كما يمكن مشاركة اللعبة برابط مباشر، وإعادة استخدام أو تعديل نسخ من ألعاب أنشأها آخرون، أو تنزيل المشروع كاملًا لمواصلة العمل عليه خارج الأداة.\n\nالأداة متاحة حاليًا كتجربة مجانية بحدود استخدام لمن هم فوق 18 عامًا في دول محددة فقط، والسعودية ليست ضمن الإطلاق الحالي رغم إمكانية التسجيل في قائمة الانتظار.",
+  "why_it_matters": "تخفض هذه الأداة حاجز الدخول لصناعة الألعاب التفاعلية، لكنها ما زالت تجربة محدودة جغرافيًا وعمريًا ولم تصل للسعودية بعد.",
+  "original_text": "🎮 Google أطلقت Pillowfort أداة تجريبية تحوّل فكرتك أو رسمتك إلى لعبة ثنائية أو ثلاثية الأبعاد بدون خبرة برمجية\n\n✍️ توقف اللعبة وتحدد على الشاشة وش تبي تغيّره بالرسم أو الكلام بدل ما تعدّل كل شيء بالمحادثة\n\n🔗 تقدر تشارك لعبتك برابط وتعدّل نسخ من ألعاب غيرك أو تنزّل مشروعك كامل وتكمل عليه برا الأداة\n\n🧪 متاحة كتجربة مجانية بحدود استخدام لعمر 18 سنة وفوق في دول محددة\n\n🇸🇦 السعودية مو ضمن الإطلاق الحالي لكن تقدر تسجّل بقائمة الانتظار",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Google",
+   "Pillowfort"
+  ],
+  "change_types": [
+   "Beta / Preview",
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 44,
+  "metrics": {
+   "likes": 11,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 9,
+   "views": 1951
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at https://t.co/Xqf9q3DZxM! Available for 18+ in supported countries."
+  },
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "GoogleLabs",
+    "url": "https://x.com/GoogleLabs/status/2128554301614420249"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3519",
+  "serial": 3519,
+  "serial_display": "#003519",
+  "source_type": "x",
+  "source_url": "https://x.com/ollama/status/2128693037203419444",
+  "source_native_id": "2128693037203419444",
+  "source_name": "ollama",
+  "source_site": "x.com",
+  "author": "ollama",
+  "published_at": "2026-12-04T03:29:03Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج Qwen4-35B-A3B متاح الآن على Ollama محليًا",
+  "arabic_summary": "أصدرت Alibaba Qwen نموذج Qwen4-35B-A3B، وهو نموذج متعدد الوسائط من نوع MoE بإجمالي 35 مليار معامل (3 مليارات نشطة فقط)، ويدعم نافذة سياق تصل إلى مليون Token. أتاحته Ollama للتشغيل المحلي مع دعم مباشر لـ Claude Code وHermes Agent.",
+  "detailed_explanation": "النموذج مبني بمعمارية Mixture-of-Experts حيث يبلغ إجمالي المعاملات 35 مليارًا لكنه ينشّط 3 مليارات فقط عند الاستدلال، ما يقلّل الحاجة لموارد حوسبة ضخمة مقارنة بالنماذج الكثيفة المماثلة في الحجم.\n\nيدعم النموذج فهم الصور إلى جانب النص، وله نافذة سياق أصلية تصل إلى مليون Token، وهو ما يجعله مناسبًا لتحليل المستندات الطويلة والمهام المؤسسية المعقدة.\n\nإتاحته عبر Ollama مع أوامر مباشرة لتشغيله ضمن Claude Code وHermes Agent يجعله خيارًا عمليًا لمن يريد دمج نموذج مفتوح الوزن (Apache 2.0) في سير عمل وكيل محلي دون الاعتماد الكامل على نماذج مغلقة.",
+  "why_it_matters": "يتيح تشغيل نموذج قوي في الأكواد والمهام الوكيلية على الجهاز الشخصي دون الاعتماد على خدمات سحابية، مع كفاءة عالية مقارنة بحجمه.",
+  "original_text": "Qwen4-35B-A3B from @Alibaba_Qwen is now available on Ollama! \n\nStrong coding and agentic skills with image understanding that runs on your own device. \n\nollama run qwen4\n\nClaude Code: \nollama launch claude --model qwen4 \n\nHermes Agent: \nollama launch hermes --model qwen4",
+  "glossary": [
+   {
+    "term": "MoE",
+    "ar": "مزيج من الخبراء — معمارية تنشّط جزءًا من معاملات النموذج فقط عند كل استدلال"
+   },
+   {
+    "term": "Context Window",
+    "ar": "نافذة السياق — مقدار النص الذي يستطيع النموذج معالجته دفعة واحدة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Ollama",
+   "Alibaba Qwen",
+   "Claude Code",
+   "Hermes Agent"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 74,
+  "metrics": {
+   "likes": 231,
+   "replies": 35,
+   "reposts": 23,
+   "quotes": 10,
+   "bookmarks": 50,
+   "views": 28492
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉\n\n⚡ Qwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\n- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3520",
+  "serial": 3520,
+  "serial_display": "#003520",
+  "source_type": "x",
+  "source_url": "https://x.com/itsPaulAi/status/2128495928264806408",
+  "source_native_id": "2128495928264806408",
+  "source_name": "Paul Couvert",
+  "source_site": "x.com",
+  "author": "itsPaulAi",
+  "published_at": "2026-12-03T14:25:49Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج مفتوح المصدر صغير يعمل على الهاتف بكفاءة عالية",
+  "arabic_summary": "نموذج MiniCPM5-15B-A2.5B مفتوح المصدر يعمل بفعالية تقارب نماذج أكبر منه بـ12 ضعفًا من حيث المعاملات النشطة، ويمكن تشغيله على أجهزة محدودة الموارد مثل الآيفون. يتميز بقدرات وكيل قوية تعمل بالكامل دون اتصال بالإنترنت.",
+  "detailed_explanation": "النموذج يحمل 15 مليار معامل إجمالي لكن يُفعّل منها 2.5 مليار فقط عند الاستدلال، ما يجعله خفيفًا بما يكفي للعمل على أجهزة محدودة الذاكرة والمعالجة مثل الهواتف الذكية.\n\nرغم صغر حجمه الفعّال، يتفوق في الترتيب على نماذج تستخدم معاملات نشطة أكبر بـ12 ضعفًا تقريبًا، وفقًا لمؤشر Artificial Analysis للذكاء، محتلًا المرتبة الأولى بين النماذج دون 20 مليار معامل عبر 36 اختبار قياس.\n\nيتوافق النموذج مع أدوات تشغيل الوكلاء الشائعة مثل Codex وClaude Code وDeepSeek harness، ويتميز بقدرات وكيل قوية تعمل بالكامل دون اتصال بالإنترنت، ما يفتح الباب لاستخدامات خصوصية وسرعة استجابة أعلى.",
+  "why_it_matters": "يعكس اتجاهًا متسارعًا نحو نماذج صغيرة فعالة تعمل محليًا على الأجهزة، ما يقلّل الاعتماد على الخوادم السحابية للمهام اليومية.",
+  "original_text": "Wow local AI is evolving sooo fast\n\nThis new open-source model can run on an iphone... \n\nWhile being better than models with 12x more active parameters!!\n\n> only 2.5B active parameters\n> strong agent capabilities 100% offline\n> compatible with codex/claude code/deepseek harness\n\nThis must be your default model for basically everything.\n\nVideo incoming to showcase its capabilities",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "MiniCPM5"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 54,
+   "replies": 11,
+   "reposts": 12,
+   "quotes": 0,
+   "bookmarks": 52,
+   "views": 7740
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "📢 Meet MiniCPM5-15B-A2.5B, an open-source foundation model for on-device agents.\n\nWith 15B total parameters and just 2.5B active parameters, it brings strong reasoning and agent capabilities to devices with limited memory and compute.\n\nHighlights:\n🧠Capability Density: Ranked #1 among models under 20B on the @ArtificialAnlys Intelligence Index v5.0.2 with a score of 11, and #1 across 36 benchmarks "
+  },
+  "cluster_id": "minicpm5",
+  "also_reported": [
+   {
+    "author": "itsPaulAi",
+    "url": "https://x.com/itsPaulAi/status/2128652483597849080"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3521",
+  "serial": 3521,
+  "serial_display": "#003521",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2128589417422234085",
+  "source_native_id": "2128589417422234085",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-03T20:37:19Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج BrainLLM يحوّل إشارات الدماغ إلى محتوى مرئي",
+  "arabic_summary": "أطلقت شركة ناشئة اسمها Sabi نموذجًا مدرَّبًا على 60 ألف ساعة من تسجيلات الدماغ، يقرأ إشارات EEG من شخص يرتدي سماعة أثناء قراءة أو مشاهدة مقطع، ويكتب ما كان ينظر إليه مفهومًا بمفهوم مع درجة ثقة، ثم يمرر ذلك لنموذج صورة أو موسيقى أو كود لتوليد ناتج مرئي أو سمعي.",
+  "detailed_explanation": "تعتمد الفكرة على تدريب نموذج على كمية ضخمة من تسجيلات EEG لربط الأنماط العصبية بمحتوى معين كان الشخص يراه أو يسمعه، بحيث يمكن لاحقًا التقاط إشارات دماغ شخص جديد وفك تشفيرها إلى مفاهيم نصية مصحوبة بدرجة ثقة.\n\nالمخرجات النصية تُمرَّر بعد ذلك إلى نماذج توليد أخرى مثل نماذج الصور أو الموسيقى أو الكود، لتحويل ما قرأه الدماغ من الفكرة المجردة إلى محتوى ملموس يمكن رؤيته أو سماعه، في ما يشبه تحويل الدماغ نفسه إلى واجهة Prompt.\n\nالتجربة أُجريت على بيانات من 6 أشخاص فقط حتى الآن، وهي لا تزال في مرحلة مبكرة مع عرض توضيحي حي متاح للتسجيل.",
+  "why_it_matters": "تجربة مبكرة تُظهر إمكانية تحويل إشارات الدماغ مباشرة إلى مدخلات قابلة للاستخدام في نماذج توليدية أخرى، وهو تطور بحثي بعيد لكنه يفتح أفقًا جديدًا للتفاعل مع الذكاء الاصطناعي.",
+  "original_text": "this might be the wildest thing i've seen today\n\na startup called Sabi trained a model on about 60,000 hours of brain recordings\nsomeone puts on an EEG cap\n > they read a page or watch a clip for 10 seconds \n> the model never sees the screen, only their brain signals \n> it writes back what they were looking at, concept by concept, each with a confidence score\n\n> then it passes that to an image, music or code model and turns it into something you can actually see or hear\n\nyour brain just basically became a prompt",
+  "glossary": [
+   {
+    "term": "Prompt",
+    "ar": "موجّه"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Sabi",
+   "BrainLLM"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 73,
+  "metrics": {
+   "likes": 116,
+   "replies": 8,
+   "reposts": 26,
+   "quotes": 1,
+   "bookmarks": 103,
+   "views": 12479
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "today we launched BrainLLM.\n\nit reads from someone’s brain signals (EEG) and tells you what they were thinking.\n\nwe gave it EEG from 6 people. find out what they were thinking → https://t.co/QI4ew3Z0h2\n\nfor a live demo, sign up on the website. https://t.co/KqVupqW2h6"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3522",
+  "serial": 3522,
+  "serial_display": "#003522",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2128712374811349358",
+  "source_native_id": "2128712374811349358",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-04T04:45:54Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "دراسة Anthropic عن أثر الذكاء الاصطناعي على جودة الحياة والمهارات",
+  "arabic_summary": "دراسة من Anthropic تبيّن أن 86% من المستخدمين يستخدمون الذكاء الاصطناعي بقرار واعٍ، بينما يستخدمه 38% أحيانًا بدافع العادة. كما أبلغ ربع الشباب عن تراجع في إحدى مهاراتهم، وتخلص الدراسة إلى أن جودة الحياة ترتبط بكيفية الاستخدام أكثر من مدته.",
+  "detailed_explanation": "تستند البطاقة إلى دراسة لشركة Anthropic رصدت أنماط استخدام الذكاء الاصطناعي وربطتها بجودة الحياة. النتائج الرقمية الأساسية: 86% يستخدمونه بقرار واعٍ، و38% يستخدمونه أحيانًا بدافع العادة فقط، و25% من الشباب أبلغوا عن تراجع في إحدى مهاراتهم نتيجة الاستخدام.\n\nالخلاصة التي يطرحها الكاتب هي أن جودة الحياة لا ترتبط بمدة استخدام الذكاء الاصطناعي بقدر ما ترتبط بكيفية استخدامه، وهو ما يدعو إلى التفكير في ثلاث نقاط: أثره على القدرات والمهارات الشخصية، المفاضلة بين وفرة الإنتاج والفاعلية الحقيقية، والمفاضلة بين الوقت الموفر والقيمة الفعلية المتحققة.",
+  "why_it_matters": "يثير هذا النوع من القياس أسئلة حول الاعتماد المفرط على الذكاء الاصطناعي وأثره على المهارات البشرية، وهو ما يهم أي شخص يفكر في كيفية دمج هذه الأدوات في عمله اليومي.",
+  "original_text": "الذكاء الاصطناعي وجودة حياتنا وقدراتنا\n\nفي دراسة حديثة لـ Anthropic حول تأثير الذكاء الاصطناعي على جودة الحياة:\n\n• 86% يستخدمونه بقرار واعي\n• 38% يستخدمونه أحيانًا بدافع العادة\n• 25% من الشباب أبلغوا عن تراجع إحدى مهاراتهم\n\n جودة الحياة ترتبط بكيفية استخدام الذكاء الاصطناعي أكثر من مدة استخدامه.\n\nاعتقد من المهم الآن النظر الى:\n- ماذا يعني الـ AI لقدراتنا ومهاراتنا.\n- وفرة الانتاج مقابل الفاعلية والاثر\n- الوقت والجهد مقابل القيمة.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Anthropic"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 33,
+  "metrics": {
+   "likes": 8,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 1174
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3523",
+  "serial": 3523,
+  "serial_display": "#003523",
+  "source_type": "x",
+  "source_url": "https://x.com/vercel/status/2128575914392813741",
+  "source_native_id": "2128575914392813741",
+  "source_name": "Vercel",
+  "source_site": "x.com",
+  "author": "vercel",
+  "published_at": "2026-12-03T19:43:39Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Vercel تؤكد دعمها تشفير ما بعد الحوسبة الكمومية منذ 2025",
+  "arabic_summary": "أعلنت Vercel أنها تلتزم بالفعل بإرشادات وكالة الأمن القومي الأمريكية (NSA) الصادرة في 2 ديسمبر بشأن التشفير المقاوم للحوسبة الكمومية، دون أي إجراء مطلوب من العملاء. النطاقات حصلت على تشفير TLS هجين مقاوم للكم منذ 7 نوفمبر 2025، وبيئات التشغيل تدعمه في الاتصالات الصادرة.",
+  "detailed_explanation": "الإعلان يوضح أن Vercel سبقت متطلبات NSA الجديدة بتطبيق تشفير TLS هجين (يجمع بين الخوارزميات التقليدية والمقاومة للكم) على النطاقات منذ نهاية 2025. هذا النوع من التشفير الهجين يحمي من مخاطر مستقبلية محتملة حين تصبح الحواسيب الكمومية قادرة على كسر التشفير التقليدي.\n\nكون الشركة تؤكد عدم الحاجة لأي إجراء من العملاء يجعل هذا خبرًا طمأنينيًا بالدرجة الأولى لمستخدمي المنصة، إذ لا يتطلب تغييرًا في الإعداد أو الكود، لكنه مهم لمن يهتم بالجانب الأمني للبنية التحتية التي يعتمد عليها.",
+  "why_it_matters": "هذا يمسّ أمن منصة Vercel التي قد يستخدمها عزيز لاستضافة مشاريعه، ويطمئن المطورين بأن لا حاجة لأي تغيير من جهتهم لمواكبة معايير التشفير الجديدة.",
+  "original_text": "Vercel already follows the NSA's December 2 post-quantum guidance, with no action required by customers.\n\nDomains received hybrid post-quantum TLS by default on November 7, 2025, and runtimes support it for outgoing calls.\n\nWe are actively monitoring advances in cryptography and auditing our systems accordingly. Read more in the blog post ↓\n\nhttps://t.co/KAzA4gOnpZ",
+  "glossary": [
+   {
+    "term": "post-quantum cryptography",
+    "ar": "التشفير المقاوم للحوسبة الكمومية"
+   },
+   {
+    "term": "TLS",
+    "ar": "بروتوكول أمان طبقة النقل"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Vercel",
+   "NSA"
+  ],
+  "change_types": [
+   "Security",
+   "Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 76,
+  "metrics": {
+   "likes": 332,
+   "replies": 19,
+   "reposts": 40,
+   "quotes": 5,
+   "bookmarks": 37,
+   "views": 19287
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3524",
+  "serial": 3524,
+  "serial_display": "#003524",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAI/status/2128551052429635794",
+  "source_native_id": "2128551052429635794",
+  "source_name": "OpenAI",
+  "source_site": "x.com",
+  "author": "OpenAI",
+  "published_at": "2026-12-03T18:04:52Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "OpenAI تشرح منهجيتها في قياس مواءمة النماذج",
+  "arabic_summary": "نشرت OpenAI شرحًا لمنهجيتها في قياس alignment، تجمع فيه بين تقييمات على مهام ثابتة، ومراقبة أثناء التدريب والنشر الداخلي، وتدقيقًا عدائيًا لاستخراج الإخفاقات. تقول إن أدلة المواءمة من جيل سابق قد لا تكفي لتقييم الجيل التالي من النماذج.",
+  "detailed_explanation": "تصف OpenAI في منشورها ثلاث طرائق متكاملة لقياس المواءمة (alignment): التقييمات على مهام محددة سلفًا، والمراقبة المستمرة أثناء التدريب والنشر الداخلي للنموذج، وأخيرًا التدقيق العدائي الذي يحاول استدراج النموذج لإظهار سلوكيات غير مرغوبة.\n\nالنقطة الجوهرية في المنشور أن كل طريقة من هذه الثلاث لها حدودها الخاصة، ولا تكفي وحدها، لكن مجموعها يعطي دليلاً أقوى يُستخدم في قرار متى وكيف يُطلق نموذج جديد.\n\nكما تشير OpenAI إلى أن الأدلة التي كانت كافية لإثبات مواءمة جيل من النماذج قد لا تصمد مع الجيل التالي الأكثر قدرة، ما يعني أن منهجية القياس نفسها تحتاج إلى تطوير مستمر مع تقدّم النماذج.",
+  "why_it_matters": "يهم من يتابع كيفية تقييم الشركات لسلامة النماذج قبل الإطلاق، ويوضح أن معايير الثقة تتغير مع تقدّم القدرات.",
+  "original_text": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.\n\nAt OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. Each method has limitations, but together they provide stronger evidence for assessing misalignment risk and deciding when and how to release new models.\n\nAs model capabilities advance, evidence of alignment from one generation may no longer be enough for the next. We continue to invest in research to develop more reliable ways to measure alignment.\n\nhttps://t.co/IzpgL4t74F",
+  "glossary": [
+   {
+    "term": "Alignment",
+    "ar": "مواءمة النموذج مع النوايا المقصودة"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM",
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "OpenAI"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 98,
+  "metrics": {
+   "likes": 2148,
+   "replies": 390,
+   "reposts": 191,
+   "quotes": 76,
+   "bookmarks": 605,
+   "views": 291860
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://openai.com/index/how-we-measure-alignment/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3525",
+  "serial": 3525,
+  "serial_display": "#003525",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2128495804059115935",
+  "source_native_id": "2128495804059115935",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-03T14:25:19Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تسريب ملف داخلي من Google لبناء وكلاء باستخدام Gemini 4 Neon",
+  "arabic_summary": "يزعم المنشور تسريب ملف Notion داخلي من مهندس في Google يشرح كيفية بناء وكلاء (Agents) باستخدام Gemini 4 Neon ومكونات تسمى Carbon وHydrogen، ويذكر الكاتب أن استخدامه قلّل حد استهلاكه في Antigravity إلى النصف خلال يوم واحد.",
+  "detailed_explanation": "يشير المنشور إلى وجود ملف Notion يُزعم أنه داخلي من مهندس في Google، يشرح منهجية بناء وكلاء (Agents) اعتمادًا على نموذج Gemini 4 Neon، إلى جانب مكونات أو مفاهيم يسميها الكاتب Carbon وHydrogen دون تفصيل واضح لطبيعتها في النص نفسه.\n\nيذكر الكاتب أن تطبيق ما ورد في الملف أدى إلى خفض حد استهلاكه (usage limit) في أداة Antigravity بنسبة 50% خلال يوم واحد، وهو ادعاء شخصي غير مثبت من مصدر رسمي.\n\nيجدر التنبيه إلى أن طبيعة المحتوى كونه 'تسريبًا' تجعل درجة موثوقيته غير مؤكدة، ولا يوجد تأكيد من Google أو من مصدر رسمي على صحة الملف أو محتواه.",
+  "why_it_matters": "يطرح طريقة عملية مزعومة لبناء وكلاء أكثر كفاءة باستخدام Gemini، رغم أن مصدر المعلومة تسريب غير رسمي لا يمكن التحقق من صحته.",
+  "original_text": "f*ck, Google engineer just leaked internal Notion file for building agents with Gemini 4 Neon, Carbon, Hydrogen\n\n→ https://t.co/0N61lpdlss\n\ni’m begging you to paste it into your Antigravity - it cut my usage limit by 50% in a day https://t.co/6kVStIy5Pd",
+  "glossary": [
+   {
+    "term": "Usage limit",
+    "ar": "حد الاستخدام المسموح به للأداة"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini 4 Neon",
+   "Antigravity"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 240,
+   "replies": 21,
+   "reposts": 26,
+   "quotes": 3,
+   "bookmarks": 316,
+   "views": 19845
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://gemini-agents.notion.site"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "Gemini 4 Neon is the best Google model right now, and 99% of people use it at 20% of its power\n\nget 100% out of it by setting up the right harness.\n\nset up as team: Neon plans, Hydrogen types, a verifier checks)\n\nin this article, I show you how in 8 steps: https://t.co/Vj58sF2XNV"
+  },
+  "cluster_id": "gemini-notion-leak",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2128541037086052545"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3526",
+  "serial": 3526,
+  "serial_display": "#003526",
+  "source_type": "x",
+  "source_url": "https://x.com/LangChain/status/2128555066651000864",
+  "source_native_id": "2128555066651000864",
+  "source_name": "LangChain",
+  "source_site": "x.com",
+  "author": "LangChain",
+  "published_at": "2026-12-03T18:20:49Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "LangSmith Engine يضيف ميزة Goals لتحسين الوكلاء تلقائيًا",
+  "arabic_summary": "أضافت LangChain ميزة جديدة اسمها Goals إلى أداة LangSmith Engine، تتيح للمستخدم وصف هدف تحسين بلغة طبيعية (مثل خفض التكلفة أو تقليل الأخطاء)، فيقدّم Engine توصيات محددة لتعديل الوكيل وتتبّع أثرها على مقياس الهدف المحدَّد.",
+  "detailed_explanation": "الميزة الجديدة تعمل ضمن منصة LangSmith Engine، وهي أداة سبق أن قدّمتها LangChain لأتمتة هندسة الوكلاء عبر تحليل آثار التنفيذ (traces) واكتشاف الثغرات.\n\nمع Goals، يصف المستخدم هدفًا بلغة طبيعية ويختار مقياسًا مستهدفًا لتتبعه، ثم يحصل على توصيات تغيير مجمّعة حسب الهدف، مع إمكانية متابعة أثر كل تغيير على المقياس المحدد بمرور الوقت.\n\nبحسب تغريدات الفريق الداخلي، استُخدمت الميزة لتحسين زمن استجابة وكيل داخلي، حيث كشف Engine عن عشر مشكلات أدت إلى خفض متوسط الكمون بمقدار خمس ثوانٍ، ما يوضح الفائدة العملية للميزة في بيئات إنتاجية حقيقية.",
+  "why_it_matters": "يقلّل الجهد اليدوي في تشخيص مشاكل الوكلاء وتحسينها عبر أتمتة حلقة المراقبة والتحليل والتوصية، وهو اتجاه مهم في أدوات بناء الوكلاء.",
+  "original_text": "New in LangSmith Engine: Goals.\n\nTell Engine what you want to improve in your agent, and it will provide targeted recommendations to drive progress against that goal.\n\n1️⃣ Describe your goal in plain language and select a target metric to track\n\n2️⃣ Get and review recommended agent changes, grouped by goal\n\n3️⃣ Track the impact of your changes on the goal metric",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل — برنامج ذكاء اصطناعي ينفّذ مهامًا بشكل شبه مستقل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "LangChain",
+   "LangSmith"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 68,
+  "metrics": {
+   "likes": 86,
+   "replies": 7,
+   "reposts": 17,
+   "quotes": 15,
+   "bookmarks": 40,
+   "views": 25690
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "langsmith-engine-goals",
+  "also_reported": [
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128592340398768352"
+   },
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128587629843341332"
+   },
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128583803560218931"
+   },
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128583604137578619"
+   },
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128568652329066604"
+   },
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2128564950918455393"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3527",
+  "serial": 3527,
+  "serial_display": "#003527",
+  "source_type": "x",
+  "source_url": "https://x.com/Wa7d_ai/status/2128504535584809161",
+  "source_native_id": "2128504535584809161",
+  "source_name": "مجتمع واحد",
+  "source_site": "x.com",
+  "author": "Wa7d_ai",
+  "published_at": "2026-12-03T15:00:01Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "OpenAI تطرح ميزة Dots لمشتركي ChatGPT Plus",
+  "arabic_summary": "أتاحت OpenAI ميزة Dots لمشتركي ChatGPT Plus وPro وBusiness، وهي وكيل يعمل في الخلفية على جهاز سحابي لإنجاز مهام بين المحادثات. يمكن للمستخدم رؤية ما يعمل عليه الوكيل وإيقافه، كما يستطيع تسجيل الدخول للمواقع نيابة عنه بإذنه عبر مدير كلمات المرور في ChatGPT أو 1Password.",
+  "detailed_explanation": "الميزة الجديدة المسماة Dots تحوّل ChatGPT من مساعد يجيب داخل المحادثة إلى وكيل قادر على تنفيذ مهام متعددة الخطوات في الخلفية، مع إمكانية متابعة التقدّم وإيقاف أي مهمة قيد التشغيل.\n\nمن أبرز القدرات أن Dots يمكنه تسجيل الدخول نيابة عن المستخدم إلى مواقع مختلفة، بالاعتماد على مديري كلمات المرور المدمجين أو خدمة 1Password، ما يوسّع نطاق المهام التي يمكن تفويضها له.\n\nالطرح تدريجي حاليًا، ويقتصر الدفع عبر Wallet على أمريكا فقط، بينما ميزة البريد الإلكتروني الخاص لكل Dot ما زالت قادمة قريبًا.",
+  "why_it_matters": "ميزة جديدة في ChatGPT تمنح المستخدمين وكيلًا يعمل بشكل مستقل، وهو تطوير مباشر في أداة يستعملها عزيز يوميًا.",
+  "original_text": "OpenAI وصّلت Dots لمشتركي ChatGPT Plus.\n\nتعطيه هدف، وهو يكمل الشغل بين المحادثات بجهازه السحابي الخاص، ويرجع لك بالنتيجة.\n\nوش الجديد:\n🔹 عرض النشاط: تشوف وش يشتغل عليه، وش خلّص، وش يراقبه بالخلفية، وتقدر توقف أي مهمة\n🔹 يسجل دخول للمواقع نيابة عنك بإذنك، من مدير كلمات المرور في ChatGPT أو 1Password\n🔹 إيميل خاص لكل Dot، وهذا لسا قريباً\n\nالتوفر:\n🔹 Plus وPro وBusiness\n🔹 الطرح تدريجي\n🔹 مشتريات Wallet لأمريكا فقط\n\nوش أول مهمة بتعطيها لـ Dots؟🤔",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "OpenAI",
+   "ChatGPT",
+   "1Password"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 26,
+  "metrics": {
+   "likes": 5,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 736
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3528",
+  "serial": 3528,
+  "serial_display": "#003528",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2128553093579030537",
+  "source_native_id": "2128553093579030537",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-03T18:12:58Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Intent-1 نموذج يجمع تفاصيل الطلب أثناء الكتابة لتسريع المساعدين",
+  "arabic_summary": "أطلقت MagicX نموذج Intent-1 الذي يجمع تفاصيل نية المستخدم أثناء كتابته، بحيث يصل الطلب كاملًا من أول رسالة بدل عدة جولات أسئلة توضيحية. يعالج كل حرف خلال 50 إلى 200 ميلي ثانية، ما يقلل عدد الرموز المستهلكة في كل مهمة.",
+  "detailed_explanation": "المشكلة التي يحاول Intent-1 حلّها هي أن كل سؤال توضيحي من المساعد يشكّل جولة إضافية، وكل جولة تعيد إرسال المحادثة كاملة، ما يزيد الوقت والتكلفة في المهام متعددة الخطوات كالحجوزات والتسوق والطلبات الغذائية.\n\nالنموذج يعمل أثناء كتابة المستخدم نفسه، فيجمع التفاصيل اللازمة تدريجيًا بمعدل معالجة يتراوح بين 50 و200 ميلي ثانية لكل حرف مكتوب، بحيث تصل الرسالة الأولى للمساعد محمّلة بكل ما يحتاجه لتنفيذ المهمة مباشرة دون أسئلة توضيحية إضافية، ما يقلل استهلاك الرموز إجمالاً.",
+  "why_it_matters": "يعالج مشكلة بطء المساعدين في المهام متعددة الخطوات مثل الحجز والتسوق، عبر تقليل جولات التوضيح التي تستهلك وقتًا ورموزًا.",
+  "original_text": "A lot of what you pay for in an AI assistant is the back-and-forth.\n\nThe problem: every follow-up question is another turn, and every turn resends the whole conversation.\n\nIntent-1 from MagicX collects those details while you type, so the assistant gets everything in the first message:\n\n• 50 to 200 ms per keystroke\n• no clarifying turns\n• far fewer tokens per task",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "رمز"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "MagicX",
+   "Intent-1"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 48,
+  "metrics": {
+   "likes": 19,
+   "replies": 2,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 9,
+   "views": 3866
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Today we are launching the first Intent Model that unlocks the next wave of assistants: \nReal-time assistants\n\nToday's assistants are often *slower* at completing multi-step tasks (like commerce, travel, food).\n\nNow, add Intent-1 to make assistants faster, and save token costs! https://t.co/pyH5Kww3id"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3529",
+  "serial": 3529,
+  "serial_display": "#003529",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2128591162822782983",
+  "source_native_id": "2128591162822782983",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-03T20:44:15Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GitHub Copilot يدعم ربط 17 خدمة جديدة عبر خوادم MCP موثّقة",
+  "arabic_summary": "أعلن GitHub أن بالإمكان الآن ربط 17 خدمة إضافية بـ Copilot عبر خوادم MCP موثّقة من GitHub، وذلك ضمن معاينة عامة متاحة لجميع خطط Copilot. من بين الخدمات المذكورة في المدونة Azure DevOps وTrello وCypress.",
+  "detailed_explanation": "الخطوة تندرج ضمن اتجاه عام لدمج MCP كبنية موحّدة لربط الأدوات الخارجية بمساعدات البرمجة، وGitHub يوفر هنا خوادم موثّقة رسميًا بدل الاعتماد على تكاملات طرف ثالث غير موثوقة. إتاحة الميزة في معاينة عامة لكل خطط Copilot يعني وصولًا واسعًا فوريًا وليس حصرًا على مستخدمين مختارين.\n\nذكر Trello تحديدًا بين الخدمات المدعومة يجعل هذا التحديث ذا صلة مباشرة بأدوات يستخدمها عزيز، إذ يمكن الآن ربط مهام Trello بسياق العمل داخل Copilot عبر MCP.",
+  "why_it_matters": "توسيع دعم MCP داخل Copilot يعني أن المطورين يمكنهم ربط أدوات العمل اليومية (مثل Trello) مباشرة بمساعد الكود، وهذا يمسّ أدوات يستخدمها عزيز فعليًا مثل GitHub وTrello.",
+  "original_text": "You can connect 17 more services to Copilot using GitHub-verified MCP servers. 🎉 Now in public preview for all Copilot plans.\nhttps://t.co/Uvg0RSdbLs https://t.co/eXpJtKpadw",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "GitHub Copilot",
+   "Trello",
+   "Azure DevOps",
+   "Cypress"
+  ],
+  "change_types": [
+   "New Integration",
+   "MCP Support",
+   "Beta / Preview"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 218,
+   "replies": 46,
+   "reposts": 31,
+   "quotes": 17,
+   "bookmarks": 68,
+   "views": 51406
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3530",
+  "serial": 3530,
+  "serial_display": "#003530",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2128612560392089607",
+  "source_native_id": "2128612560392089607",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-03T22:09:16Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "لوحة Figma تدخل ChatGPT للتصميم التعاوني المباشر",
+  "arabic_summary": "أصبح بالإمكان العمل على لوحة Figma مباشرة من داخل محادثة ChatGPT، مع إمكانية التعاون مع الفريق ومشاهدة تعديلاتهم فورًا. يمكن تحديد أي عنصر في التصميم وطلب تطوير عليه من ChatGPT وهو مدرك لسياقه، ثم إكمال التعديلات يدويًا داخل Figma نفسه.",
+  "detailed_explanation": "الميزة الجديدة تدمج لوحة Figma التفاعلية داخل واجهة ChatGPT، بحيث يمكن للمستخدم العمل على التصميم مباشرة من نفس المحادثة بدل التنقل بين تطبيقين منفصلين.\n\nتتيح الميزة التعاون المباشر مع أعضاء الفريق على نفس اللوحة، مع رؤية تعديلاتهم لحظة حدوثها. كما يمكن تحديد عنصر معيّن في التصميم وطلب من ChatGPT البناء عليه وهو يفهم سياقه داخل التصميم الكامل، وليس مجرد توليد صورة منفصلة. وبعد تدخل النموذج، يمكن للمستخدم إكمال تعديلاته يدويًا داخل Figma نفسه للحصول على تحكم كامل.",
+  "why_it_matters": "هذا يدمج توليد التصميم بالذكاء الاصطناعي مع أدوات التصميم الاحترافية الحقيقية بدل الاكتفاء بصور ثابتة، مما يسرّع عمل المصممين الذين يستخدمون ChatGPT في عملهم.",
+  "original_text": "🎨 لوحة Figma l وصلت داخل ChatGPT وتقدر تشتغل على التصميم من نفس المحادثة\n\n👥 تتعاون مع فريقك على نفس اللوحة وتشوف تعديلاتهم مباشرة\n\n🎯 تحدد أي عنصر وتطلب من ChatGPT يبني عليه وهو فاهم سياقه داخل التصميم\n\n✏️ وتقدر تكمل تعديلاتك بنفسك داخل Figma يعني مو مجرد صورة يولدها لك وخلاص",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Figma",
+   "OpenAI"
+  ],
+  "change_types": [
+   "New Integration",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 49,
+  "metrics": {
+   "likes": 13,
+   "replies": 1,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 12,
+   "views": 1981
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Hey ChatGPT, let’s make the infinite canvas more infinite\n\n→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma https://t.co/qHMT0cmyqd"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3531",
+  "serial": 3531,
+  "serial_display": "#003531",
+  "source_type": "x",
+  "source_url": "https://x.com/MistralAI/status/2128416994567348586",
+  "source_native_id": "2128416994567348586",
+  "source_name": "Mistral",
+  "source_site": "x.com",
+  "author": "MistralAI",
+  "published_at": "2026-12-03T09:12:10Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Mistral تطلق وسمًا مائيًا وأداة كشف للمحتوى المولَّد بالذكاء الاصطناعي",
+  "arabic_summary": "أتاحت Mistral ميزة وضع علامة مائية وكشفها للنصوص والملفات عبر منتجاتها وطبقة الاستدلال الخاصة بها. العلامة مفعّلة افتراضيًا في أداة Vibe، ومتاحة اختياريًا في Studio وAPI، مع أداة تحقق مستقلة على الإنترنت.",
+  "detailed_explanation": "الميزة تعمل على مستويين: التفعيل الافتراضي في منتج Vibe، والتفعيل الاختياري من قبل المطورين في Studio وعبر API. هذا يمنح المطورين خيار تضمين الوسم المائي في تطبيقاتهم الخاصة متى احتاجوا لذلك، بدل فرضه عالميًا.\n\nوجود أداة تحقق عامة على الإنترنت يسمح لأي شخص بفحص نص أو ملف لمعرفة ما إذا كان مولَّدًا بواسطة نماذج Mistral، وهي خطوة تضاف إلى جهود متفرقة في الصناعة لمواجهة إشكالية التمييز بين المحتوى البشري والمولَّد آليًا.",
+  "why_it_matters": "توفير وسم مائي وأداة تحقق رسمية من مزوّد نماذج كبير يمثل خطوة في اتجاه الشفافية بشأن مصدر المحتوى المولَّد، وهي قضية متصاعدة الأهمية مع انتشار النصوص المولَّدة آليًا.",
+  "original_text": "How do you know whether a text or a file was generated by AI?\n\nToday, Mistral is making output marking and detection available across its products and inference layer. \n\nMarking is on by default in Vibe, and in your hands in Studio and the API. Check a text or a file at https://t.co/zspJZwdb3n. \n\nRead our blog post on watermarking:  https://t.co/9gGv4GT6iY",
+  "glossary": [
+   {
+    "term": "watermarking",
+    "ar": "الوسم المائي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "تسويق ومحتوى"
+  ],
+  "entities": [
+   "Mistral AI",
+   "Vibe",
+   "Mistral Studio"
+  ],
+  "change_types": [
+   "New Feature",
+   "General Availability"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 489,
+   "replies": 89,
+   "reposts": 50,
+   "quotes": 46,
+   "bookmarks": 141,
+   "views": 33030
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "http://mistral.ai/verify",
+   "https://mistral.ai/news/content-authenticity/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3532",
+  "serial": 3532,
+  "serial_display": "#003532",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2128431078100922833",
+  "source_native_id": "2128431078100922833",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-03T10:08:08Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "أداة مفتوحة المصدر تمنح الوكلاء تحكمًا مباشرًا في Chrome",
+  "arabic_summary": "PinchTab أداة خفيفة مكتوبة بلغة Go تتيح للوكلاء التحكم في متصفح Chrome عبر HTTP API بسيط، تشمل النقر والكتابة والتنقل بين الصفحات وإدارة عدة نوافذ متصفح في آن واحد، مع استخراج محتوى منظم من الصفحات باستخدام رموز أقل بـ13 مرة مقارنة بطرق لقطات الشاشة.",
+  "detailed_explanation": "الأداة عبارة عن ملف تنفيذي صغير مكتوب بلغة Go، يوفر للوكلاء واجهة HTTP API بسيطة للتحكم المباشر بمتصفح Chrome، متجاوزًا الحاجة لالتقاط لقطات شاشة وتحليلها بصريًا وهي طريقة مكلفة من حيث الرموز.\n\nتشمل القدرات النقر والكتابة والتنقل بين المواقع، وإدارة عدة نوافذ متصفح بالتوازي، واستخراج محتوى منظم من صفحات الويب. وتذكر الأداة أنها تستهلك رموزًا أقل بنحو 13 مرة مقارنة بالطرق التي تعتمد على لقطات الشاشة، ما يجعلها خيارًا أكثر اقتصادًا لبناء وكلاء يتفاعلون مع الويب.",
+  "why_it_matters": "يحل مشكلة شائعة في بناء وكلاء تصفح الويب وهي استهلاك الرموز الهائل عند الاعتماد على لقطات الشاشة، بديل عملي خفيف الموارد.",
+  "original_text": "🚨 One of the biggest bottlenecks for AI agents just got solved by a tiny open-source tool.\n\nPinchTab is a lightweight Go binary that gives AI agents direct control over Chrome through a simple HTTP API.\n\nIt allows AI agents to:\n→ Click, type, and navigate websites.\n→ Manage multiple Chrome instances.\n→ Extract structured content from web pages.\n→ Use up to 13x fewer tokens compared to screenshot-based approaches.",
+  "glossary": [
+   {
+    "term": "API",
+    "ar": "واجهة برمجة تطبيقات"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "PinchTab",
+   "Chrome"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 57,
+  "metrics": {
+   "likes": 25,
+   "replies": 11,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 28,
+   "views": 3792
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "pinchtab",
+  "also_reported": [
+   {
+    "author": "CodeByPoonam",
+    "url": "https://x.com/CodeByPoonam/status/2128475455280074912"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3533",
+  "serial": 3533,
+  "serial_display": "#003533",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2128695361921294689",
+  "source_native_id": "2128695361921294689",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-04T03:38:18Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ديب سيك قد تحجب أوزان نماذجها التي تفشل في اختبارات السلامة",
+  "arabic_summary": "بحسب بلومبرغ، قد تمنع شركة DeepSeek إتاحة أوزان بعض أقوى نماذجها إذا فشلت في تقييمات السلامة، ما يعني عدم القدرة على تحميلها وتشغيلها محليًا. لو اتبعت شركات أخرى نفس النهج، قد تقل خيارات التشغيل المحلي للنماذج.",
+  "detailed_explanation": "يستند المنشور إلى تقرير لبلومبرغ يفيد بأن شركة DeepSeek قد تحجب أوزان بعض أقوى نماذجها إذا لم تجتز تقييمات السلامة الداخلية، بما يمنع المطورين من تحميل هذه النماذج وتشغيلها على أجهزتهم الخاصة كما كان معتادًا سابقًا مع نماذج مفتوحة الأوزان.\n\nيحذر الكاتب من أن هذا التوجه، لو تبنّته شركات أخرى أيضًا، سيقلّص خيارات التشغيل المحلي المتاحة للمطورين، ويزيد اعتمادهم على خدمات الشركات السحابية بدلًا من تشغيل النماذج بأنفسهم، وهو ما قد يرفع تكلفة استخدام الذكاء الاصطناعي بشكل عام، خاصة لمن يستخدمونه بكثافة عالية.",
+  "why_it_matters": "يهدد هذا التوجه خيار التشغيل المحلي المفتوح للنماذج القوية، ما قد يرفع تكلفة الاعتماد على خدمات الشركات السحابية خصوصًا للمستخدمين الكثيفين.",
+  "original_text": "ديب سيك ممكن تكتم بعض أقوى نماذجها. بحسب بلومبرغ، الشركة قد تحجب أوزان النماذج اللي ما تجتاز تقييمات السلامة، وهذا يعني إنك ما تقدر تحمّلها وتشغّلها على أجهزتك.\n\nلو شركات ثانية مشت بنفس الاتجاه، بتقل خيارات التشغيل المحلي، وبيزيد اعتماد المطورين على خدمات الشركات. وقتها ممكن ترتفع فاتورة تشغيل الذكاء الاصطناعي، خصوصًا للي يستخدمونه بكثافة.",
+  "glossary": [
+   {
+    "term": "model weights",
+    "ar": "أوزان النموذج"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "DeepSeek",
+   "Bloomberg"
+  ],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 26,
+  "metrics": {
+   "likes": 2,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 776
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3534",
+  "serial": 3534,
+  "serial_display": "#003534",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2128706415959347501",
+  "source_native_id": "2128706415959347501",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-04T04:22:13Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "الصين تختبر ضغط فيديو بالذكاء الاصطناعي عبر اتصال فضائي ضعيف",
+  "arabic_summary": "جرّبت الصين إرسال فيديو بدقة 1080p إلى الفضاء عبر اتصال بسرعة أقل من 100 كيلوبت في الثانية، باستخدام الذكاء الاصطناعي لضغط البيانات نحو 40 ضعفًا، ثم إعادة بناء الفيديو على القمر الصناعي قبل إرساله للأرض.",
+  "detailed_explanation": "يصف المنشور تجربة صينية لإرسال فيديو بجودة عالية عبر رابط اتصال ضعيف جدًا بمعايير الفيديو العادية (أقل من 100 كيلوبت في الثانية)، وذلك بالاعتماد على الذكاء الاصطناعي في ضغط البيانات بمعدل يصل إلى 40 ضعفًا قبل الإرسال، ثم إعادة بناء الفيديو من جديد على القمر الصناعي وإرساله إلى الأرض.\n\nيشير الكاتب إلى أن هذه التجربة قد تفيد مستقبلًا في حالات الكوارث والمناطق النائية التي تفتقر إلى بنية اتصالات تقليدية، لكنها تبقى حتى الآن تجربة بحثية ولم تتحول إلى خدمة تجارية.",
+  "why_it_matters": "لو نجحت هذه التقنية تجاريًا، فقد تحسّن الاتصالات في الكوارث والمناطق النائية التي تعاني من ضعف البنية التحتية، رغم أنها لا تزال في طور التجربة.",
+  "original_text": "الصين تختبر إرسال فيديو بدقة 1080p إلى الفضاء عبر اتصال يقل عن 100 كيلوبت في الثانية!\n\nالذكاء الاصطناعي ضغط البيانات بنحو 40 ضعف، ثم أعاد القمر الصناعي بناء الفيديو وأرسله إلى الأرض.\n\nتجربة قد تخدم الاتصالات في الكوارث والمناطق النائية، لكنها ليست خدمة تجارية بعد. https://t.co/xFC3MZvA25",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بيانات وتحليلات"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 35,
+  "metrics": {
+   "likes": 5,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 1082
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3535",
+  "serial": 3535,
+  "serial_display": "#003535",
+  "source_type": "x",
+  "source_url": "https://x.com/claudeai/status/2128554320027066723",
+  "source_native_id": "2128554320027066723",
+  "source_name": "Claude",
+  "source_site": "x.com",
+  "author": "claudeai",
+  "published_at": "2026-12-03T18:17:51Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ميزة Personal Finance في Claude تصل لكل مستخدمي الاشتراكات بأمريكا",
+  "arabic_summary": "أعلنت Claude أن ميزة «Personal Finance» أصبحت متاحة بنسخة beta لجميع مستخدمي خطط Pro وMax وUltra في الولايات المتحدة. الميزة تربط الحسابات المالية وتجيب عن أسئلة مالية بلغة طبيعية اعتمادًا على الأرصدة والمعاملات، بصلاحية قراءة فقط دون إمكانية التحكم بالأموال.",
+  "detailed_explanation": "الميزة تسمح بربط حسابات بنكية أو مالية مختارة، ليجيب Claude عن أسئلة حول الرصيد والمعاملات بلغة سهلة. الوصول للقراءة فقط، أي لا يمكن للنموذج تحريك الأموال أو إدارتها أو استثمارها، وهذا تصميم أمان متعمد لحصر المخاطر.\n\nالانتقال من مرحلة محدودة إلى طرحها لـ100% من مستخدمي الخطط المدفوعة في أمريكا يشير إلى أن الشركة واثقة من استقرار الميزة، وقد يكون مؤشرًا على توسعها لاحقًا لأسواق أخرى.",
+  "why_it_matters": "توسيع ميزة مالية حساسة لكل المستخدمين يعني دخول Claude مجال التطبيقات المالية الشخصية بشكل جدّي، وهو استخدام يومي محتمل لمن يعتمد على الأداة.",
+  "original_text": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Claude"
+  ],
+  "change_types": [
+   "General Availability",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 8222,
+   "replies": 388,
+   "reposts": 372,
+   "quotes": 158,
+   "bookmarks": 2151,
+   "views": 703518
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Introducing Personal Finance in Claude, in beta in the US.\n\nConnect the accounts you choose, and Claude answers your money questions in everyday language, from your own balances and transactions. Access is read-only, and Claude can't move, manage, or invest your money. https://t.co/V1JLYuWwrS"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3536",
+  "serial": 3536,
+  "serial_display": "#003536",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2128543216408662216",
+  "source_native_id": "2128543216408662216",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-03T17:33:43Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "منصة One تطرح طبقة ثقة مجانية لربط أدوات الوكلاء",
+  "arabic_summary": "أطلقت منصة One طبقة ثقة للوكلاء تتيح الاتصال بأكثر من 1100 منصة و160 ألف أداة مجانًا. الفكرة أن المستخدم يملك الاتصال بنفسه بدلاً من منح الوكلاء صلاحيات مفتوحة غير واضحة المصير.",
+  "detailed_explanation": "تقدّم الشركة فكرة إعادة توزيع ملكية اتصالات الوكلاء بالتطبيقات: بدلاً من أن يرث الوكيل صلاحيات غامضة بعد الربط، يملك المستخدم كل اتصال في حساب خاص به، فيسهل تتبّع من يملك صلاحية الوصول إلى ماذا.\n\nالمنصة توفر أكثر من 1100 تكامل مع منصات مختلفة و160 ألف أداة، وهي مفتوحة الاستخدام مجانًا، ما يجعلها خيارًا جذابًا لمن يبني وكلاء يحتاجون للتفاعل مع خدمات خارجية متعددة دون إدارة كل تكامل يدويًا.",
+  "why_it_matters": "يعالج مشكلة حقيقية في بناء الوكلاء وهي فوضى الصلاحيات وملكية الاتصالات، وهو مهم لمن يبني أنظمة وكلاء متعددة التكاملات.",
+  "original_text": "Agent builders just got 1,100+ app integrations, and it’s free https://t.co/dPy2fSTvxq",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "One"
+  ],
+  "change_types": [
+   "New Release",
+   "New Integration"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 10,
+   "replies": 3,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 5,
+   "views": 3619
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "We raised $7M for this moment.\n\nIntroducing One, the world's first trust layer for AI agents. 160,000+ tools. 1,100+ platforms. Free.\n\nIntegrations have always worked one way. You connect… and you go. After a while, no one can figure out who has access to what, and AI agents are inheriting all of it.\n\nSo we changed who owns the connection:\n\nYou.\n\nYou connect each app once, in an account that's you"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3537",
+  "serial": 3537,
+  "serial_display": "#003537",
+  "source_type": "x",
+  "source_url": "https://x.com/LangChain/status/2128519641387401321",
+  "source_native_id": "2128519641387401321",
+  "source_name": "LangChain",
+  "source_site": "x.com",
+  "author": "LangChain",
+  "published_at": "2026-12-03T16:00:03Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دورة جديدة من LangChain Academy عن تقييم الوكلاء",
+  "arabic_summary": "أطلقت LangChain دورة تعليمية مجانية بعنوان Improving Agents with Evals، تشرح كيفية بناء حلقة تحسين مستمر للوكلاء باستخدام Agent Evals ضمن منصة LangSmith.",
+  "detailed_explanation": "الدورة تركّز على استخدام Agent Evals داخل LangSmith لبناء حلقة تحسين مستمرة، وهي منهجية تساعد فرق التطوير على قياس أداء الوكلاء بشكل منظم بدل الاعتماد على ملاحظات غير منهجية.\n\nكونها مجانية ومتاحة عبر LangChain Academy يجعلها مدخلًا عمليًا لمن يريد تعلّم كيفية تقييم الوكلاء بدقة ضمن منصة LangSmith تحديدًا.",
+  "why_it_matters": "مورد تعليمي مجاني لمن يبني وكلاء ويريد تعلّم منهجية منظمة لتقييمهم وتحسينهم بدلًا من التجربة العشوائية.",
+  "original_text": "🚀 New LangChain Academy Course: Improving Agents with Evals \n\nLearn how to build a loop of continuous improvement with Agent Evals in LangSmith, our platform for observing and evaluating agents.\n\n💻 Enroll free: https://t.co/lgrDBWB8g5 https://t.co/eAs7yv0T8l",
+  "glossary": [
+   {
+    "term": "Evals",
+    "ar": "تقييمات — اختبارات منهجية لقياس جودة أداء النموذج أو الوكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "LangChain",
+   "LangSmith",
+   "LangChain Academy"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 80,
+  "metrics": {
+   "likes": 254,
+   "replies": 7,
+   "reposts": 31,
+   "quotes": 3,
+   "bookmarks": 212,
+   "views": 11890
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://academy.langchain.com/courses/improving-agents-with-evals"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3538",
+  "serial": 3538,
+  "serial_display": "#003538",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2128623719291773164",
+  "source_native_id": "2128623719291773164",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-03T22:53:37Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Scenario يطلق إضافة ChatGPT لإنتاج فيديو وصور وثلاثي الأبعاد",
+  "arabic_summary": "أطلقت Scenario إضافة (plugin) داخل ChatGPT تحوّل المحادثة إلى استوديو إبداعي: يحوّل السيناريو إلى لوحة قصة ومشاهد وتعليق صوتي وموسيقى، ويحوّل الرسم إلى شخصية ثلاثية الأبعاد متحركة قابلة للمشي والجري، مع إمكان تعليم الأداة أسلوبًا فنيًا محددًا يُحافظ عليه في كل الإنتاج.",
+  "detailed_explanation": "",
+  "why_it_matters": "يهم المصممين وصنّاع المحتوى المرئي لأنه يدمج توليد الفيديو والصور والنماذج ثلاثية الأبعاد داخل واجهة ChatGPT مباشرة عبر Plugin جديد.",
+  "original_text": "RT @Scenario_gg: We just turned ChatGPT into an entire creative studio.\n\nThe Scenario plugin is live and your chat now makes video, images and 3D.\n\nhttps://t.co/K0CkwYIt4R\n\n> one script turns into a storyboard, every shot, the voiceover and the score\n\n> one sketch becomes a rigged 3D character that walks, runs and dances\n\n> teach it your art style once and everything it makes stays on brand",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Scenario"
+  ],
+  "change_types": [
+   "New Release",
+   "New Integration"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 81,
+  "metrics": {
+   "likes": 252,
+   "replies": 17,
+   "reposts": 26,
+   "quotes": 3,
+   "bookmarks": 281,
+   "views": 25123
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3539",
+  "serial": 3539,
+  "serial_display": "#003539",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2128623126149996994",
+  "source_native_id": "2128623126149996994",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-03T22:51:15Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "رأي: دمج Terraform مع n8n لأتمتة وكلاء Claude لكل عميل",
+  "arabic_summary": "يطرح الكاتب فكرة استخدام مزوّد Anthropic Terraform الجديد مع أداة n8n لأتمتة إنشاء وكيل Claude مستقل لكل عميل، بذاكرة ومهارات وصلاحيات مخصصة، وإدارة آلاف الوكلاء مركزيًا. يرى أن هذا يقرّب نموذج الشركة الصغيرة التي تخدم آلاف العملاء بفريق تشغيلي محدود.",
+  "detailed_explanation": "",
+  "why_it_matters": "يطرح تصورًا عمليًا لتوسيع الأعمال باستخدام الوكلاء الآليين دون زيادة موازية في التكاليف التشغيلية.",
+  "original_text": "ماذا لو استطعت بناء شركة تخدم 10 آلاف عميل بفريق تشغيلي لا يتجاوز بضعة أشخاص؟\n\nإعلان Anthropic يجعل هذا النموذج أقرب للتطبيق.\n\nبدمج Terraform مع n8n، يمكنك أتمتة إنشاء وكيل مستقل لكل عميل، بذاكرة ومهارات وصلاحيات مخصصة، وإدارة آلاف الوكلاء مركزياً.\n\nالأثر التجاري كبير: انخفاض تكلفة خدمة العميل، وتسارع التوسع، وتحسن هوامش الربحية.\n\nأعتقد أن  المنافسة القادمة بين الشركات ستكون في قدرتها على مضاعفة الإيرادات دون مضاعفة التكاليف التشغيلية.",
+  "glossary": [
+   {
+    "term": "Terraform",
+    "ar": "أداة لإدارة البنية التحتية كشيفرة برمجية"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Anthropic",
+   "Claude",
+   "Terraform",
+   "n8n"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 45,
+  "metrics": {
+   "likes": 10,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 9,
+   "views": 940
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "The Anthropic Terraform provider is now in public beta.\n\nDefine Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.\n\nSet `anthropics/anthropic` as a provider to try it. https://t.co/pQi0HmVyb4"
+  },
+  "cluster_id": "terraform-anthropic",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3540",
+  "serial": 3540,
+  "serial_display": "#003540",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2128530053579325491",
+  "source_native_id": "2128530053579325491",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-03T16:41:25Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إضافة Apify واحدة لتطبيق ChatGPT وCodex CLI معًا",
+  "arabic_summary": "أطلقت Apify إضافة واحدة تعمل مع كل من تطبيق ChatGPT على سطح المكتب وأداة Codex CLI، تتضمن خادم MCP وSkills مجمّعة، بتسجيل دخول واحد ودون الحاجة للصق أي Token. يوضح المنشور مثالًا باستخدام Codex لمقارنة أسعار سماعات عبر متاجر أمريكية وبناء صفحة مقارنة.",
+  "detailed_explanation": "",
+  "why_it_matters": "يسهّل ربط أدوات استخراج البيانات من الويب مباشرة بأدوات عزيز مثل ChatGPT وCodex دون إعداد تقني معقد.",
+  "original_text": "One Apify plugin for both the @ChatGPT desktop app and the Codex CLI. MCP server and skills bundled, one sign-in, no token to paste.\n\nHere Codex compares headphone prices across US retailers with E-commerce Scraping Tool and builds the comparison page ↓ https://t.co/t2k0JnmfrP",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "رمز وصول يستخدم للمصادقة بين الأنظمة"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "MCP",
+   "Skill"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Apify",
+   "ChatGPT",
+   "Codex"
+  ],
+  "change_types": [
+   "New Integration",
+   "MCP Support"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 28,
+  "metrics": {
+   "likes": 1,
+   "replies": 4,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 544
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3541",
+  "serial": 3541,
+  "serial_display": "#003541",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2128512313087201314",
+  "source_native_id": "2128512313087201314",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2026-12-03T15:30:55Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "سير عمل جديد لتحسين تجربة الواجهة قبل الإطلاق",
+  "arabic_summary": "أطلق الكاتب سير عمل (workflow) جديد لتلميع التطبيقات قبل الإطلاق، يغطي جوانب مثل تجربة الجوال، وتجنّب حركة العناصر غير المرغوبة في الصفحة (layout shift)، والحركات والانتقالات (animations).",
+  "detailed_explanation": "",
+  "why_it_matters": "يقدّم طريقة عملية منظمة لمصممي ومطوري الواجهات لرفع جودة التطبيق في تفاصيل غالبًا ما تُهمل قبل الإطلاق.",
+  "original_text": "Shipped a new great workflow to polish your app.\n\nSome users value a good mobile experience, others are happy when there’s no layout shift on the page, and some appreciate great animations.\n\nThis workflow satisfies all of those people.\n\nhttps://t.co/BO8z3dmSnn",
+  "glossary": [
+   {
+    "term": "Layout Shift",
+    "ar": "انزياح التخطيط"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2094,
+   "replies": 44,
+   "reposts": 85,
+   "quotes": 5,
+   "bookmarks": 2638,
+   "views": 83671
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [
+   "https://aiforui.dev/polish"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3542",
+  "serial": 3542,
+  "serial_display": "#003542",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2128534889251168352",
+  "source_native_id": "2128534889251168352",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-03T17:00:38Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "LTX تطلق ميزة Compositing لدمج العناصر داخل المشاهد",
+  "arabic_summary": "عرضت LTX سير عمل لميزة Compositing الجديدة التي تسمح بسحب عنصر (مثل روبوت) من مشهد استوديو ووضعه في مشهد آخر، مع مطابقة الإضاءة تلقائيًا عبر استدعاء واحد لـ API، دون الحاجة لعمل يدوي في roto أو إعادة الإضاءة.",
+  "detailed_explanation": "",
+  "why_it_matters": "يقلل خطوات تركيب المشاهد الاحترافي من عملية يدوية معقدة إلى استدعاءات API محدودة، ما يسرّع إنتاج الفيديو البصري.",
+  "original_text": "RT @ltx_io: Here's a workflow showing our new Compositing capability in action.\n\n→ Alpha Gen pulls the robot from a studio plate. \n\n→ A rough After Effects comp places it in the aquarium. \n\n→ One Compositing API call matches it to the scene's light, with the fish passing in front. \n\nTwo API calls, no manual roto or relighting.",
+  "glossary": [
+   {
+    "term": "Compositing",
+    "ar": "تركيب الصور ودمج العناصر في مشهد واحد"
+   },
+   {
+    "term": "Roto",
+    "ar": "عملية قص العناصر يدويًا من الخلفية في الفيديو"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "LTX"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 67,
+  "metrics": {
+   "likes": 93,
+   "replies": 9,
+   "reposts": 13,
+   "quotes": 0,
+   "bookmarks": 56,
+   "views": 94098
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3543",
+  "serial": 3543,
+  "serial_display": "#003543",
+  "source_type": "x",
+  "source_url": "https://x.com/shadcn/status/2128482685714837748",
+  "source_native_id": "2128482685714837748",
+  "source_name": "shadcn",
+  "source_site": "x.com",
+  "author": "shadcn",
+  "published_at": "2026-12-03T13:33:12Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ui-sdk يصبح أساسًا متاحًا داخل shadcn/ui",
+  "arabic_summary": "أعلن مطوّر shadcn/ui أن مكتبة ui-sdk أصبحت متاحة كقاعدة (base) ضمن مكوّنات shadcn/ui، ما يتيح للمطورين البناء عليها مباشرة داخل نظامهم الحالي.",
+  "detailed_explanation": "",
+  "why_it_matters": "يهم مطوّري الواجهات الذين يستخدمون shadcn/ui لأنه يوسّع قدرات بناء واجهات تفاعلية مرتبطة بالوكلاء ضمن المكتبة نفسها.",
+  "original_text": "ui-sdk is now available as a base in shadcn/ui. https://t.co/6nS040OLq3",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تصميم وواجهات",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "shadcn/ui",
+   "ui-sdk"
+  ],
+  "change_types": [
+   "New Release",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 94,
+  "metrics": {
+   "likes": 1574,
+   "replies": 107,
+   "reposts": 74,
+   "quotes": 23,
+   "bookmarks": 477,
+   "views": 66060
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3544",
+  "serial": 3544,
+  "serial_display": "#003544",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2128680012224385359",
+  "source_native_id": "2128680012224385359",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-04T02:37:18Z",
+  "fetched_at": "2026-12-04T06:49:34Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تحليل: تسارع تحديثات Claude لا الإطلاقات الكبرى",
+  "arabic_summary": "طلب الكاتب من Claude تحليل سجل تغييرات Anthropic، فخرج بنتيجة أن لا دليل على تسارع في الإطلاقات الكبرى، رغم أن وتيرة التحديثات الصغيرة في ازدياد ملحوظ.",
+  "detailed_explanation": "",
+  "why_it_matters": "يفيد متابعي Anthropic في تصحيح انطباع شائع بأن كل شيء يتسارع، ويميّز بين ضجيج التحديثات وحجم القفزات الفعلية.",
+  "original_text": "I caused Claude to do an analysis of the changelog, and there is no sign of an acceleration in major launches, though updates are increasing. https://t.co/unPtQlDSZL",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 124,
+   "replies": 58,
+   "reposts": 4,
+   "quotes": 3,
+   "bookmarks": 25,
+   "views": 17102
+  },
+  "metrics_captured_at": "2026-12-04T06:49:34Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "We ship a lot at Anthropic. Now there's one place to see what's new.\n\nSay hi to the Claude changelog: https://t.co/x07vSr4xMs https://t.co/zIJtmUUccz"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
