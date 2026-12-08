@@ -1,0 +1,1691 @@
+[
+ {
+  "id": "c3626",
+  "serial": 3626,
+  "serial_display": "#003626",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2130004076532552161",
+  "source_native_id": "2130004076532552161",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-07T18:18:40Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج Cortex من Embo يتخيّل العالم لتدريب الروبوتات",
+  "arabic_summary": "أطلقت شركة Embo نموذج عالم (world model) اسمه Cortex بحجم 35 مليار معامل، مخصص لتشغيل روبوت بشري الشكل (humanoid). يسمح النموذج للروبوت بتخيّل نتائج حركاته قبل تنفيذها فعليًا، مما يتيح له التدرب على المهام المنزلية داخل محاكاة ذهنية قبل أن يجربها في الواقع.",
+  "detailed_explanation": "نموذج Cortex هو ما يُعرف بـ'نموذج العالم' (world model)، أي نظام يتعلم تمثيل كيفية عمل البيئة المحيطة ليتمكن من التنبؤ بنتائج الأفعال المختلفة. يستخدم هذا النموذج تحديدًا لتشغيل روبوت بشري الشكل، ويحتوي على 35 مليار معامل (parameter) مما يجعله - بحسب المنشور - أكبر نموذج من نوعه مخصص للروبوتات الإنسانية.\n\nالفكرة الأساسية هي أن الروبوت يمكنه 'تخيّل' ما سيحدث إذا تحرك بطريقة معينة، عبر محاكاة بصرية يولدها النموذج لحظة بلحظة، قبل أن ينفذ الحركة فعليًا في العالم الحقيقي. هذا يعني أن الروبوت يمكنه التدرب على آلاف أو ملايين السيناريوهات التخيلية، ويتعلم من الأخطاء في هذا العالم المتخيل دون أي ضرر حقيقي.\n\nالتحدي الذي تحاول Embo حله هو أن نماذج العالم السابقة كانت تخطئ في تمثيل الفيزياء الواقعية، مما يجعل تدريب الروبوتات عليها غير فعّال لأن الفيزياء المتخيلة لا تطابق الواقع. ويذكر المنشور أن Cortex يمكنه تخيل دقيقة كاملة من منظور الروبوت، وهو وقت كافٍ لتخطيط مهمة منزلية كاملة مثل التعامل مع الثلاجة أو غسالة الصحون.",
+  "why_it_matters": "يمثل تقدمًا في حل مشكلة فيزياء العالم غير الدقيقة في نماذج المحاكاة السابقة، وهو ما يسمح بتدريب الروبوتات على مهام معقدة بأمان وكفاءة أكبر قبل التطبيق الفعلي.",
+  "original_text": "i'll never not be amazed by world models\n\nliterally nothing in this video is real\n\nevery frame was imagined in real time by Cortex, Embo's new world model (the biggest AI model ever built to control a humanoid robot btw)\n\nthe guy in the corner is the only real thing here (he's wearing a VR headset and moving his arms)\n\nas he moves, Cortex imagines what the robot would see if it made those exact same moves\n\nwhich means a robot can rehearse a chore inside Cortex before it ever tries it in your house\n\nwhy does that matter?\n\n> because it can run that rehearsal across millions of imagined scenarios first\n\n> if it messes up in its imagination, it learns from the mistake (and nothing real breaks)\n\n> until now, world models kept getting the physics wrong, so robots were practicing in a world that doesn't behave like ours\n\n> so Embo built Cortex with 35B parameters to get fridges, dishwashers, washing machines and towels moving the way they do in real life\n\n> it can also imagine a full minute ahead through the robot's own eyes (long enough to plan out a whole chore)\n\nit's the same trick humans use when we picture what happens next before we move\n\n...which makes it the closest thing robots h",
+  "glossary": [
+   {
+    "term": "World Model",
+    "ar": "نموذج العالم"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Embo",
+   "Cortex"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 53,
+  "metrics": {
+   "likes": 34,
+   "replies": 3,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 7,
+   "views": 3411
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Inside Cortex 🧠\n\nCortex, our 35B parameter humanoid brain, learns to understand the world and choose actions by imagining the future\n\nToday, we are taking a look at the internal dream world of Cortex https://t.co/QUIr4kdxzl"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3627",
+  "serial": 3627,
+  "serial_display": "#003627",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2130000308969328828",
+  "source_native_id": "2130000308969328828",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-07T18:03:41Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "شركة Embo تطلق Cortex: دماغ روبوت إنساني يتعلم بالتخيل",
+  "arabic_summary": "أطلقت شركة ناشئة اسمها Embo، بقيادة الباحث Danijar Hafner (سابقاً في Google DeepMind)، نموذج Cortex بحجم 35 مليار معلمة وهو دماغ لروبوت إنساني يتعلم عبر محاكاة سيناريوهات متخيلة داخل نموذج عالمي (world model) قبل تنفيذها فعلياً. الشركة جمعت 110 ملايين دولار بقيادة a16z.",
+  "detailed_explanation": "يروي المنشور قصة الباحث Danijar Hafner الذي عمل سابقاً في Google DeepMind وطوّر مشروع Dreamer البحثي الذي أظهر أن وكيل الذكاء الاصطناعي يمكنه تعلم التصرف عبر التدرّب داخل نموذج عالمي (world model) يتنبأ بما يحدث عند التفاعل مع البيئة، أي تجربة الأفكار في محاكاة قبل التنفيذ الفعلي.\n\nشركته الناشئة Embo جمعت تمويلاً بقيمة 110 مليون دولار بقيادة a16z، وأطلقت Cortex، وهو دماغ لروبوت إنساني بحجم 35 مليار معلمة مبني على نفس فكرة النماذج العالمية. يتعلم Cortex بثلاث مراحل: التدريب المسبق على فيديوهات الإنترنت لفهم حركة الأجسام، ثم التعلم من بيانات حقيقية جمعها أسطول روبوتات Embo، ثم التدرب داخل سيناريوهات متخيلة عبر التعلم المعزز.\n\nما يلفت الانتباه هو أن الشركة عرضت مقاطع فيديو لما \"يتخيله\" الروبوت من منظوره كمطبخ متكامل يدوم دقيقة، مولّدة حيّة ولم تحدث فعلياً، مما يوضح مدى واقعية هذه المحاكاة الداخلية بعد عقد من أبحاث النماذج العالمية.",
+  "why_it_matters": "يُظهر تحول أبحاث النماذج العالمية من مجرد نظرية أكاديمية إلى منتج فعلي يُشغّل روبوتات إنسانية حقيقية بقدرة على التخيل والتعلم الذاتي.",
+  "original_text": "the guy who taught AI to learn inside its own dreams just gave that brain a humanoid body\n\nhis name is Danijar Hafner (ex Google DeepMind), and his research project Dreamer showed an agent could learn to act by practicing inside a world model\n\na world model is an AI that predicts what happens next when you act on the world, so you can try things in simulation first\n\nnow his startup Embo has raised $110M in a round led by a16z and launched Cortex, a 35B parameter humanoid brain built on that same idea\n\nand today they showed what Cortex sees when it thinks\n\n> first it pretrains on internet video, which teaches it how objects move and how tasks play out\n\n> then it learns from real data collected by Embo's own fleet of humanoids\n\n> then it practices skills inside imagined scenarios and gets better through reinforcement learning\n\nthe wild part is how real the imagination looks\n\nminute-long clips of a kitchen from the robot's point of view, generated live, and none of it ever happened\n\na decade of world model research, and now the dream has hands",
+  "glossary": [
+   {
+    "term": "world model",
+    "ar": "نموذج عالمي يتنبأ بنتائج الأفعال"
+   },
+   {
+    "term": "reinforcement learning",
+    "ar": "تعلم معزز"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Embo",
+   "Cortex",
+   "Danijar Hafner",
+   "Google DeepMind",
+   "a16z"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 50,
+  "metrics": {
+   "likes": 26,
+   "replies": 5,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 7,
+   "views": 4689
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Inside Cortex 🧠\n\nCortex, our 35B parameter humanoid brain, learns to understand the world and choose actions by imagining the future\n\nToday, we are taking a look at the internal dream world of Cortex https://t.co/QUIr4kdxzl"
+  },
+  "cluster_id": "embo-cortex",
+  "also_reported": [
+   {
+    "author": "dr_cintas",
+    "url": "https://x.com/dr_cintas/status/2130052298743091417"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3628",
+  "serial": 3628,
+  "serial_display": "#003628",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2130136492358201712",
+  "source_native_id": "2130136492358201712",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-08T03:04:50Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دراسة: Claude Code يرفع إنتاجية الباحثين الاجتماعيين المتحمسين أكثر",
+  "arabic_summary": "تجربة أجرتها جهة بحثية على 400 باحث في العلوم الاجتماعية بمنحهم وصولًا مجانيًا لأداة Claude Code لمدة شهرين، وقورنوا بمجموعة ضابطة ومجموعة من المتبنين الأوائل. أظهرت النتائج أن من تبنّوا الأداة بحماس مبكر حققوا تحسنًا كبيرًا في عدد وجودة الأبحاث، بينما مجرد إتاحة الوصول للأداة لم تنتج نفس القفزة.",
+  "detailed_explanation": "التجربة المذكورة قسّمت 400 باحث في العلوم الاجتماعية لم يكونوا يستخدمون أدوات الترميز بالذكاء الاصطناعي (coding agents) إلى مجموعات، ومنحتهم شهرين من الوصول المجاني لأداة Claude Code، ثم قارنت أداءهم بمجموعة ضابطة لم تحصل على الأداة، وأيضًا بمجموعة من المتبنين الأوائل الذين كانوا يستخدمونها مسبقًا بحماس.\n\nالنتيجة الأساسية التي يعلّق عليها الكاتب هي أن مجرد إتاحة الوصول للأداة لمجموعة عشوائية من الباحثين أدى إلى بعض التحسن، لكن ليس بنفس مستوى القفزة الكبيرة التي حققها من تبنّوا الأداة بحماس من البداية - حيث أنتجوا أبحاثًا أكثر عددًا وأفضل جودة.\n\nهذا النمط، كما يشير الكاتب، يتكرر في مجالات أخرى غير البحث العلمي: مجرد توفير أداة ذكاء اصطناعي للموظفين لا يضمن تحقيق قفزة في الإنتاجية، بل الفارق الحقيقي يظهر مع من يتبنى الأداة بفضول وحماس واستكشاف فعلي لإمكاناتها.",
+  "why_it_matters": "يكشف نمطًا مهمًا في تبني أدوات الذكاء الاصطناعي: الفائدة الحقيقية تظهر مع الاستخدام الفعلي والحماس لا مع مجرد توفر الأداة، وهو درس يتكرر في مجالات عمل كثيرة.",
+  "original_text": "In a lot of ways, this is the same challenge we're seeing everywhere. Early enthusiastic adopters of AI are finding large performance gains (here, more & better papers), while merely being given access to AI leads to some gains, but doesn't always lead to the same kind of leaps. https://t.co/JmV4h3fFhu",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Claude Code"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 96,
+   "replies": 51,
+   "reposts": 5,
+   "quotes": 1,
+   "bookmarks": 41,
+   "views": 11202
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "How are coding agents changing social science research?\n\nIn March, we gave two free months of Claude Code to 400 social scientists who weren’t yet using coding agents.\n\nThen we compared them to a control group, as well as a group of early adopters.\n\nhttps://t.co/QUzNO4hlZT"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3629",
+  "serial": 3629,
+  "serial_display": "#003629",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2130018323957998031",
+  "source_native_id": "2130018323957998031",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-07T19:15:16Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "صنع مشهد قتال ثلاثي الأبعاد بالذكاء الاصطناعي بتكلفة زهيدة",
+  "arabic_summary": "شارك أحد المستخدمين تجربة طلب من Claude بناء مشهد قتال ثلاثي الأبعاد في Blender مستوحى من فيلم Pacific Rim، ثم أنتج الحركة باستخدام أداة Higgsfield HappyWan. جاء المشهد بطول 45 ثانية بتكلفة 2.25 دولار فقط.",
+  "detailed_explanation": "التجربة المذكورة تجمع بين استخدام نموذج لغوي (يُشار إليه هنا باسم غير دقيق كـ Claude Fable 5.2) لكتابة كود بناء مشهد ثلاثي الأبعاد في برنامج Blender، ثم الاستعانة بأداة متخصصة في توليد الفيديو (Higgsfield HappyWan) لتحريك المشهد.\n\nالنتيجة كانت مشهد قتال مستوحى من فيلم Pacific Rim بطول 45 ثانية وبتكلفة 2.25 دولار، أي ما يقارب خمسة سنتات لكل ثانية من الفيديو المُنتج - وهو رقم يُبرز مدى انخفاض تكلفة الإنتاج البصري المعقد باستخدام الذكاء الاصطناعي مقارنة بطرق الإنتاج التقليدية التي تتطلب فرق عمل وبرمجيات مكلفة.\n\nهذا النوع من سير العمل (workflow) الذي يجمع بين عدة أدوات متخصصة يمثل اتجاهًا متناميًا في إنتاج المحتوى البصري، حيث يُستخدم النموذج اللغوي للتخطيط والبرمجة، بينما تتولى أدوات متخصصة أخرى مهمة التحريك والعرض النهائي.",
+  "why_it_matters": "يوضح كيف يمكن دمج أدوات متعددة (نموذج لغوي مع أداة توليد فيديو) لإنتاج محتوى بصري معقد بتكلفة منخفضة جدًا مقارنة بالإنتاج التقليدي.",
+  "original_text": "RT @mattshumer_: Had a real \"holy shit\" moment with AI video this week.\n\nI asked Claude Fable 5.2 to build a 3D fight scene inspired by Pacific Rim in Blender, then animate it with Higgsfield HappyWan.\n\nIt came back with this 45-second scene for $2.25.\n\nFucking crazy. That's five cents a second. https://t.co/kpREwVzi4Z",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Higgsfield",
+   "Blender"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 3074,
+   "replies": 157,
+   "reposts": 384,
+   "quotes": 25,
+   "bookmarks": 1651,
+   "views": 261734
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3630",
+  "serial": 3630,
+  "serial_display": "#003630",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2129847881540759918",
+  "source_native_id": "2129847881540759918",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-07T07:58:00Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ModelBest تطلق نموذجًا لغويًا صغيرًا يعمل محليًا على الهواتف",
+  "arabic_summary": "كشفت الشركة الصينية ModelBest عن نموذج MiniCPM5-15B-A2.5B المصمم للعمل محليًا على الهواتف والحواسيب، بأوزان متاحة للتحميل عبر Hugging Face. حقق النموذج نتيجة عالية في اختبار رياضيات صيني، وهو يفعّل جزءًا صغيرًا فقط من معاملاته أثناء الاستدلال مما يجعله سريعًا وخفيفًا.",
+  "detailed_explanation": "النموذج يستخدم تقنية تفعيل جزئي للمعاملات (Mixture of Experts تقريبًا)، حيث يضم 15 مليار معلمة لكنه ينشّط فقط حوالي 2.5 مليار منها أثناء الاستدلال، مما يقلل الحاجة للموارد الحاسوبية بشكل كبير مقارنة بنماذج مماثلة الحجم.\n\nالنتائج المعلنة تشمل سرعة توليد تصل إلى 52 رمزًا في الثانية على هاتف iPhone 18 Pro Max، وهو رقم لافت للتشغيل المحلي بالكامل على جهاز محمول دون اتصال بالإنترنت.\n\nكون النموذج مفتوح الأوزان ومتاحًا على Hugging Face يجعله قابلاً للتجربة والتعديل من قبل المطورين والباحثين دون قيود تجارية مشددة، وهذا يفتح الباب أمام تطبيقات محلية للخصوصية وانخفاض التكلفة.",
+  "why_it_matters": "نموذج مفتوح يعمل محليًا دون اعتماد على السحابة يوسّع إمكانية بناء مساعدين ذكيين خفيفين وسريعين على الأجهزة الشخصية.",
+  "original_text": "نموذج لغوي للهواتف.. ومتاح للتحميل بأوزانه\n\nكشفت شركة ModelBest الصينية عن MiniCPM5-15B-A2.5B المصمم للعمل محليًا على الهواتف والحواسيب الشخصية... وبلغت نتيجته 123 نقطة من أصل 126 في اختبار الذكاء الاصطناعي ضمن أولمبياد الرياضيات الصيني لعام 2026، متفوقًا على نتائج جميع المتسابقين البشر باستثناء متسابق واحد حصل على الدرجة الكاملة.\n\nويضم النموذج 15 مليار معلمة، لكنه ينشط نحو 2.5 مليار منها أثناء الاستدلال. كما أعلن عن تحقيق سرعة توليد تصل إلى 52 رمز نصي في الثانية على هاتف iPhone 18 Pro Max في ظروف اختبار محددة.\n\nتقدم ممتاز وخدمي بيوفر مساعدين ذكيين بدون الاعتماد المستمر على الحوسبة السحابية.\n\n للتنزيل عبر Hugging Face\nhttps://t.co/JIxDz3ga0n\n\nالموقع الرسمي\nhttps://t.co/pAXy5H2ciM",
+  "glossary": [
+   {
+    "term": "Open Weights",
+    "ar": "أوزان مفتوحة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "ModelBest",
+   "MiniCPM5",
+   "Hugging Face"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 57,
+   "replies": 2,
+   "reposts": 11,
+   "quotes": 0,
+   "bookmarks": 56,
+   "views": 4951
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "http://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "http://openbmb.cn/en/model/minicpm5-15b"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3631",
+  "serial": 3631,
+  "serial_display": "#003631",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2130039878574567872",
+  "source_native_id": "2130039878574567872",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-07T20:40:55Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "zh",
+  "is_arabic_source": false,
+  "arabic_title": "سير عمل لجامعة كارديف يراقب هلوسة AI في مراجعات الأدبيات",
+  "arabic_summary": "طُرح سير عمل من جامعة كارديف يعتمد على ملفات محلية بسيطة شبيهة بنظام Git للتحكم بالإصدارات، لتتبّع كل اقتباس علمي ومصدره، ورصد التناقضات بين المصادر، وتسجيل من كتب كل جزء من النص. الهدف هو ضبط استخدام AI في كتابة مراجعات الأدبيات الأكاديمية والحد من الاستشهادات الملفّقة.",
+  "detailed_explanation": "يشرح المنشور سير عمل طوّرته جامعة كارديف لمواجهة أكبر مشكلة يواجهها طلاب الدكتوراه عند استخدام AI لكتابة مراجعات الأدبيات: التحقق من الاستشهادات المُلفّقة. الفكرة تعتمد على ثلاثة ملفات نصية بسيطة تعمل كنظام تتبع شبيه بـ Git: ملف evidence.xlsx يسجل كل ادعاء مع رقم الصفحة الأصلي، وملف contradictions.md يوثق التناقضات بدل أن يدمجها النموذج في توافق زائف، وملف audit_log.md يسجل من كتب كل جزء.\n\nالفكرة الجوهرية هي تحويل AI من \"محاور يثرثر\" إلى أداة تتعامل فقط مع بيانات موثقة بدقة، عبر انضباط الباحث في تنظيم ملفاته قبل البدء بالتوليد، لا عبر صياغة Prompt معين.\n\nينبّه المنشور إلى أن هذا السير مفيد فقط لمراجعات الأدبيات، أما في التجارب الأصلية فإن أي خطأ في البيانات الخام سيُضخَّم بسرعة AI ليصبح استنتاجات مصقولة لكنها خاطئة تماماً.",
+  "why_it_matters": "يعالج مشكلة شائعة عند استخدام AI في البحث الأكاديمي وهي تلفيق المراجع، عبر طريقة عملية قابلة للتطبيق فوراً.",
+  "original_text": "RT @Fred834567: 大部分博士生用AI写综述，最大的痛点根本不是它写得多快，而是你花两个小时去查它到底编造了哪几篇假文献。\n\n卡迪夫大学这套工作流之所以神，是因为它本质上用几个本地文件，给大模型做了一个物理级的“Git版本控制”。\n\n你仔细品这几个文件：\n\n`evidence.xlsx` 就是你的 `commit` 记录。所有观点必须追溯到原文页码。\n`contradictions.md` 就是 `merge conflict`。大模型最爱干的事就是把学术界的争议强行揉成共识，你逼它单建一个冲突文档，就是强迫它老实交代哪些坑还没填。\n`audit_log.md` 就是 `git blame`。哪天导师问你这段鬼话是谁写的，直接甩出日志，精准甩锅给模型。\n\n把AI从“只会聊天的文科生”变成“只认底层数据的编译器”，靠的绝不是那几个神级Prompt，而是你愿不愿意在点下生成之前，先把自己的目录树管好。\n\n不过提醒一句，这套玩法只对文献综述有效。\n\n你要拿去做原创实验，如果底下喂进去的原始数据本身就是你自己手抖测错的，这套流程只会以100倍的速度，帮你产出一篇逻辑极其严密、排版极其精美、但结论全是狗屎的学术垃圾。",
+  "glossary": [
+   {
+    "term": "Git",
+    "ar": "نظام تحكم بالإصدارات"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 70,
+  "metrics": {
+   "likes": 88,
+   "replies": 2,
+   "reposts": 12,
+   "quotes": 0,
+   "bookmarks": 96,
+   "views": 6070
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3632",
+  "serial": 3632,
+  "serial_display": "#003632",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2130058307842777420",
+  "source_native_id": "2130058307842777420",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-07T21:54:09Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "استخدام كتاباتك السابقة كمعيار تقييم بدلًا من دليل الأسلوب",
+  "arabic_summary": "طريقة عملية لتقييم جودة Skills المخصصة للكتابة: بدلًا من تحديد كل تفصيلة في دليل أسلوب، تُقارن المخرجات الناتجة عن نسختين من مهارة كتابة بمنشور كتبه الشخص فعليًا، ويختار حَكَم (judge) أيهما أقرب للأصل.",
+  "detailed_explanation": "الفكرة المطروحة هي بديل عملي لطريقة تقييم جودة المهارات الكتابية (writing skills) المبنية على نماذج لغوية. بدلًا من محاولة كتابة دليل أسلوب شامل يحدد كل تفصيلة في أسلوب الكتابة المرغوب - وهي مهمة صعبة وغير دقيقة غالبًا - يقترح الكاتب استخدام نص كتبه الشخص فعليًا كمعيار مرجعي (benchmark).\n\nتتم العملية بمقارنة مخرجات نسختين مختلفتين من نفس مهارة الكتابة (Skill) عند تطبيقهما على نفس المهمة، ثم يقوم 'حَكَم' (judge) - وهو على الأرجح نموذج لغوي آخر يقيّم المخرجات - باختيار أي النسختين أقرب للنص الأصلي الذي كتبه الشخص بنفسه.\n\nهذه الطريقة تعطي درجة واضحة تحدد أي نسخة من الـSkill أفضل، وتتيح تحسين جودة الكتابة الآلية تدريجيًا دون الحاجة لتعريف كل جانب من أذواق الكاتب بشكل صريح ومسبق - وهي مقاربة عملية مفيدة لكل من يبني Skills مخصصة للكتابة بأسلوب شخصي.",
+  "why_it_matters": "يقدّم أسلوبًا عمليًا لتقييم وتحسين Skills الكتابية دون الحاجة لصياغة قواعد أسلوبية مفصّلة يصعب كتابتها بدقة.",
+  "original_text": "RT @every: Your past writing is a better eval than any style guide.\n\n@hammer_mt compares drafts from 2 versions of a writing skill against a post he actually wrote. The judge picks whichever is closer to the original.\n\nThe score tells him which skill wins more often, letting him improve the writing without defining every detail of his taste.\n\nWatch the full Evals Camp recording: https://t.co/jI7I2C0cqV",
+  "glossary": [
+   {
+    "term": "Judge",
+    "ar": "حَكَم (نموذج يقيّم المخرجات)"
+   },
+   {
+    "term": "Skill",
+    "ar": "مهارة مخصّصة للنموذج"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "تسويق ومحتوى"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 50,
+  "metrics": {
+   "likes": 10,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 16,
+   "views": 2541
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://every.to/events/workshop-2026-12-04-38de4602?utm_source=x&utm_campaign=bau&utm_content=evals-camp-clip1"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3633",
+  "serial": 3633,
+  "serial_display": "#003633",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2130107378624504318",
+  "source_native_id": "2130107378624504318",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-08T01:09:09Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "اختبار بصري بمعيار الـShader يقارن تقدّم 86 نموذج ذكاء اصطناعي",
+  "arabic_summary": "طلب الكاتب من نماذج ذكاء اصطناعي متعددة على مدى سنوات إنشاء برنامج رياضي يولّد مشهد مدينة قوطية غارقة في الماء (shader)، وجمع معرضًا لنتائج 86 نموذجًا مختلفًا يُظهر تطور قدرات هذه النماذج البصرية بمرور الوقت.",
+  "detailed_explanation": "يعتمد الكاتب اختبارًا شخصيًا يكرره منذ سنوات مع كل نموذج ذكاء اصطناعي جديد: طلب كتابة shader (برنامج رياضي يولّد صورًا ورسومات عبر معادلات) يصوّر مدينة قوطية غارقة تحت الماء. هذا الاختبار يجمع بين الفهم الفني والقدرة البرمجية الدقيقة، لأن الـshader يُكتب بلغة برمجية رياضية صرفة.\n\nجمع الكاتب نتائج هذا الاختبار من 86 نموذجًا مختلفًا عبر الزمن في معرض واحد، مما يتيح مقارنة بصرية مباشرة لتطور قدرات النماذج - بدلًا من الاعتماد فقط على أرقام وجداول الـBenchmark التقليدية التي قد لا تعكس التحسن الفعلي في الفهم البصري والإبداعي.\n\nهذا النوع من الاختبارات المتكررة بذات الطريقة عبر الزمن يُعد أداة مفيدة لمتابعي تطور النماذج، لأنه يحوّل التقدم التقني المجرد إلى نتيجة مرئية يمكن لأي شخص الحكم عليها بعينه.",
+  "why_it_matters": "يقدّم طريقة بصرية ملموسة لقياس وتتبع تقدّم النماذج في الفهم والإبداع التقني، بدلًا من الاكتفاء بأرقام Benchmark المجردة.",
+  "original_text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually: https://t.co/U4ZrP2CG3u https://t.co/FZ77ccy4wq",
+  "glossary": [
+   {
+    "term": "Shader",
+    "ar": "برنامج رياضي لتوليد الرسومات"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 89,
+   "replies": 50,
+   "reposts": 5,
+   "quotes": 4,
+   "bookmarks": 33,
+   "views": 12422
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://the-drowned-city.netlify.app/"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "Had some early access to Muse Wonder, but did not get a chance to use it a ton, yet it seems like a good model from limited test\n\nPerhaps more impressive, compare the progress since April in my drowned neogothic city twigl shader test. Very fast progress from Meta in a short time https://t.co/NEYTWgE2ul"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3634",
+  "serial": 3634,
+  "serial_display": "#003634",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2129922222882259367",
+  "source_native_id": "2129922222882259367",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-07T12:53:24Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج ACE Music يتصدّر قائمة الموسيقى الصوتية متفوقاً على Suno",
+  "arabic_summary": "نموذج توليد موسيقى جديد باسم ACE Music v1 تصدّر قائمة Artificial Analysis للموسيقى الصوتية، متفوقاً على أحدث إصدار من Suno. الموقع متاح للتجربة المجانية، وتعد الشركة بإصدار الأوزان مفتوحة المصدر قريباً ليتمكن المستخدمون من تشغيله محلياً.",
+  "detailed_explanation": "أعلن فريق ACE عن إطلاق نموذجهم لتوليد الموسيقى الصوتية ACE Music v1، والذي تصدّر قائمة Artificial Analysis المتخصصة في قياس أداء نماذج الموسيقى، متفوقاً على أحدث إصدارات Suno الذي يُعتبر من الأسماء البارزة في هذا المجال.\n\nيمكن لأي مستخدم تجربة النموذج مجاناً عبر الموقع المخصص له، بتوليد مقطوعة من Prompt خاص به ومقارنتها بالأداة التي يستخدمها حالياً. الشركة وعدت أيضاً بإصدار أوزان النموذج (open weights) خلال الأسابيع القادمة، مما يتيح تشغيله محلياً دون الاعتماد على خدمة سحابية.\n\nهذا يضع ACE Music ضمن فئة النماذج التي تنافس الحلول المغلقة بينما تتجه نحو الانفتاح، وهو تطور يستحق المتابعة لمن يهتم بتوليد الموسيقى بالذكاء الاصطناعي.",
+  "why_it_matters": "أول نموذج يتفوق على Suno في مقاييس مستقلة لتوليد الموسيقى، ووعده بإتاحة الأوزان مفتوحة المصدر يميّزه عن أغلب منافسيه المغلقين.",
+  "original_text": "ACE Music v1 now tops Artificial Analysis' vocal music leaderboard. 🎵\nHow to test it:\n→ Open the site (free to try)\n→ Generate a track from your own prompt\n→ Compare it with the tool you use now\n→ Watch for the open weights ACE promised in the next few weeks\n\nBookmark this → https://t.co/i7B9IhRgoY",
+  "glossary": [
+   {
+    "term": "open weights",
+    "ar": "أوزان النموذج المفتوحة"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "مقياس أداء"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "ACE Music",
+   "Suno",
+   "Artificial Analysis"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 40,
+  "metrics": {
+   "likes": 12,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 2543
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "http://acemusic.ai"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "ACE Music v1 just hit #1 on @ArtificialAnlys' music leaderboard. It's the first model on this chart to outrank Suno's latest release.\n\nTry it free at https://t.co/tPBsxSpUXU.\n\nWe'll open-source the model weights in the next few weeks. We're making the final tweaks so you can run it locally."
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3635",
+  "serial": 3635,
+  "serial_display": "#003635",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2130145880976011577",
+  "source_native_id": "2130145880976011577",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-08T03:42:08Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "علي بابا تكشف نموذج HappyWan لتوليد فيديو بطول 45 ثانية",
+  "arabic_summary": "أعلنت علي بابا عن نموذج HappyWan لتوليد الفيديو بدقة 1080p ومدة تصل إلى 45 ثانية في عملية توليد واحدة، مع دعم حتى 70 مرجعًا من الصور والفيديوهات والصوت، وتوليد الحوار والمؤثرات الصوتية بالتزامن مع المشهد. اختُبر سابقًا باسم رمزي Black Falcon وتفوق على Seedance 2.5 في بعض الاختبارات.",
+  "detailed_explanation": "النموذج يتميز بالقدرة على توليد مقاطع طويلة نسبيًا (45 ثانية) في عملية واحدة، وهو أمر لم يكن شائعًا في نماذج توليد الفيديو التي عادة تنتج مقاطع قصيرة جدًا.\n\nمن أبرز قدراته دعم حتى 70 مرجعًا متعدد الوسائط (صور، فيديو، صوت) للتحكم في المخرجات، والمحافظة على اتساق الشخصيات والعناصر بين المشاهد المختلفة، إضافة إلى دعم الأبعاد السينمائية وتعديل الفيديوهات وتمديد مدتها بعد التوليد.\n\nالمنشور يشير إلى أن المنافسة في هذا المجال انتقلت من مجرد جودة الصورة إلى القدرة على إنتاج مشهد سينمائي متكامل، وهذا يهم كل من يعمل في إنتاج الفيديو بالذكاء الاصطناعي.",
+  "why_it_matters": "يرفع السقف التنافسي في توليد فيديو طويل ومتماسك سينمائيًا بدلًا من مقاطع قصيرة تحتاج دمجًا ومونتاجًا يدويًا.",
+  "original_text": "علي بابا ترفع سقف المنافسة في عالم صناعة الفيديو بالذكاء الاصطناعي، مع الإعلان عن نموذجها الجديد HappyWan، اللي يقدر ينتج فيديو مدته 45 ثانية بعملية توليد واحدة!\n\nأبرز قدراته:\n\n-توليد فيديو بدقة 1080p.\n-دعم ما يصل إلى 70 مرجعًا من الصور والفيديوهات والمقاطع الصوتية.\n-توليد الحوارات والمؤثرات الصوتية والموسيقى بالتزامن مع المشاهد.\n-المحافظة على اتساق الشخصيات والعناصر بين المشاهد.\n-دعم الأبعاد السينمائية 21:9.\n-تعديل الفيديوهات وتمديد مدتها.\n\nالمثير للاهتمام أن النموذج اختُبر سابقًا تحت الاسم الرمزي Black Falcon، وتفوّق في بعض الاختبارات الأولية على Seedance 2.5، لكن هذا ما يعني تفوقه في جميع الجوانب.\n\nالمنافسة هنا ما عادت تقتصر على جودة الصورة، بل على قدرة الذكاء الاصطناعي على إنتاج مشهد سينمائي متكامل بدلًا من مجرد مقاطع قصيرة تحتاج إلى دمج ومونتاج.\n\nالمصادر: Alibaba Cloud Documentation Center +3",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Alibaba",
+   "HappyWan"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 29,
+  "metrics": {
+   "likes": 3,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 885
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Introducing HappyWan, the world’s first video model capable of generating 45-second clips in a single pass! 🎥\n\nWith up to 70 omni-modal reference inputs, cinematic visuals, frame-accurate editing, and native multilingual support, it’s storytelling reimagined for creators.\n\n#AlibabaAI #HappyWan"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3636",
+  "serial": 3636,
+  "serial_display": "#003636",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2130037585540153774",
+  "source_native_id": "2130037585540153774",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-07T20:31:49Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "مكوّنات Agentic Harness وأثرها على أداء وكلاء الذكاء الاصطناعي",
+  "arabic_summary": "شرح يوضح أن أداء الـ Agent لا يعتمد فقط على قوة النموذج اللغوي بل على ما يسمى Harness، أي الإطار البرمجي المحيط بالنموذج الذي يدير السياق والذاكرة والتخطيط واستخدام الأدوات وغيرها. يذكر المنشور أن نفس النموذج يمكن أن يعطي أداءً مختلفًا تمامًا حسب جودة هذا الإطار.",
+  "detailed_explanation": "المنشور يفصّل عشرة مكونات أساسية لما يسمى Agentic Harness، تشمل إدارة السياق، إدارة الذاكرة، التخطيط والاستدلال، إدارة الأدوات، دورة التنفيذ، إدارة حالة المهام، ضوابط الأمان والحوكمة، التدخل البشري، التقييم والمراقبة، وتنسيق الوكلاء المتعددين.\n\nالفكرة المحورية هي أن استخدام نفس النموذج اللغوي ضمن منظومتين مختلفتين (Harness مختلف) قد يعطي نتائج متفاوتة بشكل كبير، أي أن جودة الوكيل الذكي (Agent) ليست دالة في ذكاء النموذج وحده بل في البيئة البرمجية التي توظف هذا الذكاء.\n\nهذا المفهوم مهم لكل من يبني أنظمة Agent متعددة الخطوات، لأنه يوجّه الانتباه بعيدًا عن 'أي نموذج أفضل' نحو 'كيف أصمم البنية التي تحيط بالنموذج'.",
+  "why_it_matters": "فهم مفهوم Harness يساعد من يبني Agents على إدراك أن جودة البنية المحيطة بالنموذج لا تقل أهمية عن قوة النموذج نفسه.",
+  "original_text": "RT @NajwaGhamdi: Ai agent = LLM + Harness \n\nيمكن الأغلب مركز كثير على المودلز بس الهارنس او الأطار البرمجي اللي يحيط بالمودل هو اللي يصنع الفرق . \n\nلماذا الهارنس مهم؟\nيمكن استخدام النموذج اللغوي نفسه داخل منظومتين مختلفتين والحصول على مستويات أداء متفاوتة بشكل كبير، لأن جودة الوكيل لا تعتمد فقط على ذكاء النموذج، وإنما على جودة البيئة التي تدير هذا الذكاء وتوظفه.\n\nمكونات الـ Agentic Harness:\n١. إدارة السياق (Context Management)\n٢. إدارة الذاكرة (Memory Management)\n٣.التخطيط والاستدلال (Planning & Reasoning)\n٤.إدارة الأدوات (Tool Management)\n٥.دورة التنفيذ (Execution Loop)\n٦. إدارة حالة المهام (State Management)\n٧. ضوابط الأمان والحوكمة (Guardrails & Security)\n٨. التدخل البشري (Human-in-the-Loop)\n٩. التقييم والمراقبة (Evaluation & Observability)\n٢٠.تنسيق الوكلاء المتعددين (Multi-Agent Orchestration)\n\nالمهم.. أندرو يطرح كورس حول كيفية بناء الهارنس",
+  "glossary": [
+   {
+    "term": "Agentic Harness",
+    "ar": "الإطار التنفيذي للوكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 76,
+  "metrics": {
+   "likes": 172,
+   "replies": 4,
+   "reposts": 11,
+   "quotes": 1,
+   "bookmarks": 180,
+   "views": 7783
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3637",
+  "serial": 3637,
+  "serial_display": "#003637",
+  "source_type": "x",
+  "source_url": "https://x.com/Wa7d_ai/status/2129902737043116103",
+  "source_native_id": "2129902737043116103",
+  "source_name": "مجتمع واحد",
+  "source_site": "x.com",
+  "author": "Wa7d_ai",
+  "published_at": "2026-12-07T11:35:58Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "جيميني يطلق ميزة المهام المجدولة مجاناً في 190 دولة",
+  "arabic_summary": "أتاحت Google ميزة \"المهام\" في Gemini مجاناً لتنفيذ طلبات متكررة بالخلفية مثل تلخيص الإيميلات وترتيب المهام اليومية، حتى بعد إغلاق التطبيق. الميزة تتطلب حساب Google شخصي وتفعيل سجل النشاط، وتأتي بحدود مجانية محددة لعدد المهام المتزامنة والجداول النشطة.",
+  "detailed_explanation": "أطلقت Google ميزة \"Tasks\" ضمن Gemini لتتيح للمستخدمين جدولة مهام تتكرر تلقائياً، مثل مراجعة الإيميلات والتقويم كل صباح وتقديم ملخص لما يجب البدء به. هذا يحوّل Gemini من أداة تفاعلية بحتة إلى وكيل يعمل في الخلفية وفق جدول محدد.\n\nالميزة متاحة مجاناً في 190 دولة، لكنها مشروطة بأن يكون الحساب شخصياً لا حساباً تابعاً لجهة عمل أو مدرسة، إضافة إلى تفعيل سجل النشاط. الحدود المجانية تشمل حتى 15 مهمة متزامنة و10 جداول نشطة، وكل جدول يعمل مرة واحدة يومياً.\n\nبما أن Gemini ضمن أدوات عزيز، فهذه الميزة تفتح إمكانية أتمتة مهام يومية متكررة دون الحاجة لإعادة كتابة نفس الطلب كل مرة.",
+  "why_it_matters": "تحوّل Gemini من أداة محادثة إلى أداة تنفّذ مهامًا متكررة تلقائيًا بالخلفية، وهذا يقلّل الحاجة لتكرار نفس الطلبات يدوياً.",
+  "original_text": "كم مرة كررت نفس الطلب لـجيميني؟ ملخص إيميلاتك، ترتيب مهام يومك، متابعة موضوع معين 🤔\n\nقوقل فتحت ميزة المهام في جيميني مجاناً في 190 دولة. تعطيه مهمة، وهو يشتغل عليها بالخلفية حتى لو قفلت التطبيق.\n\nوش تحتاج عشان تبدأ:\n🔹 عمرك 18 فأكثر، وحساب قوقل شخصي (حسابات الشغل والمدارس غير مدعومة حالياً)\n🔹 تفعيل سجل النشاط (History)\n🔹 تحصل خيار مهمة بجانب محادثة عند صندوق الكتابة، وقد يتأخر ظهوره حسب مرحلة الطرح\n🔹 الحدود المجانية: حتى 15 مهمة تشتغل بالتزامن، و10 جداول نشطة، وكل جدول مرة واحدة باليوم\n\nمثال تجربه اليوم: \"كل صباح راجع إيميلاتي وتقويمي وقل لي وش أبدأ فيه\".\n\nجرّب وقل لنا: وش أول مهمة بتجدولها؟🤩",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "change_types": [
+   "New Feature",
+   "General Availability"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 31,
+  "metrics": {
+   "likes": 4,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 678
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3638",
+  "serial": 3638,
+  "serial_display": "#003638",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2130096288872190052",
+  "source_native_id": "2130096288872190052",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-08T00:25:05Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "روبوتات رباعية الأرجل من All3 تبني المباني في موقع الإنشاء",
+  "arabic_summary": "شركة ناشئة باسم All3 كشفت عن روبوتات رباعية الأرجل تمشي إلى موقع البناء وتُركّب المبنى كاملًا. تقطع المصانع الروبوتية الجدران والأرضيات بموصلات جاهزة، ثم تحملها الروبوتات وتثبتها بدقة ميليمترية، مع إمكانية تشييد مبنى من 7 طوابق خلال 3 أشهر حسب الشركة.",
+  "detailed_explanation": "الفكرة تقوم على تقسيم العمل بين مصنع يقطع مسبقًا الجدران والأرضيات والعوارض بموصلات مدمجة، وروبوتات رباعية الأرجل قادرة على حمل أكثر من 100 كيلوغرام والوصول إلى ارتفاع 4 أمتار، مع أرجل تتكيف مع عرض الأبواب وخشونة الأرض.\n\nتقوم الروبوتات بتثبيت كل قطعة في مكانها بدقة عالية، والشركة تدّعي أن أسطولًا من هذه الروبوتات يمكنه تشييد مبنى من سبعة طوابق خلال ثلاثة أشهر فقط.\n\nالمنشور يربط هذا بمشكلة نقص المساكن العالمية (يذكر مثال ألمانيا بنقص 700 ألف وحدة سكنية)، باعتبار أن نقص العمالة هو أحد أسباب هذه الأزمة حتى مع وجود تقنيات البناء الجاهز.",
+  "why_it_matters": "حل روبوتي محتمل لنقص العمالة في قطاع البناء قد يؤثر على سرعة وتكلفة إنشاء المساكن.",
+  "original_text": "it seems obvious to me that homes of the future will be built by robots like these\n\na startup called All3 just showed off four-legged AI robots that walk onto a building site and put the whole building together\n\nthe reason this matters is that most cities don't have enough homes (Germany alone is short about 700,000)\n\nand part of the problem is there aren't enough builders\n\nsince even \"prefab\" buildings still need people on site to lift and fix every single piece by hand\n\nso All3 wants robots to do that part:\n\n> first, its robotic factory cuts every wall, floor and beam with special connectors already built in\n\n> then the robots carry those pieces onto the site (each one lifts over 100 kg and reaches 4 metres)\n\n> their legs can narrow to squeeze through a normal doorway, or widen to stay steady on rough ground\n\n> then they snap each piece into place and screw it down to the millimetre\n\n> the company says a fleet of them could put up a 7-storey building in 3 months\n\nand that hits your rent directly, because more homes is what actually brings rents down\n\nthe fix for the housing shortage might literally be robot dogs with arms lol",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "All3"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 60,
+  "metrics": {
+   "likes": 63,
+   "replies": 7,
+   "reposts": 3,
+   "quotes": 4,
+   "bookmarks": 18,
+   "views": 5432
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3639",
+  "serial": 3639,
+  "serial_display": "#003639",
+  "source_type": "x",
+  "source_url": "https://x.com/venturetwins/status/2129998551002599868",
+  "source_native_id": "2129998551002599868",
+  "source_name": "Justine Moore",
+  "source_site": "x.com",
+  "author": "venturetwins",
+  "published_at": "2026-12-07T17:56:42Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق نموذج فيديو HappyWan على منصة fal بخصم إطلاق",
+  "arabic_summary": "أصبح نموذج توليد الفيديو HappyWan متاحًا الآن على منصة fal، وقد وصفه الناشر بأنه نموذج ممتع ومتعدد الاستخدامات بعد تجربته المبكرة له. النموذج يأتي بخصم 50٪ خلال أسبوع الإطلاق الأول وفق المقتبَس.",
+  "detailed_explanation": "يُقدَّم HappyWan كنموذج توليد فيديو يتجاوز المعايير السابقة من حيث طول المقاطع (حتى 45 ثانية) والواقعية السينمائية، مع دعم حتى 70 مرجعًا بصريًا للحفاظ على الاتساق عبر المشاهد.\n\nالمنشور الأصلي (المقتبَس) يوضح أن النموذج متاح الآن على fal بخصم 50٪ لأول أسبوع، بينما يضيف الناشر رأيه الشخصي بأن النموذج 'ممتع ومتعدد الاستخدامات' وأن الـ prompting والمراجع الصورية أصبحت أهم مع تطور نماذج الفيديو.\n\nهذا يمسّ مباشرة من يبني محتوى فيديو بالذكاء الاصطناعي، إذ يمثّل تقدمًا ملموسًا في مدة التوليد واتساقه مقارنة بالنماذج السابقة.",
+  "why_it_matters": "إضافة نموذج فيديو جديد بخصائص سينمائية (فيديوهات تصل لـ45 ثانية مع اتساق بصري) يوسّع خيارات صنّاع الفيديو بالذكاء الاصطناعي.",
+  "original_text": "HappyWan is now live on @fal!\n\nCan't wait to see what people make - I had early access and found this model to be really fun and versatile (see clips ⬇️). \n\nAs video models get better, prompting + references have only become MORE important.\n\nGreat time to be an AI video creator. https://t.co/00DOrTxHLs",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "HappyWan",
+   "fal"
+  ],
+  "change_types": [
+   "New Release",
+   "Pricing Change"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 76,
+   "replies": 20,
+   "reposts": 5,
+   "quotes": 1,
+   "bookmarks": 19,
+   "views": 8258
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week of launch."
+  },
+  "cluster_id": "happywan-release",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2130039586516815972"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2130017161741808048"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2129983778298704083"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2129906463007191068"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2129838110989258895"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2129811521727283561"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3640",
+  "serial": 3640,
+  "serial_display": "#003640",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2129836503094227362",
+  "source_native_id": "2129836503094227362",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-07T07:12:47Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "كروم سيوقف الثقة بشهادات أمان معينة بسبب مخاطر الحوسبة الكمية",
+  "arabic_summary": "أعلنت قوقل أن متصفح كروم سيتوقف اعتبارًا من مارس 2027 عن الوثوق بشهادات HTTPS التي تعتمد على مفاتيح توقيع ECDSA P-256، استعدادًا لمواجهة مخاطر الحوسبة الكمية المستقبلية على أنظمة التشفير الحالية.",
+  "detailed_explanation": "القرار يعني أن المواقع التي تستخدم شهادات أمان تعتمد على مفاتيح ECDSA P-256 ولم تحدّثها ستظهر صفحة تحذيرية للزوار بعد الموعد المحدد في مارس 2027.\n\nالسبب المعلن هو تسريع قوقل استعداداتها لمواجهة مخاطر الحواسيب الكمية المستقبلية التي قد تتمكن يومًا ما من كسر بعض أنظمة التشفير الحالية.\n\nالمنشور يوضح أن هذا لا يعني انهيار التشفير الحالي ولا يحتاج المستخدم العادي لفعل أي شيء، لكنه خطوة مرحلية تلزم أصحاب المواقع المتأثرة باستبدال شهاداتهم قبل الموعد.",
+  "why_it_matters": "تغيير يمسّ أصحاب المواقع الذين يستخدمون شهادات أمان متأثرة بالقرار، ويُظهر بداية تحوّل تدريجي في معايير أمان الإنترنت استعدادًا للحوسبة الكمية.",
+  "original_text": "قوقل تستعد لتغيير قواعد أمان الإنترنت بسبب الحوسبة الكمية!\n\nأعلنت قوقل أن متصفح كروم سيتوقف اعتبارًا من 15 مارس 2027 عن الوثوق بشهادات أمان HTTPS التي تعتمد جهات إصدارها على مفاتيح التوقيع الرقمي ECDSA P-256.\n\nوش يعني هذا بالنسبة لك؟\n\nلو دخلت على موقع يستخدم شهادة أمان متأثرة بالقرار وما حدّثها، راح تظهر لك صفحة تحذيرية كاملة قبل الدخول للموقع.\n\nالسبب أن قوقل بدأت تسرّع استعداداتها لمواجهة المخاطر المستقبلية للحواسيب الكمية، اللي قد تتمكن من كسر بعض أنظمة التشفير المستخدمة حاليًا.\n\n-أصحاب المواقع المتأثرة لازم يستبدلون شهاداتهم قبل الموعد المحدد.\n-المستخدم العادي ما يحتاج يسوي أي شيء.\n-القرار ما يعني أن التشفير الحالي انهار.\n-الخطوة مرحلية، وليست حماية كاملة من الحوسبة الكمية.",
+  "glossary": [
+   {
+    "term": "ECDSA P-256",
+    "ar": "خوارزمية توقيع رقمي منحنية"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Google",
+   "Chrome"
+  ],
+  "change_types": [
+   "Security",
+   "Deprecation"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 69,
+  "metrics": {
+   "likes": 106,
+   "replies": 3,
+   "reposts": 14,
+   "quotes": 0,
+   "bookmarks": 73,
+   "views": 27581
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3641",
+  "serial": 3641,
+  "serial_display": "#003641",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2130068845482389881",
+  "source_native_id": "2130068845482389881",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-07T22:36:02Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "الصين ترسل روبوتًا لتعدين المعادن من قاع المحيط الهادئ",
+  "arabic_summary": "أرسلت الصين روبوتًا إلى عمق 17,500 قدم في قاع المحيط الهادئ لجمع عقيدات معدنية غنية بالنيكل والكوبالت والنحاس، المعادن الأساسية في بطاريات الهواتف والسيارات، في وقت تتجه فيه دول أخرى بما فيها الولايات المتحدة للنظر في تعدين قاع البحر أيضًا.",
+  "detailed_explanation": "الروبوت ينزل عبر كابل بطول 13 كيلومتر، ثم يتحرك على قاع البحر لجمع العقيدات المعدنية، ويعتمد على الصوت للتنقل بدقة متر واحد نظرًا لعدم عمل نظام تحديد المواقع (GPS) تحت الماء.\n\nأهمية هذا المشروع تكمن في أن معظم إمدادات الكوبالت العالمية تأتي حاليًا من عدد قليل من الدول مثل الكونغو، بينما توفر هذه التقنية مصدرًا بديلًا غير معتمد على مناجم برية محدودة جغرافيًا.\n\nالمنشور يشير إلى أن هذا يتحول إلى سباق دولي، حيث تدرس الولايات المتحدة أيضًا السماح لشركة بتعدين المحيط الهادئ.",
+  "why_it_matters": "مصدر جديد محتمل لمعادن البطاريات قد يقلل الاعتماد على عدد محدود من الدول المنتجة حاليًا مثل الكونغو.",
+  "original_text": "i had no idea you could drive a robot tractor around on the bottom of the ocean, damn\n\nChina just sent one 17,500 feet down to the floor of the Pacific to scoop up the metals that go into your phone and car battery\n\nbecause the deep ocean floor is covered in lumps of metal the size of potatoes, lying loose in the mud\n\nthey're packed with nickel, cobalt and copper (the metals your batteries need)\n\nbut right now those metals come from mines in just a few countries (most of the world's cobalt comes from Congo for exampl)\n\nbut no person or normal machine could ever reach them, 3 miles down in total darkness\n\nso China built a robot to do it:\n\n> a giant winch lowers the machines on a 13 km cable\n\n> then the robot crawls across the seabed collecting the lumps of metal as it goes\n\n> and since GPS doesn't work underwater, it finds its way by sound, to within 1 metre\n\nthis is a big deal because whoever can mine the seafloor gets a new supply of battery metals that doesn't depend on a few countries\n\nwhich is why it's turning into a race (the US is about to decide on letting a company mine the Pacific too)\n\nso the battery in your next phone could literally come from the bottom of the ocean",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "China"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 67,
+  "metrics": {
+   "likes": 112,
+   "replies": 19,
+   "reposts": 17,
+   "quotes": 7,
+   "bookmarks": 22,
+   "views": 8161
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3642",
+  "serial": 3642,
+  "serial_display": "#003642",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2129952590930530406",
+  "source_native_id": "2129952590930530406",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-07T14:54:04Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Apify تضيف مساعد ذكاء اصطناعي لاختيار الأدوات وتعبئة الإعدادات تلقائيًا",
+  "arabic_summary": "تعلن Apify عن ميزة جديدة في Apify Console تعتمد على الذكاء الاصطناعي لاختيار الأداة المناسبة من بين الأدوات المتشابهة وملء إعداداتها تلقائيًا بدل تعبئة نماذج طويلة يدويًا. يكفي أن يوافق المستخدم على الاقتراح ليبدأ التنفيذ.",
+  "detailed_explanation": "تواجه منصة Apify مشكلة شائعة في أدوات الأتمتة: كثرة الأدوات المتشابهة ونماذج إدخال طويلة تحتاج فهم كل حقل وتسعيره بشكل منفصل، مما يستهلك وقتًا قبل البدء الفعلي بأي مهمة.\n\nالميزة الجديدة المسماة Apify AI تدمج هذا الاختيار والتعبئة في خطوة واحدة: يطلب المستخدم ما يريد تنفيذه بلغة طبيعية، فيقترح النظام الأداة المناسبة ويملأ إعداداتها، ولا يبقى على المستخدم سوى الموافقة لبدء التنفيذ.\n\nهذا التغيير يمسّ طريقة عمل أي شخص يستخدم Apify لبناء مهام أتمتة أو استخلاص بيانات، ويقلّص الفجوة بين الفكرة والتنفيذ.",
+  "why_it_matters": "يقلّل هذا التبسيط من وقت الإعداد اليدوي المعقّد في Apify، وهي أداة ضمن مجموعة أدوات عزيز، مما يسهّل بدء المهام بسرعة أكبر.",
+  "original_text": "Too many similar tools, 20-field input forms, pricing to work out yourself.\n\nApify AI in Apify Console picks the tool and fills in the settings.\n\nYou approve, and it starts. Give your task another try - all you have to do is ask 🎯 https://t.co/D0IYzhjYUP",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [],
+  "tool_types": [],
+  "domains": [],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 56,
+  "metrics": {
+   "likes": 37,
+   "replies": 19,
+   "reposts": 6,
+   "quotes": 6,
+   "bookmarks": 5,
+   "views": 3930
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3643",
+  "serial": 3643,
+  "serial_display": "#003643",
+  "source_type": "x",
+  "source_url": "https://x.com/joshwoodward/status/2130022205451026576",
+  "source_native_id": "2130022205451026576",
+  "source_name": "Josh Woodward",
+  "source_site": "x.com",
+  "author": "joshwoodward",
+  "published_at": "2026-12-07T19:30:42Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Pomelli من Google Labs يضيف صيغ فيديو ترويجي جديدة للأعمال",
+  "arabic_summary": "أداة Pomelli ضمن Google Labs أضافت ثلاث صيغ فيديو جديدة: مقاطع متعددة المشاهد، ملخصات مميزة، وعروض استخدام المنتج، تعتمد على تحويل صور وفيديوهات الهاتف الموجودة مسبقًا إلى فيديوهات ترويجية بألوان وخطوط العلامة التجارية.",
+  "detailed_explanation": "المنشور يوضح أن أغلب الأعمال الصغيرة تملك بالفعل صورًا ومقاطع فيديو من الهاتف، لكن عملية التحرير والمونتاج هي العائق الفعلي أمام استخدامها.\n\nأداة Pomelli تحل هذه المشكلة عبر تحويل هذه المواد الخام تلقائيًا إلى فيديوهات ترويجية عمودية، وملخصات (Highlight Reels)، ومقاطع متكررة (Looping Clips)، مع الحفاظ على ألوان وخطوط العلامة التجارية الخاصة بالمستخدم.\n\nهذا يهم بشكل مباشر صنّاع المحتوى وأصحاب الأعمال الصغيرة الذين يبحثون عن طريقة سريعة لإنتاج فيديوهات تسويقية دون خبرة مونتاج.",
+  "why_it_matters": "يسهّل على أصحاب الأعمال الصغيرة إنتاج محتوى ترويجي احترافي من مواد بسيطة لديهم أصلًا دون الحاجة لمونتاج يدوي.",
+  "original_text": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy!",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "تسويق ومحتوى",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Google Labs",
+   "Pomelli"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 70,
+  "metrics": {
+   "likes": 195,
+   "replies": 5,
+   "reposts": 9,
+   "quotes": 3,
+   "bookmarks": 46,
+   "views": 9910
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Turn your camera roll into promotional videos for your business 🤯\n\nStarting today, Pomelli is adding THREE new video formats:\n\n—Multi-scene promo videos\n—Highlight reels\n—Hands-on product demos\n\nTry it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3644",
+  "serial": 3644,
+  "serial_display": "#003644",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2130141287684653280",
+  "source_native_id": "2130141287684653280",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-08T03:23:53Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "أداة مفتوحة المصدر تتيح لوكلاء AI قراءة والبحث في X مجاناً",
+  "arabic_summary": "مشروع على GitHub باسم Agent-Reach يحصل على 117 ألف نجمة، يتيح لوكلاء الذكاء الاصطناعي قراءة والبحث في منصة X دون الحاجة لاشتراك في X API أو خدمات مدفوعة أخرى.",
+  "detailed_explanation": "يشير المنشور إلى مشروع مفتوح المصدر على GitHub باسم Agent-Reach حقق شعبية كبيرة بلغت 117 ألف نجمة، ويتيح لأي Agent ذكاء اصطناعي قراءة والبحث عبر منصة X دون حاجة للاشتراك في X API الرسمي أو خدمات بديلة مدفوعة مثل GrokBot.\n\nالفكرة تعتمد على تزويد الوكيل برابط المشروع مباشرة ليستطيع استخدامه، مما يجعله حلاً سريع التطبيق لمن يبني وكلاء تحتاج التفاعل مع بيانات X بتكلفة صفرية.\n\nهذا النوع من الأدوات يهم كل من يطوّر Agent يحتاج الوصول لبيانات التواصل الاجتماعي دون تحمل تكاليف API الرسمية المرتفعة.",
+  "why_it_matters": "يحل مشكلة التكلفة العالية للوصول لبيانات X عبر API الرسمي، ويفتح الباب لبناء وكلاء يتفاعلون مع المنصة مجاناً.",
+  "original_text": "RT @simplifyinAI: your AI agent can now read & search X for $0.\n\nno X API or GrokBot subscription needed.\n\nhttps://t.co/4BztLcX9NU\n\n117k GitHub stars for a reason.\n\nsend the link to your agent and you're set.",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   },
+   {
+    "term": "API",
+    "ar": "واجهة برمجة تطبيقات"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "X"
+  ],
+  "change_types": [
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 49,
+  "metrics": {
+   "likes": 9,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 16,
+   "views": 1444
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://github.com/Panniantong/Agent-Reach"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3645",
+  "serial": 3645,
+  "serial_display": "#003645",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2130142101404823749",
+  "source_native_id": "2130142101404823749",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-08T03:27:07Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "OpenAI تطلق إضافة Capture في Codex لتسجيل الفيديو التلقائي",
+  "arabic_summary": "أطلقت OpenAI إضافة Capture ضمن Codex تتيح للنموذج تسجيل فيديو يوضح التغييرات في المشروع، مع التحكم في اللقطات والتوقيت ومونتاج تلقائي. يمكن إرفاق الفيديو الناتج مباشرة بطلب الدمج (PR) ليشاهده الفريق.",
+  "detailed_explanation": "الإضافة الجديدة Capture تعمل كـ Plugin داخل Codex، حيث يطلب المستخدم من الوكيل عرض جزء معين من التطبيق، فيتفاعل Codex مع البرنامج ويضبط اللقطات والتوقيت بنفسه.\n\nبعد التسجيل، يقوم Codex بمونتاج الفيديو تلقائيًا وجعله جاهزًا للمشاركة، مع إمكانية إرفاقه مباشرة بطلب الدمج (Pull Request) ليتمكن أعضاء الفريق من رؤية التغيير وهو يعمل فعليًا بدلًا من قراءة الكود فقط.\n\nكون Codex من أدوات عزيز المذكورة، فإن هذه الميزة تمسّ سير عمله مباشرة في توثيق ومشاركة التغييرات البرمجية مع الفريق.",
+  "why_it_matters": "ميزة جديدة في Codex تسهّل على المطورين شرح التغييرات البرمجية بصريًا دون جهد يدوي في التسجيل والمونتاج.",
+  "original_text": "🎬 OpenAI أطلقت إضافة Capture في Codex عشان يوريك تغييرات مشروعك بفيديو\n\n🖥️ تقول له وش تبي تعرض وهو يتفاعل مع التطبيق ويضبط اللقطات والتوقيت\n\n✂️ يسجل ويمنتج الفيديو وتقدر تطلب منه يرفقه بالـ PR عشان فريقك يشوف التغيير وهو شغال\n\n🧩 متاحة الحين ثبتها من Plugins واكتب @Capture في المحادثة",
+  "glossary": [
+   {
+    "term": "Plugin",
+    "ar": "إضافة"
+   },
+   {
+    "term": "PR",
+    "ar": "طلب دمج"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "Codex"
+  ],
+  "change_types": [
+   "New Feature",
+   "New Integration"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 6,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 7,
+   "views": 1090
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Your next PR can come with its own video walkthrough.\n\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world. https://t.co/W6Asv6rvHK"
+  },
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3646",
+  "serial": 3646,
+  "serial_display": "#003646",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2130145551182180645",
+  "source_native_id": "2130145551182180645",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-08T03:40:50Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تسريبات حول Neon Banana 3 لتوليد الصور بخلفيات شفافة",
+  "arabic_summary": "تسريبات تشير إلى أن قوقل تستعد لإطلاق جيل جديد من نماذج توليد وتعديل الصور باسم Neon Banana 3، بدقة 4K وخاصية توليد خلفيات شفافة بصيغة PNG مباشرة، مع إمكانية دمجه مع منصة Google Antigravity.",
+  "detailed_explanation": "الميزات المتوقعة تشمل دقة أعلى (4K) وتحكمًا أكثر تطورًا في تعديل الصور، إضافة إلى التكامل المحتمل مع منصة Google Antigravity.\n\nالميزة الأبرز عمليًا هي توليد الصور بخلفيات شفافة مباشرة بصيغة PNG، وهذا يختصر خطوة شائعة ومزعجة في سير عمل التصميم وهي إزالة الخلفية يدويًا أو عبر أداة منفصلة.\n\nهذا يجعل الخبر مفيدًا بشكل مباشر لصنّاع المحتوى والمصممين الذين يحتاجون عناصر بصرية وشعارات جاهزة للاستخدام الفوري في التصاميم ومقاطع الفيديو.",
+  "why_it_matters": "خاصية الخلفيات الشفافة تسهّل مباشرة على المصممين استخدام العناصر المولّدة في تصاميمهم دون خطوة إزالة خلفية يدوية.",
+  "original_text": "قوقل تستعد لإطلاق جيل جديد من نماذج توليد وتعديل الصور باسم Neon Banana 3، والتسريبات تشير إلى احتمال الإعلان عنه غدًا، الأربعاء 9 ديسمبر.\n\nأبرز المميزات المتوقعة:\n\n-توليد صور بدقة 4K.\n-إنشاء صور بخلفيات شفافة بصيغة PNG مباشرة.\n-أدوات أكثر تطورًا للتحكم في الصور وتعديلها.\n-إمكانية دمجه مع منصة Google Antigravity.\n\nبالنسبة للمصممين وصنّاع المحتوى، دعم الخلفيات الشفافة يعتبر إضافة مهمة، لأنك تقدر تولّد الشعارات والعناصر البصرية وتستخدمها مباشرة في تصاميمك ومقاطع الفيديو بدون الحاجة لإزالة الخلفية.",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "جرافيك وصور",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Google",
+   "Neon Banana 3",
+   "Google Antigravity"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 24,
+  "metrics": {
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 712
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3647",
+  "serial": 3647,
+  "serial_display": "#003647",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2129988989159633268",
+  "source_native_id": "2129988989159633268",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-07T17:18:42Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GitHub Copilot Fusion يتصدّر مؤشر وكلاء البرمجة بثلث التكلفة",
+  "arabic_summary": "أطلقت GitHub ميزة Copilot Fusion التي تختار النموذج وسير العمل ومستوى التفكير تلقائيًا لكل مهمة برمجية وكيلية، وحلّت في المرتبة الأولى على مؤشر Artificial Analysis لوكلاء البرمجة بثلث التكلفة المعتادة.",
+  "detailed_explanation": "تعتمد Copilot Fusion على اختيار ديناميكي للنموذج المناسب وجهد الاستدلال لكل خطوة من مهمة برمجية، بدل الاعتماد على نموذج واحد ثابت طوال المهمة.\n\nحسب GitHub، أدى هذا التصميم إلى تصدّر مؤشر Artificial Analysis لوكلاء البرمجة مع تكلفة تعادل ثلث المنافسين، وهو مؤشر أداء وتكلفة مهم لمن يقارن أدوات البرمجة الوكيلية.\n\nكون GitHub من أدوات عزيز المعتمدة يجعل هذا التغيير ذا صلة مباشرة بتجربة استخدامه.",
+  "why_it_matters": "خطوة مباشرة في أداة GitHub التي يستخدمها عزيز، تمس كفاءة التكلفة والأداء في مهام البرمجة الوكيلية.",
+  "original_text": "GitHub Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. \n\nHere’s how we built it, and how it ranked first on the @ArtificialAnlys Coding Agent Index.\nhttps://t.co/5Gmc7ZXYV7",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "مقياس أداء"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "GitHub Copilot"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 79,
+  "metrics": {
+   "likes": 315,
+   "replies": 59,
+   "reposts": 38,
+   "quotes": 22,
+   "bookmarks": 125,
+   "views": 55321
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=fusion-blog-launch-x&utm_medium=social&utm_campaign=post-universe-2026/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3648",
+  "serial": 3648,
+  "serial_display": "#003648",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+  "source_native_id": "2130054234397896732",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-07T21:37:58Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Perplexity تكشف كيف تستخدم Agents في عمليات الأمن السيبراني",
+  "arabic_summary": "نشرت Perplexity تفاصيل عن استخدامها Agents لفرز التنبيهات الأمنية، ترقيع الثغرات، واحتواء التهديدات، مع إبقاء موافقة بشرية على الإجراءات الحساسة مثل عزل جهاز.",
+  "detailed_explanation": "تشرح Perplexity أن الوكلاء الآليين (Agents) أصبحوا يؤدون تقريبًا كل أعمال عمليات الأمن لديها، من تحليل التنبيهات إلى تطبيق التصحيحات واحتواء الاختراقات.\n\nمع ذلك، أبقت الشركة على خطوة موافقة بشرية إلزامية قبل تنفيذ إجراءات ذات تأثير كبير مثل عزل جهاز عن الشبكة، وهو نمط تصميمي مهم لموازنة الأتمتة مع السيطرة البشرية.\n\nهذا يمثل حالة استخدام واقعية لبنية الوكلاء في سياق حسّاس (الأمن السيبراني)، ويفيد من يبني أنظمة Agent تتطلب حدود صلاحية واضحة.",
+  "why_it_matters": "مثال عملي على بناء Agent أمني شبه مستقل في بيئة إنتاج حقيقية، مفيد لمن يصمم أنظمة وكلاء مشابهة.",
+  "original_text": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.\n\nAgents now perform nearly all our security operations work, with human approval enforced for consequential actions like quarantining a laptop.\n\nhttps://t.co/Sn6o9NhgIC",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Perplexity"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 231,
+   "replies": 44,
+   "reposts": 20,
+   "quotes": 10,
+   "bookmarks": 157,
+   "views": 33434
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3649",
+  "serial": 3649,
+  "serial_display": "#003649",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleAIStudio/status/2129977447986663483",
+  "source_native_id": "2129977447986663483",
+  "source_name": "Google AI Studio",
+  "source_site": "x.com",
+  "author": "GoogleAIStudio",
+  "published_at": "2026-12-07T16:32:51Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "أمثلة من بناء مطوّري Google بأداة Gemini 4 Neon",
+  "arabic_summary": "شاركت Google AI Studio سبعة مشاريع بناها موظفون بأداة Gemini 4 Neon، منها محاكاة تزلج ثلاثية الأبعاد بلا أصول جاهزة، ونموذج تاريخي ثلاثي الأبعاد، ورؤية حاسوبية لحظية داخل Google Sheets.",
+  "detailed_explanation": "المنشور يعرض نماذج استخدام فعلية لأداة Neon داخل Google AI Studio، تتراوح بين تجارب تفاعلية (محاكاة تزلج) وتطبيقات تحليلية (رؤية حاسوبية داخل جداول البيانات).\n\nهذه الأمثلة تبيّن إمكانيات الأداة العملية أكثر من مجرد إعلان عن ميزة جديدة، وهي مفيدة لمن يريد فكرة سريعة عمّا يمكن إنشاؤه بها.\n\nكون الأداة جزءًا من AI Studio يجعلها ذات صلة مباشرة بأدوات عزيز المستخدمة.",
+  "why_it_matters": "يوضح أمثلة عملية على ما يمكن بناؤه داخل AI Studio باستخدام Neon، وهو مرتبط بأداة يستعملها عزيز فعليًا.",
+  "original_text": "here are 7 things Googlers built with Gemini 4 Neon\n\nfrom a zero-asset Mont Blanc ski sim and Alan Turing's 1936 study in 3D to real-time computer vision inside Google Sheets\n\nbuild with Neon in AI Studio: https://t.co/cfBcHIKb18 https://t.co/b2kwDzCupE",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Google AI Studio",
+   "Gemini"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 91,
+  "metrics": {
+   "likes": 937,
+   "replies": 71,
+   "reposts": 81,
+   "quotes": 21,
+   "bookmarks": 425,
+   "views": 86338
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://ai.studio/neon"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3650",
+  "serial": 3650,
+  "serial_display": "#003650",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2130113804197658971",
+  "source_native_id": "2130113804197658971",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-08T01:34:41Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجميع لسياسات استخدام AI في النشر الأكاديمي من ثلاث دور نشر",
+  "arabic_summary": "باحث جمع سياسات الإفصاح عن استخدام الذكاء الاصطناعي في الأبحاث العلمية من دور النشر Elsevier وWiley وSAGE، موضحاً ما يجب على الباحثين الإعلان عنه عند استخدام AI في كتابة المقالات الأكاديمية.",
+  "detailed_explanation": "قام الباحث Salvatore Grasso من جامعة كوين ماري بلندن بتجميع سياسات استخدام الذكاء الاصطناعي الخاصة بثلاث من أكبر دور النشر الأكاديمية: Elsevier وWiley وSAGE، في مرجع واحد يوضح ما يُسمح به وما يجب الإفصاح عنه.\n\nهذا النوع من التجميع مفيد للباحثين الذين يستخدمون أدوات مثل ChatGPT أو Claude في الكتابة أو المراجعة الأدبية، إذ تختلف متطلبات كل ناشر بخصوص الإفصاح عن طريقة الاستخدام.",
+  "why_it_matters": "يفيد كل من يستخدم أدوات الذكاء الاصطناعي في كتابة أبحاث أكاديمية ويحتاج معرفة متطلبات الإفصاح لكل ناشر.",
+  "original_text": "RT @JeremyNguyenPhD: Can you use AI in your academic journal articles? What do you need to declare?\n\nSalvatore Grasso (Queen Mary University of London) compiled these policies from the policies of Elsevier, Wiley and SAGE: https://t.co/tEq3zfZCsD",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Elsevier",
+   "Wiley",
+   "SAGE"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 94,
+  "metrics": {
+   "likes": 561,
+   "replies": 11,
+   "reposts": 148,
+   "quotes": 12,
+   "bookmarks": 866,
+   "views": 80858
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3651",
+  "serial": 3651,
+  "serial_display": "#003651",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2130014536459563058",
+  "source_native_id": "2130014536459563058",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-07T19:00:13Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Prompt جاهز لتحويل أي جسم إلى صورة أشعة سينية بـ Claude",
+  "arabic_summary": "منشور يقدّم prompt جاهزًا للنسخ يُستخدم مع Claude لتحويل أي جسم يحدّده المستخدم إلى صورة بأسلوب الأشعة السينية (X-ray cut). الاستخدام بسيط: نسخ الـ prompt ووضع اسم الجسم المطلوب.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال عملي جاهز للتطبيق الفوري يوضح كيف يُستغل Claude في توليد تأثيرات بصرية محددة عبر prompt واحد دون إعداد معقّد.",
+  "original_text": "Turn any object into such x-ray cut with Claude\n\nCopy the prompt & type in your [OBJECT]\nThat's it.\n\nPrompt: https://t.co/PHAaqzoyhY https://t.co/17I8pmibzo",
+  "glossary": [
+   {
+    "term": "Prompt",
+    "ar": "الأمر النصي الموجَّه للنموذج"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "جرافيك وصور",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Prompt"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 74,
+  "metrics": {
+   "likes": 137,
+   "replies": 7,
+   "reposts": 9,
+   "quotes": 0,
+   "bookmarks": 140,
+   "views": 5594
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [
+   "https://github.com/amirmushichge/radiograph-kit"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3652",
+  "serial": 3652,
+  "serial_display": "#003652",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2129964147504984342",
+  "source_native_id": "2129964147504984342",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-07T15:40:00Z",
+  "fetched_at": "2026-12-08T04:55:08Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تجربة شخصية لبناء مختبر لتحليل أسلوب الكتابة",
+  "arabic_summary": "صاحب الحساب استخدم Claude وGemini لبناء أداة تحلّل أسلوب الكتابة في نصوصه ونصوص الآخرين، وذكر أن النموذجين أعطياه نفس النتيجة تقريبًا.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال عملي على استخدام نماذج اللغة لبناء أداة تحليل شخصية بسيطة دون الحاجة لخبرة تقنية عميقة.",
+  "original_text": "فكرة مختبر أسلوب الكتابة\n\nاليوم جاتني فكرة انشاء مختبر لتشريح أسلوب الكتابة للنصوص الخاصة بي أو نصوص الأخرين لفهم الأسلوب والتعرف على مكوناته وضبطه لما يناسبني\n\nاستخدمت Claude و Gemini لأنشاء هذا المختبر\nوالنتيجة مثل ما تشوفوا\n\n(Claude و Gemini ) قدموا نفس النتيجة بالضبط https://t.co/TQODxBn1kI",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تسويق ومحتوى"
+  ],
+  "entities": [
+   "Claude",
+   "Gemini"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 59,
+  "metrics": {
+   "likes": 46,
+   "replies": 3,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 28,
+   "views": 4427
+  },
+  "metrics_captured_at": "2026-12-08T04:55:08Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
