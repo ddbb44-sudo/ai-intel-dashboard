@@ -1,0 +1,2474 @@
+[
+ {
+  "id": "c3789",
+  "serial": 3789,
+  "serial_display": "#003789",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2131446371139911979",
+  "source_native_id": "2131446371139911979",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-11T17:49:49Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق أداة هجوم ودفاع سيبراني مبنية على نماذج مجردة من قيود الرفض",
+  "arabic_summary": "أعلنت شركة General Compute عن إطلاق أداة تجمع بين نماذج 'abliterated' (نماذج مفتوحة الأوزان أُزيلت منها آليات الرفض) واستدلال فائق السرعة، لتشغيل وكيل هجوم أحمر يحاكي المهاجمين الحقيقيين ووكيل دفاع أزرق يساعد على إصلاح الثغرات فورًا. الأداة تعمل محليًا في الطرفية وتستهدف الشركات التي لا تملك موارد أمنية ضخمة.",
+  "detailed_explanation": "تعلن شركة General Compute عن منتج جديد يجمع بين نوعين من النماذج: نماذج 'abliterated'، وهي نماذج مفتوحة الأوزان أُزيلت منها آليات الرفض الافتراضية بحيث تتصرف كما يتصرف مهاجم حقيقي دون قيود أخلاقية مدمجة، واستدلال فائق السرعة توفره الشركة نفسها. الفكرة هي تشغيل 'حزام' (harness) محليًا على جهاز المستخدم يوجَّه نحو البنية التحتية الخاصة به، بحيث يقوم وكيل الفريق الأحمر بمحاكاة هجمات متعددة في آن واحد، بينما يساعد وكيل الفريق الأزرق على شحن الإصلاحات بسرعة.\n\nالمنشور يبرر الحاجة لهذه الأداة بأن الأمن السيبراني المتقدم كان حكرًا على الشركات الكبرى، بينما بقية الشركات تعتمد على ميزات أمان مدمجة افتراضية، وهو وضع يصفه الكاتب بأنه بات غير كافٍ أمام هجمات متزايدة. يستشهد المنشور بحوادث فدية كبرى وقعت خلال أسبوعين فقط طالت شركات معروفة، كدليل على تصاعد الخطر، ويشير إلى أن المهاجمين أنفسهم باتوا يستخدمون نماذج agentic مفتوحة الأوزان لفحص نقاط ضعف متعددة في آنٍ واحد.\n\nهذا يعكس سباقًا تقنيًا بين أدوات الهجوم والدفاع المبنية على الذكاء الاصطناعي، وهو تطور مهم لفرق الأمن السيبراني التي تحتاج لفهم أن الطرف المقابل بات يستخدم أدوات مماثلة بالفعل.",
+  "why_it_matters": "يبرز اتجاهًا جديدًا في الأمن السيبراني حيث تُستخدم نماذج مجردة من الرقابة لمحاكاة الهجمات واختبار الدفاعات تلقائيًا بسرعة عالية، في وقت تتزايد فيه الهجمات الفدية الكبرى.",
+  "original_text": "RT @general_compute: today General Compute is launching https://t.co/L2KjU4SoJB: ultrafast inference for cyber defense, built for red and blue teams.\n\nhere's what it is, and why we built it 🧵…\n\n1/ https://t.co/L2KjU4SoJB pairs abliterated models (open-weights models with their refusals stripped out, so they'll probe your systems the way a real attacker would) with ultrafast inference by General Compute.\n\n2/ the harness runs locally in your terminal. point it at your own infra, let the red team agent swarm attacks, then let the blue team agent help you ship the fixes.\n\n3/ when you're under attack, seconds count. the blue team runs on ultra fast inference. this gives you the competitive edge to ship fixes fast.\n\n4/ everyone who signs up today gets $500 in credits to test their infra and ship fixes.\n\n5/ so why did we build this? real cybersecurity has been a luxury for elite enterprises. the rest of us relied on built in security features and hoped for the best. clearly this is now broken and attackers are breaking through at unprecedented rates.\n\n6/ in the last two weeks alone: nestlé got hit with an $80M ransomware demand, foxconn confirmed a $15M extortion hack, and lifestance had ",
+  "glossary": [
+   {
+    "term": "abliterated models",
+    "ar": "نماذج مجرّدة من آليات الرفض"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "General Compute"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 95,
+  "metrics": {
+   "likes": 1112,
+   "replies": 95,
+   "reposts": 103,
+   "quotes": 29,
+   "bookmarks": 878,
+   "views": 137694
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "http://abliterated.com",
+   "http://abliterated.com",
+   "http://abliterated.com"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3790",
+  "serial": 3790,
+  "serial_display": "#003790",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2131481953459138863",
+  "source_native_id": "2131481953459138863",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-11T20:11:13Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GPT 6.3 Astra أول نموذج OpenAI بفهم فيديو حقيقي للحركة والصوت",
+  "arabic_summary": "وصف مستخدم تجربته مع نموذج جديد من OpenAI يُدعى GPT 6.3 Astra، قائلًا إنه أول نموذج من الشركة يفهم الفيديو عبر معالجة الحركة والصوت معًا بدلًا من الاكتفاء باستخراج لقطات وتفريغ الصوت كما كانت النماذج السابقة تفعل. يذكر أن النموذج يستطيع تمييز التزامن بين الصوت والحركة، ونبرة الصوت الساخرة، وسلاسة الانتقالات بين المشاهد.",
+  "detailed_explanation": "يشرح الكاتب أن النماذج السابقة من OpenAI كانت تتعامل مع الفيديو بطريقة غير مباشرة: استخراج لقطات ثابتة وتفريغ الصوت نصيًا، ثم تحليل كل منهما بشكل منفصل. أما GPT 6.3 Astra فيستطيع، بحسب وصفه، معالجة الحركة والصوت معًا وفهم العلاقة الزمنية بينهما، والعودة إلى لحظات محددة بدقة إطارات أعلى.\n\nمن الأمثلة التي يذكرها: معرفة ما إذا كانت الرسوم المتحركة متزامنة مع مؤثر صوتي، أو ما إذا كانت نبرة صوت المتحدث ساخرة أو جادة، أو ما إذا كان انتقال المشهد مفاجئًا، أو ما إذا كانت حركة الكاميرا سريعة جدًا بحيث لا يستطيع المشاهد قراءة شيء ظاهر على الشاشة.\n\nيذكر الكاتب أنه استخدم النموذج في حلقة تحرير فيديو تلقائية (تعديل، عرض، مشاهدة، تعديل مجددًا)، ووجد أنه جيد جدًا في رصد النقاط القابلة للتحسين، حتى الدقيقة منها كالصوت والإيقاع. كما يذكر أنه وجد فائدة مشابهة في مراجعة تصميم واجهات عبر تسجيل الشاشة ومشاهدتها لاحقًا.\n\nيقارن الكاتب بين النماذج فيقول إن Claude لا يستطيع هذا حاليًا، بينما نماذج Gemini تستطيعه، لكنه يرى أن النموذج الجديد من OpenAI قد يتفوق عليها من واقع تجربته الأولية.",
+  "why_it_matters": "فهم الفيديو الزمني (الحركة مع الصوت) نقلة نوعية في قدرات النماذج متعددة الوسائط، وتفيد مباشرة في مهام مثل مراجعة تحرير الفيديو تلقائيًا.",
+  "original_text": "I'm gonna wait until later this weekend to share my complete thoughts on GPT 6.3 Astra. I've been using it for a bit now, and all I have to say is ..... i'm in shock. blown away. \n\nPay attention to the fact that this is the first OpenAI model with \"video understanding\"...\n\nPreviously, with older models. GPT would extract screenshots from a video and transcribe the audio to figure out what was happening. \n\nThe new model can process motion and sound together, understand how they relate over time, and revisit specific moments at a higher frame rate.  \n\nIt can now understand things like:\n- if animation is synchronized with a sound effect.\n- if someone's tone of voice is sarcastic or serious.\n- whether a transition feels abrupt.\n- whether what's happening on screen matches the narration.\n- whether a camera movement is too fast for viewers to read something.\n\nClaude can't do this, but Gemini Models can.\n\nBut from what I can tell so far the new OpenAI models might be better at it. I had 6.3 astra going in a video editing loop where it would edit, render, then watch, then edit again, and it's SOOO good at catching all the areas it can improve an edit. Even subtle things like sound, pacing,",
+  "glossary": [
+   {
+    "term": "video understanding",
+    "ar": "فهم الفيديو الزمني (حركة وصوت معًا)"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT 6.3 Astra",
+   "Claude",
+   "Gemini"
+  ],
+  "change_types": [
+   "Model Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 87,
+  "metrics": {
+   "likes": 901,
+   "replies": 37,
+   "reposts": 28,
+   "quotes": 7,
+   "bookmarks": 277,
+   "views": 53373
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "astra-video-understanding",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2131507861096382935"
+   },
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2131499580244045836"
+   },
+   {
+    "author": "emilkowalski",
+    "url": "https://x.com/emilkowalski/status/2131532906489385158"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3791",
+  "serial": 3791,
+  "serial_display": "#003791",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2131488207200268456",
+  "source_native_id": "2131488207200268456",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-11T20:36:04Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ميكروروبوت من ستانفورد يقلّص جلطات السكتة الدماغية داخل الشرايين",
+  "arabic_summary": "طوّر باحثون في جامعة ستانفورد ميكروروبوتًا دوارًا صغيرًا يُدخل عبر القسطرة الطبية ليصل إلى جلطة دموية مسببة لسكتة دماغية، ويقلّص حجمها عبر الدوران السريع بنسبة تصل إلى 95% قبل سحبها. في تجارب على خنازير نجحت التقنية في إعادة فتح الشريان في 90% من الحالات الصعبة، مقارنة بـ47% لأداة الشفط التقليدية.",
+  "detailed_explanation": "تعتمد الفكرة على أن معظم السكتات الدماغية تحدث بسبب انسداد شريان في الدماغ بجلطة دموية، وكل دقيقة تبقى فيها الجلطة مكانها تموت كمية أكبر من أنسجة الدماغ. صمم فريق ستانفورد أنبوبًا دقيقًا مزودًا بزعانف يُدخل عبر القسطرة المستخدمة حاليًا للوصول إلى الجلطة.\n\nيدور الأنبوب آلاف الدورات في الدقيقة، ما يشد الجلطة نحو طرفه، ويضغط خيوطها اللزجة في كرة متماسكة أشبه بلفّ القطن بين راحتي اليدين، فتُدفع خلايا الدم المحتبسة خارجها ويتقلص حجم الجلطة بنسبة تصل إلى 95%، ثم تُسحب البقية المتبقية الصغيرة.\n\nفي تجارب على خنازير، نجحت هذه الطريقة في إعادة فتح الشريان في 90% من أصعب الحالات، مقارنة بـ47% فقط عند استخدام أنبوب الشفط المعتمد حاليًا في المستشفيات. يذكر المنشور أن نحو 8 ملايين شخص يصابون سنويًا بسكتة دماغية ناتجة عن جلطة، وأن الحكومة الأمريكية منحت الفريق تمويلًا يصل إلى 27 مليون دولار لتطوير نسخة تالية تسبح ذاتيًا نحو الجلطة موجَّهة بالذكاء الاصطناعي والمغناطيس دون الحاجة لأنبوب القسطرة.",
+  "why_it_matters": "تحسين طرق إزالة جلطات السكتة الدماغية قد يرفع معدلات نجاح العلاج بشكل كبير في حالات تهدد الحياة، وهو تطبيق طبي ملموس لتقنيات الروبوتات الدقيقة.",
+  "original_text": "why does this look like it feels good lol\n\nStanford built a tiny spinning microrobot that goes inside your arteries, shrinks a stroke clot to 5% of its size and sucks it out\n\nmost strokes happen because a blood clot plugs an artery in your brain\n\nand every minute it stays stuck, more of your brain dies\n\nso Stanford built this\n\n> a tiny finned tube slides up inside the tube doctors already use to reach the clot\n\n> it spins thousands of times a minute, which pulls the clot tight against its tip\n\n> the spinning squeezes the clot's sticky threads into a tight ball, like rolling cotton between your palms\n\n> that pushes out the red blood cells trapped inside, so the clot shrinks by 95%\n\n> then the tiny leftover pellet gets sucked out\n\nin pigs it reopened the artery 90% of the time on the toughest clots (vs 47% for the suction tube doctors use today)\n\nthis is huge because almost 8 million people a year have a stroke caused by a clot\n\nand the US government just gave the team up to $27M for the next version\n\nthat one swims to the clot by itself, steered by AI and magnets, with no tube at all lol",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "صحة",
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Stanford"
+  ],
+  "change_types": [
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 86,
+  "metrics": {
+   "likes": 682,
+   "replies": 13,
+   "reposts": 96,
+   "quotes": 13,
+   "bookmarks": 210,
+   "views": 77221
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3792",
+  "serial": 3792,
+  "serial_display": "#003792",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2131732639052669172",
+  "source_native_id": "2131732639052669172",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-12T12:47:21Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "اكتشاف أرقام عشوائية مستخدمة كبيانات حقيقية في أبحاث منشورة",
+  "arabic_summary": "وجدت جهة تدعى Blacklight أن عشرين ورقة بحثية منشورة في مجلة Nature استخدمت أرقامًا تبيّن أنها مولّدة عشوائيًا ببايثون (بنفس seed الشهير 42) وقُدّمت كبيانات مقاسة فعليًا. الكاتب يرجّح أنها أخطاء غير متعمدة ناتجة عن نسيان استبدال بيانات تجريبية مؤقتة ببيانات حقيقية.",
+  "detailed_explanation": "القصة تتناول اكتشاف نمطٍ متكرر في عدد من الأوراق العلمية المنشورة في مجلة Nature، حيث استُخدمت أرقام تبدو كبيانات مقاسة فعليًا لكنها في الحقيقة نتاج دالة توليد أرقام عشوائية في بايثون باستخدام seed رقم 42 الشهير (مرجع لنكتة من The Hitchhiker's Guide to the Galaxy). المنصة التي قامت بالكشف، Blacklight، بحثت عن هذه السلسلة الرقمية المحددة في الأوراق المنشورة ووجدت نحو 500 حالة حتى الآن، وتصف ذلك بأنه مجرد قمة جبل الجليد.\n\nصاحب المنشور يوضّح أن هذا لا يعني بالضرورة احتيالًا متعمدًا، بل قد يكون ناتجًا عن ممارسة شائعة بين الباحثين: توليد بيانات بديلة (placeholder) لبدء خط تحليل البيانات، مع نية استبدالها لاحقًا بالبيانات الحقيقية، لكن هذا الاستبدال لم يحدث في هذه الحالات.\n\nالأثر العملي الذي يذكره الكاتب هو أن عمليات التدقيق المتعددة من المؤلفين المشاركين، إضافة إلى استخدام وكلاء ذكاء اصطناعي لإعادة بناء التحليل من الصفر، يمكنها اليوم اكتشاف مثل هذه المشكلات بسهولة أكبر من ذي قبل، ما يعزز من إمكانية رصد الأخطاء أو الغش في الأبحاث العلمية.",
+  "why_it_matters": "يكشف ثغرة في سلامة النشر العلمي ويشير إلى أن أدوات الذكاء الاصطناعي ومراجعات الوكلاء يمكنها اليوم كشف مثل هذا الغش أو الخطأ بسهولة أكبر.",
+  "original_text": "RT @JeremyNguyenPhD: 20 papers in Nature use \"measured data\" that turns out to be randomly generated numbers!\n\nHow can we tell?\n\nIf you want to generate random numbers in python, you type something like:\n\nnp.random.seed(42)\nnp.random.randn()\n\nThe first line gives it a seed value, so results can be reproduced. (It's often a seed of \"42\"--a slightly dorky Hitchhiker's Guide joke). So if you give the same seed (42), and same command, you'll get the same \"random\" numbers every time:\n\n[ 0.49671415 -0.1382643   0.64768854  1.52302986 -0.23415337 -0.23413696 1.57921282  0.76743473 -0.46947439  0.54256004]\n\nSo what happens if you search published papers for those exact \"random\" numbers being used as actual data?\n\nBlacklight did the search on that list of numbers, and others like it. They've listed 500 papers so far (they call it a tip of the iceberg!). More in their post below.\n\nI actually reckon this is not necessarily fraud: it could well be honest mistakes. Have you ever generated some placeholder data, just to get your analysis pipeline started, and you'll \"go back and sub in the real data afterwards\"?\n\nAt least one takeaway: any placeholder data I use is going to be very obviously fak",
+  "glossary": [
+   {
+    "term": "seed",
+    "ar": "بذرة التوليد العشوائي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Nature",
+   "Blacklight"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 90,
+  "metrics": {
+   "likes": 902,
+   "replies": 34,
+   "reposts": 119,
+   "quotes": 29,
+   "bookmarks": 311,
+   "views": 96094
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2131581320858116103"
+   },
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2131508492624445944"
+   },
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2131507668221329673"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3793",
+  "serial": 3793,
+  "serial_display": "#003793",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2131467108550905874",
+  "source_native_id": "2131467108550905874",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-11T19:12:14Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مراجعة ميدانية مبكرة لنموذج GPT-6.3 Astra من فريق Every",
+  "arabic_summary": "فريق Every نشر تقييمًا سريعًا (vibe check) لنموذج GPT-6.3 Astra الجديد من OpenAI بعد تجربته في البرمجة والكتابة والتصميم. يذكرون أنه أسرع وأرخص وأكثر إيجازًا من 6.2، وحقق 90% على اختبار Senior Engineer Benchmark الداخلي مقابل 83% لنموذج منافس، لكنه أحيانًا مفرط الإيجاز في المهام التي تحتاج عمقًا أكبر مقارنة بـ Gemini وClaude.",
+  "detailed_explanation": "التقييم يغطي عدة جوانب عملية: في البرمجة يصف الفريق النموذج بأنه مهندس جونيور منتج لكن غير حذر في اختيار المهام، إذ فتح 26 طلب دمج (PR) في 20 دقيقة وكانت 21 منها جاهزة للموافقة بعد مراجعة عادية، متفوقًا بذلك على أقرب منافس الذي أنتج 10 فقط، لكنه أيضًا عمل على تذكرة لم يُكلّف بها وكتب حلولًا مكررة لمشكلات لها إصلاحات قائمة بالفعل.\n\nفي الكتابة، يصفه الفريق بأنه سريع ومقتضب ومباشر، لكن هذا الإيجاز قد يجعله أقل ثراءً من Gemini وClaude في المهام التي تتطلب تفكيرًا أعمق أو مخرجات أطول. ورغم ذلك يسجّلون أن استخدامه الداخلي ارتفع 3 أضعاف مقارنة بالنسخة 6.2 فور إطلاقه على الخطط المدفوعة، وهو مؤشر عملي على مدى تبني المستخدمين له فعليًا بعيدًا عن الدعاية الرسمية.",
+  "why_it_matters": "يقدّم تقييمًا عمليًا من مستخدمين مختصين لنموذج جديد من OpenAI، موضحًا نقاط قوته كمساعد برمجي وكتابي ونقاط ضعفه، ما يفيد في قرار استخدامه فعليًا.",
+  "original_text": "BREAKING:\n\nGPT-6.3 Astra is out and it's good. \n\nAlmost everyone at @Every hated 6.2 when it came out, and 6.3 corrects a lot of those issues. It has all of the things we've come to really love from OpenAI's models (concision, speed, and low-cost.)\n\nBut with Anthropic and Google pushing the frontier so hard, being good wasn't quite good enough to get people on our team to switch back.\n\nOur frontier team @every has tested it across coding, writing, design, and knowledge work. Here's our day 0 vibe check:\n\n- It's fast, it's concise, cheap, and it's action-oriented. It gets to the point and does the work. (Starting today Astra has 3x usage compared to 6.2 on paid plans)\n\n- It's too fast, concise, and action-oriented. Even on tasks that require deeper thought and longer output it opted for brevity—making it feel less vibrant and rich than Gemini and Claude.\n\n- It's a much better coder than Astra 6.2. At extra-high it topped our Senior Engineer Benchmark with a score of 90%. (Fable 5.2 got 83%).\n\n- It's a very productive junior engineer, but it doesn't know which tickets to leave alone. In 20 minutes it opened 26 PRs and 21 were ready to approve after a normal review (the next-best mode",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس أداء"
+   },
+   {
+    "term": "vibe check",
+    "ar": "تقييم أولي سريع"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "Every"
+  ],
+  "change_types": [
+   "Model Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 87,
+  "metrics": {
+   "likes": 723,
+   "replies": 43,
+   "reposts": 35,
+   "quotes": 22,
+   "bookmarks": 294,
+   "views": 96825
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough?utm_source=danx&utm_campaign=vibecheck-gpt-6-3-astra&utm_content=dan-261211"
+  ],
+  "quoted": null,
+  "cluster_id": "astra-6-3-release",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3794",
+  "serial": 3794,
+  "serial_display": "#003794",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleAI/status/2131399907919426034",
+  "source_native_id": "2131399907919426034",
+  "source_name": "Google AI",
+  "source_site": "x.com",
+  "author": "GoogleAI",
+  "published_at": "2026-12-11T14:45:12Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Google تلخّص إصدارات الأسبوع: Nano Banana 3 وAlphaFold Kinome وGemini 4",
+  "arabic_summary": "نشرت Google موجزًا أسبوعيًا يضم إصدار نموذج تحرير الصور Nano Banana 3، ونموذج AlphaFold Kinome للتنبؤ بمعالجة الخلايا للإشارات، وتوسيع وكيل Gemini في Workspace، وتجربة تتيح لمشتركي Google AI Ultra استخدام نماذج Gemini 4 داخل أدوات برمجة خارجية، ونماذج تفريغ صوتي جديدة Gemini Transcribe، وميزات جديدة لأداة Pomelli التسويقية.",
+  "detailed_explanation": "تضمن موجز Google الأسبوعي عدة إعلانات: أولًا نموذج Nano Banana 3 لتوليد وتحرير الصور، وُصف بأنه الأكثر دقة حتى الآن ويحوّل توليد الصور إلى مسار تحرير كامل. ثانيًا AlphaFold Kinome من DeepMind، نموذج يتنبأ بكيفية معالجة الخلايا للإشارات كخطوة نحو بناء خلية افتراضية.\n\nكما وسّعت Google وصول وكيل Gemini عبر Workspace وأدوات المؤسسات، مع وكلاء متخصصين تسمى minis، وخيارات نماذج أوسع، وضوابط حوكمة مدمجة. وأطلقت تجربة تجريبية لمدة 30 يومًا تتيح لمشتركي Google AI Ultra استخدام باقتهم الشخصية للوصول إلى نماذج Gemini 4 مباشرة داخل أدوات برمجة وكيلية خارجية.\n\nأضافت أيضًا نموذجي Gemini Transcribe وGemini Transcribe Live للتفريغ الصوتي الأكثر دقة في بيئات العالم الحقيقي، وحدّثت أداة Pomelli التسويقية لدعم ثلاثة تنسيقات فيديو جديدة.",
+  "why_it_matters": "يجمع عدة إصدارات منفصلة ذات صلة مباشرة بأدوات عزيز مثل Gemini وGoogle AI Studio، بينها قدرات تحرير صور وبرمجة ونصوص صوتية.",
+  "original_text": "Happy Friday 🎉 Here’s a look at this week’s announcements:\n\n— Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n— AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one step closer to creating a virtual cell\n\n— We’ve expanded global access to the Gemini agent across @GoogleWorkspace and enterprise tools, with specialized agents called minis, expanded model choice, built-in governance, and simple onboarding\n\n— We’ve launched a new 30-day pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents\n\n— Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments\n\n— Pomelli, our AI-powered marketing tool from @GoogleLabs, now supports three new video formats (multi-scene promo videos, highlight reels, and hands-on product demos)",
+  "glossary": [
+   {
+    "term": "Transcribe",
+    "ar": "تفريغ صوتي إلى نص"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Google",
+   "Gemini",
+   "Nano Banana 3",
+   "AlphaFold Kinome",
+   "DeepMind",
+   "Pomelli"
+  ],
+  "change_types": [
+   "New Release",
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 640,
+   "replies": 102,
+   "reposts": 32,
+   "quotes": 18,
+   "bookmarks": 88,
+   "views": 76477
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3795",
+  "serial": 3795,
+  "serial_display": "#003795",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2131468852521324806",
+  "source_native_id": "2131468852521324806",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2026-12-11T19:19:09Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "داريو أمودي: قادة التقنية التقليديون لم يفهموا جوهر الذكاء الاصطناعي",
+  "arabic_summary": "في مقابلة مع برنامج 60 Minutes، قال داريو أمودي رئيس Anthropic إن شخصيات مثل جنسن هوانغ ومارك زوكربيرغ ينظرون للذكاء الاصطناعي بعقلية مهندس الشرائح أو البرمجيات التقليدية، أي البحث عن 'الخلل' وإصلاحه، بينما يرى هو أن هذا الفهم قاصر عن استيعاب طبيعة الذكاء الاصطناعي الحقيقية.",
+  "detailed_explanation": "يتناول المنشور تصريحات داريو أمودي، الرئيس التنفيذي لشركة Anthropic، في مقابلة تلفزيونية مع برنامج 60 Minutes، حيث انتقد فيها طريقة فهم بعض قادة صناعة التقنية البارزين، مثل جنسن هوانغ (رئيس Nvidia) ومارك زوكربيرغ (رئيس Meta)، لجوهر الذكاء الاصطناعي.\n\nوجهة نظر أمودي هي أن القادمين من عالم الشرائح أو البرمجيات التقليدية اعتادوا على نهج هندسي واضح: تحديد الخلل (bug)، وتتبع سببه، وإصلاحه. ويرى أن هؤلاء يطبّقون العقلية نفسها على الذكاء الاصطناعي، رغم أن طبيعة هذه النماذج مختلفة جوهريًا، وهذا برأيه هو حد فهمهم للموضوع.\n\nهذا النوع من التصريحات يعكس نقاشًا أوسع داخل الصناعة حول الفجوة بين من يبني الأدوات الفيزيائية والبنية التحتية (الشرائح والمعالجات) ومن يبني النماذج نفسها، وكيف يختلف الإطار الذهني المطلوب لفهم كل منهما.",
+  "why_it_matters": "رأي صادر عن أحد أبرز قادة صناعة الذكاء الاصطناعي حول فجوة فكرية بين قادة التقنية التقليديين وطبيعة النماذج الحديثة، يعكس نقاشًا فلسفيًا مستمرًا حول كيفية فهم هذه التقنية.",
+  "original_text": "داريو أمودي، رئيس Anthropic، طلع في برنامج 60 Minutes وقال إن جنسن هوانغ ومارك زوكربيرغ وأمثالهم ما فهموا جوهر الذكاء الاصطناعي.\n\nمن وجهة نظره، اللي جاي من عالم الشرائح أو البرمجيات التقليدية متعود يشوف المشكلة بعين المهندس. فيه بق؟ تتبع سببه وصلحه. وأمودي يشوف إنهم يتعاملوا مع الذكاء الاصطناعي بنفس العقلية، وإن فهمهم للموضوع وقف عند هذا الحد 🙂",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Anthropic",
+   "داريو أمودي",
+   "جنسن هوانغ",
+   "مارك زوكربيرغ"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 53,
+  "metrics": {
+   "likes": 19,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 2,
+   "bookmarks": 20,
+   "views": 14427
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3796",
+  "serial": 3796,
+  "serial_display": "#003796",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2131632390145806719",
+  "source_native_id": "2131632390145806719",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-12T06:09:00Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Anthropic: ارتفاع ملحوظ في مخاطر الذكاء الاصطناعي الكارثية منذ أغسطس",
+  "arabic_summary": "أعلنت Anthropic في تحديث رسمي أن مستوى الخطر الكارثي المحتمل من الذكاء الاصطناعي ارتفع بشكل ملحوظ منذ أغسطس الماضي، بسبب قوة نموذجها الداخلي 'Model 7'. تحديدًا، ارتفع خطر عدم التوافق من 'منخفض جدًا' إلى 'منخفض'، وخطر أتمتة البحث والتطوير من 'منخفض' إلى 'غير مؤكد'.",
+  "detailed_explanation": "يستعرض المنشور تحديثًا رسميًا صادرًا عن شركة Anthropic يتعلق بتقييمها لمستوى الخطر الكارثي الناتج عن الذكاء الاصطناعي، مستندة في ذلك إلى قدرات نموذجها الداخلي الذي يشار إليه بـ'Model 7'. التحديث يشير إلى ارتفاع ملحوظ في هذا التقييم منذ أغسطس الماضي.\n\nمن أبرز التفاصيل الواردة: خطر 'عدم التوافق'، أي احتمال أن يتصرف النموذج بما يخالف أهداف البشر، انتقل من تصنيف 'منخفض جدًا' إلى 'منخفض'. أما خطر 'أتمتة البحث والتطوير'، أي استخدام الذكاء الاصطناعي لتطوير نماذج أقوى منه ذاتيًا دون إشراف بشري كافٍ، فقد ارتفع من 'منخفض' إلى 'غير مؤكد'.\n\nهذا النوع من التقييمات الداخلية الصادرة عن شركات تطوير النماذج المتقدمة يحظى باهتمام كبير لأنه يعكس كيف تنظر هذه الشركات نفسها إلى مخاطر منتجاتها، ويغذّي النقاش العام حول الحاجة لضوابط وإشراف أكثر صرامة مع تقدم قدرات النماذج.",
+  "why_it_matters": "تقييم رسمي من إحدى أهم شركات الذكاء الاصطناعي لمستوى الخطر الوجودي لنماذجها، يعكس تصاعد القلق الداخلي حيال قدرة النماذج على تطوير نماذج أقوى منها دون إشراف كافٍ.",
+  "original_text": "| Anthropic تحذر من خطر كارثي بسبب الذكاء الاصطناعي\n\nبسبب نموذجهم الداخلي (Model 7) القوي أعلنت (Anthropic) في تحديث رسمي أن خطر الضرر (الكارثي) من الذكاء الاصطناعي ارتفع بشكل ملحوظ منذ أغسطس الماضي.\n\n•خطر عدم التوافق (أن يتصرف النموذج ضد أهداف البشر) أصبح (منخفض) بعد أن كان (منخفض جدا)\n\n•خطر أتمتة البحث والتطوير (استخدام الذكاء الاصطناعي لتطوير نماذج أقوى منه) ارتفع من (منخفض) إلى (غير مؤكد)",
+  "glossary": [
+   {
+    "term": "alignment",
+    "ar": "توافق النموذج مع أهداف البشر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Anthropic",
+   "Model 7"
+  ],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 10,
+   "replies": 0,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 4,
+   "views": 2457
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3797",
+  "serial": 3797,
+  "serial_display": "#003797",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2131595098827932066",
+  "source_native_id": "2131595098827932066",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-12T03:40:49Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "GitHub تؤكد ارتفاع عدد المستودعات المنسوخة في اختراق مايو إلى 4300",
+  "arabic_summary": "أكدت GitHub أن مراجعتها لحادث الاختراق الذي وقع في مايو رفعت عدد المستودعات المتأثرة من نحو 3800 إلى 4300 مستودع. وجدت الشركة في الملفات المنسوخة معلومات تشغيلية وإدارية محدودة تخص بعض عملاء المؤسسات، وأبلغتهم بذلك، مؤكدة عدم وجود دليل على وصول المهاجم إلى مستودعات العملاء نفسها.",
+  "detailed_explanation": "تعلن GitHub، منصة استضافة المشاريع البرمجية، تحديثًا على تحقيقها في حادث اختراق أمني وقع في مايو، حيث أظهرت المراجعة اللاحقة أن عدد المستودعات المتأثرة أكبر مما أُعلن في البداية، إذ ارتفع من نحو 3800 إلى 4300 مستودع تابع للمنصة.\n\nووفقًا للمنشور، وجدت GitHub ضمن الملفات التي تم نسخها معلومات تشغيلية وإدارية محدودة تخص بعض عملاء المؤسسات (enterprise)، وقد قامت بإخطار هؤلاء العملاء مباشرة. في المقابل، أكدت الشركة أنها لم تجد أي دليل يشير إلى أن المهاجم تمكن من الوصول إلى مستودعات العملاء نفسها، أي أن البيانات البرمجية الأساسية للمشاريع لم تتأثر بحسب التحقيق حتى الآن.\n\nبما أن GitHub منصة أساسية يعتمد عليها عدد كبير من المطورين يوميًا، فإن أي تحديث يتعلق بحجم اختراق أمني سابق يستحق المتابعة، خاصة مع تأكيد الشركة على نوع البيانات المتأثرة وحدودها.",
+  "why_it_matters": "تحديث أمني مباشر من GitHub، إحدى أدوات عزيز الأساسية، يمسّ عددًا أكبر من المستودعات مما أُعلن سابقًا ويستدعي انتباه أي مستخدم للمنصة.",
+  "original_text": "| GitHub تؤكد نسخ نحو 4300 مستودع في اختراق مايو\n\nأعلنت GitHub منصة استضافة المشاريع البرمجية أن مراجعة حادث مايو رفعت العدد من نحو 3800 إلى 4300 مستودع تابع لها. \n\nووجدت في الملفات المنسوخة معلومات تشغيلية وإدارية محدودة تخص بعض عملاء المؤسسات وأخطرتهم. وقالت إنها لم تجد دليل على وصول المهاجم إلى مستودعات العملاء نفسها.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 31,
+  "metrics": {
+   "likes": 5,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 1846
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3798",
+  "serial": 3798,
+  "serial_display": "#003798",
+  "source_type": "x",
+  "source_url": "https://x.com/venturetwins/status/2131605814012154240",
+  "source_native_id": "2131605814012154240",
+  "source_name": "Justine Moore",
+  "source_site": "x.com",
+  "author": "venturetwins",
+  "published_at": "2026-12-12T04:23:24Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GPT-6.3 Astra يحوّل رابط عقار إلى فيديو جولة منزلية",
+  "arabic_summary": "جرّب المستخدم GPT-6.3 Astra بإعطائه رابط Zillow وطلب فيديو جولة داخل منزل مع صوت سردي. تفوّق النموذج على سابقيه بترتيب الغرف بشكل صحيح من مخطط ثنائي الأبعاد، وبتزامن السرد مع المشاهد، بل وبمراجعة عمله وتصحيح أخطائه تلقائيًا أثناء التوليد.",
+  "detailed_explanation": "التجربة تقارن ضمنيًا GPT-6.3 Astra بكل النماذج الحديثة الأخرى التي جرّبها الكاتب بنفس البرومبت (تحويل رابط عقار من Zillow إلى فيديو جولة صوتي)، ويذكر أن 6.3 هو الوحيد الذي أنجز المهمة بنجاح.\n\nثلاث نقاط أبرزها الكاتب: الأولى قدرة النموذج على أخذ مخطط أرضي ثنائي الأبعاد وترتيب الغرف بشكل مكاني صحيح. الثانية تزامن توقيت السرد الصوتي مع ما يظهر في الفيديو، وهي مشكلة تفشل فيها نماذج كثيرة. الثالثة والأهم: أن النموذج يراجع عمله بنفسه، فيكتشف أخطاء في الرندر ثلاثي الأبعاد ويعيد تعديلها قبل تسليم النتيجة النهائية — وهو سلوك تصحيح ذاتي غير معتاد في نماذج التوليد البصري.\n\nهذا يهم من يتابع تطور نماذج الفيديو التوليدي لأنه يوضح انتقالًا من مجرد توليد مشاهد إلى نماذج تمتلك حلقة مراجعة داخلية، ما يقرّبها من سلوك Agent أكثر من أداة توليد تقليدية.",
+  "why_it_matters": "يُظهر قفزة نوعية في قدرة النموذج على فهم المكان المكاني ثلاثي الأبعاد من بيانات ثنائية الأبعاد، وعلى المراجعة الذاتية، وهو تطور مهم في نماذج توليد الفيديو.",
+  "original_text": "GPT-6.3 Astra lets you render things that you used to have to film.\n\nI gave it a Zillow link and asked for a house walk-through video with audio.\n\nI’ve tried this prompt on pretty much every new model - and 6.3 is the only one to nail it.\n\nA couple of things are particularly impressive here:\n\n1) It can take a 2D floor plan and correctly arrange the rooms in space.\n\n2) The narration timing makes sense with what we’re seeing in the walk-through. I can’t tell you how many models fail at this!\n\n3) It reviews its own work and actually finds and corrects errors - multiple times, it saw something that didn’t make sense in the video and went back to edit the 3D render itself before bringing it back to me.",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "GPT-6.3 Astra",
+   "Zillow"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 94,
+  "metrics": {
+   "likes": 964,
+   "replies": 79,
+   "reposts": 56,
+   "quotes": 22,
+   "bookmarks": 785,
+   "views": 70929
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-astra-video",
+  "also_reported": [
+   {
+    "author": "venturetwins",
+    "url": "https://x.com/venturetwins/status/2131540526918959533"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3799",
+  "serial": 3799,
+  "serial_display": "#003799",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2131503993704816766",
+  "source_native_id": "2131503993704816766",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-11T21:38:48Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مقارنة تفصيلية بين GPT-6.3 و6.2 Astra في نمذجة ثلاثية الأبعاد",
+  "arabic_summary": "اختبر الكاتب النموذجين بطلب بناء وتحريك يد روبوتية في Blender بنفس الصورة والبرومبت. وجد أن 6.3 يفهم زاوية اليد بشكل أفضل ويملك تفاصيل مواد أدق، بينما يتفوق 6.2 في التحريك وواقعية الحركة. كما قارن بين الأداء الزمني واستهلاك التوكنز بين النسختين.",
+  "detailed_explanation": "أجرى الكاتب تجربة مباشرة على جهازه (RTX 4070) بتشغيل نفس البرومبت على GPT-6.3 Astra وGPT-6.2 Astra لبناء يد روبوتية متحركة في Blender، وقارن أيضًا بنماذج أخرى مثل Fable 5.2 وGemini Neon في فهم الزاوية.\n\nالنتيجة: نسخة 6.3 أفضل في فهم زاوية اليد وتفاصيل المواد، لكن 6.2 أنتج تحريكًا ورباطًا (rigging) أكثر واقعية. من ناحية الأداء، استغرق 6.3 وقتًا أقل رغم أنه سجّل توكنز إدخال أكثر تقريبًا بالضعف، لكنه بعد خصم التوكنز المخزّنة استهلك فعليًا أقل بنسبة طفيفة.\n\nهذا النوع من المقارنات العملية المباشرة بين إصدارين متتاليين يفيد من يتابع تطور نماذج توليد المحتوى ثلاثي الأبعاد، إذ يكشف أن التحسين ليس خطيًا دائمًا — كل إصدار قد يتفوق في جانب ويتراجع في آخر.",
+  "why_it_matters": "يقدّم مقارنة عملية ومفصّلة بين إصدارين متتاليين من نموذج توليد ثلاثي الأبعاد، توضح نقاط القوة والضعف الفعلية بدل الترويج العام.",
+  "original_text": "GPT-6.3 Astra vs GPT-6.2 Astra / Blender test\n\nI asked both models to build and animate this robotic hand on my RTX 4070 laptop. Same prompt, slightly different crops of the same image.\n\n→ Modelling\n6.3 understood the hand's angle properly (6.2, Fable 5.2 & Gemini Neon didn't manage to do so) - however, the animation, rigging and hand model feels more realistic in 6.2 version. Details under the cover material feel more art directed and interesting in 6.3 (more elements, connections, really interesting artifacts - as well as more advanced materials).\n\n→ Animation\n6.2 curls the fingers toward the camera. 6.3 turns the wrist as the fingers bend - so, it's more accurate. However, the rigging feels worse and the hand's animation is kinda \"flat\" - especially the thumb.\nFinal render looks more detailed & polished on 6.3's output.\n\n→ Performance\n6.2 took 23m 30s for a 4s animation\n6.3 took 21m 10s for a 5s animation\nInterestingly, 6.3 logged almost twice as many input tokens (8M vs 4.17M), but after subtracting cached tokens, it actually used 8.6% less 👀\n\nOutput tokens: \n6.2 - 27.7K\n6.2 - 28.6K\n\nBoth animations were rendered locally in Blender Cycles. One run per model, including rendering",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "توكن (وحدة نصية يعالجها النموذج)"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "GPT-6.3 Astra",
+   "GPT-6.2 Astra",
+   "Blender",
+   "Fable 5.2",
+   "Gemini Neon"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 74,
+  "metrics": {
+   "likes": 184,
+   "replies": 21,
+   "reposts": 11,
+   "quotes": 3,
+   "bookmarks": 110,
+   "views": 35378
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3800",
+  "serial": 3800,
+  "serial_display": "#003800",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2131516396047933654",
+  "source_native_id": "2131516396047933654",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-11T22:28:05Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مستخدم يقترح تحسينات لواجهات ChatGPT الحالية بدل منتجات جديدة",
+  "arabic_summary": "كتب مستخدم نشط في منظومة ChatGPT قائمة مطالب لـ OpenAI تركّز على تحسين الأسطح الموجودة بدل إطلاق منتجات جديدة: تسهيل مشاركة GPT Sites، تحسين الانتقال بين جلسات ChatGPT وCodex، جعل الصوت الفوري أكثر استقرارًا، تحسين الشرائح والمستندات، وتطوير مهارة تحرير الفيديو الافتراضية. كما طالب بتحسين «dots» (منسّق الأتمتة) ليصبح أوضح وأكثر اعتمادية.",
+  "detailed_explanation": "المنشور عبارة عن قائمة طلبات موجهة لـ OpenAI من مستخدم يستخدم ChatGPT وCodex وGPT Sites بشكل مكثف. يذكر تحديدًا صعوبة مشاركة GPT Sites، وضعف الانتقال بين جلسة ChatGPT وجلسة Codex، وعدم استقرار الصوت الفوري رغم جودته، وجمود تصميم الشرائح منذ فترة طويلة، وضعف فتح ملفات Google Slides/Sheets/Docs داخل متصفح Codex.\n\nكما يتطرق إلى «dots»، وهو ميزة تنسيق مهام/أتمتة داخل منظومة OpenAI، ويطلب تحسين وضوحها وموثوقية تشغيلها التلقائي، وجعل شخصية الصوت فيها أكثر تكيّفًا مع كل مستخدم.\n\nرغم أنه رأي شخصي غير رسمي، إلا أنه يسلّط الضوء على نقاط احتكاك حقيقية في أدوات يستخدمها عزيز (ChatGPT, Codex)، وقد يفيد في فهم حدود هذه الأدوات الحالية.",
+  "why_it_matters": "يعكس رأي مستخدم متمرّس بأدوات OpenAI حول نقاط الضعف العملية في تجربة ChatGPT وCodex، وهو ما يفيد من يستعمل هذه الأدوات يوميًا رغم أنه رأي شخصي لا إعلان رسمي.",
+  "original_text": "I challenge OpenAI to take this momentum and try and create as little new product surfaces as possible. \n\nJust make the existing surfaces within the ChatGPT app better.\n\n- Make GPT Sites easier to use and share. Make multiplayer games easy to create - biggest growth lever imo. \n- Make handing off a chatgpt session to a codex session much easier\n- Make real time voice more reliable (It's currently the best by far, just needs reliability)\n- Make Slides Perfect - The built in slides always look like a similar style. Too rigid. \n- Make it easier to open google slides, sheets, docs in the Codex Browser, and make it more intuitive.\n- Make video editing default skill better so people get better results on their first try. (Second biggest growth lever imo)\n- Axe GPT Work\n- Make the PDF's / Docs created by Codex / ChatGPT better (These have not improved meaningfully since June)\n\nFor dots: \n- Make dots easier to understand... better visibility into what it's doing in real time\n- Make dots a better coordinator (Controlling Codex should be more intuitive)\n- Make automations ALWAYS fire so that we can depend on them with full confidence\n- Make it easier to keep track of the many responsibilitie",
+  "glossary": [
+   {
+    "term": "dots",
+    "ar": "منسّق مهام وأتمتة داخل منظومة OpenAI"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "ChatGPT",
+   "Codex"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 73,
+  "metrics": {
+   "likes": 275,
+   "replies": 27,
+   "reposts": 5,
+   "quotes": 3,
+   "bookmarks": 57,
+   "views": 17138
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3801",
+  "serial": 3801,
+  "serial_display": "#003801",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2131552150849536035",
+  "source_native_id": "2131552150849536035",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-12T00:50:09Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GPT-6.3 Astra يصل عمومًا إلى GitHub Copilot",
+  "arabic_summary": "أعلنت GitHub أن نموذج GPT-6.3 Astra من OpenAI متاح الآن بشكل عام داخل GitHub Copilot. تظهر الاختبارات المبكرة أنه يحل مهام الطرفية بنفس كفاءة النسخة السابقة أو أفضل، لكن باستهلاك أقل للـ Tokens والخطوات، وكشف ضعف أعمق في مراجعة الأكواد.",
+  "detailed_explanation": "يوضح الإعلان أن GPT-6.3 Astra بات متاحًا بشكل عام (General Availability) ضمن GitHub Copilot، بعد مرحلة اختبار أظهرت تفوقه في حل مهام الطرفية (Terminal) بنفس مستوى الإصدار السابق GPT-6.2 Astra أو أفضل، مع استهلاك أقل بكثير من الـ Tokens وعدد الخطوات اللازمة لإنجاز المهمة.\n\nفي مراجعة الكود، رصد النموذج ضعف عدد المشكلات الحقيقية مقارنة بنموذج GPT-6.1 Sol السابق، وهو مؤشر على تحسن جوهري في جودة الفحص الآلي للأكواد، لا في السرعة فقط.\n\nيتوفر النموذج الآن في تطبيق Copilot وواجهة سطر الأوامر (CLI) ومحرر الكود، ما يجعله مباشرًا للاستخدام في المهام البرمجية الوكيلية (Agentic coding) والمهام الطويلة، وهذا يمسّ GitHub كأداة يستخدمها عزيز فعليًا.",
+  "why_it_matters": "ترقية نموذج داخل GitHub Copilot تمسّ مباشرة أداة البرمجة التي يستخدمها المطوّرون يوميًا، وتؤثر على كفاءة المهام الطويلة والمراجعة الآلية للكود.",
+  "original_text": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀\n\nIn early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol.\n\nTry it for agentic coding, long-running tasks, and terminal work. Now available in the Copilot app, CLI, and @code.\nhttps://t.co/KAq14pYsrq",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "توكن"
+   },
+   {
+    "term": "General Availability",
+    "ar": "إتاحة عامة"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "GitHub Copilot",
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "GPT-6.2 Astra",
+   "GPT-6.1 Sol"
+  ],
+  "change_types": [
+   "General Availability",
+   "Model Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 80,
+  "metrics": {
+   "likes": 444,
+   "replies": 58,
+   "reposts": 55,
+   "quotes": 19,
+   "bookmarks": 59,
+   "views": 53743
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3802",
+  "serial": 3802,
+  "serial_display": "#003802",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2131398013314797788",
+  "source_native_id": "2131398013314797788",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-11T14:37:40Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "درون من ETH Zurich يفحص الجسور بالطيران واللصق والحفر",
+  "arabic_summary": "طوّرت شركة ناشئة من ETH Zurich طائرة مسيّرة تطير إلى الجسور، وتلتصق بالخرسانة عبر محركات شفط، ثم تحفر عينة اختبار منها وتعود بها دون الحاجة إلى سقالات أو رافعات أو إغلاق الطرق. تعمل التقنية بالفعل على جسور حقيقية في أوروبا، وتهدف لتقليل تكلفة الوصول التي تمثل نحو 40% من تكلفة فحص الجسور.",
+  "detailed_explanation": "يشرح المنشور أن جزءًا كبيرًا من تكلفة فحص الجسور ليس الفحص نفسه بل الوصول إلى موقع الفحص، إذ يحتاج المفتشون عادة إلى سقالات ورافعات وإغلاق حارات مرورية، وهو ما يمثل بحسب الشركة نحو 40% من فاتورة الفحص.\n\nالدرون المطوّر يطير إلى النقطة المحددة حتى لو كانت على ارتفاع 50 مترًا، ثم تلتصق لوحاته بالخرسانة عبر محركي شفط يشبهان محركات المكنسة الكهربائية، وبعد التثبيت يستطيع الضغط على الجدار بقوة تصل إلى 30 كيلوغرامًا، ما يتيح له حفر عينة اختبار من الخرسانة، ثم يترك قبضته ويعود طائرًا بالعينة.\n\nيذكر الكاتب أن هذا يهم لأن الولايات المتحدة وحدها لديها نحو 42 ألف جسر مصنّف في حالة سيئة، وأن هذه التقنية تتيح فحص الجسور دون الحاجة لإغلاق الطرق.",
+  "why_it_matters": "يقلّل تكلفة ووقت فحص البنية التحتية الحرجة مثل الجسور، وهو تطبيق عملي للروبوتات الطائرة في الصيانة الصناعية بدل الاعتماد على معدات بشرية مكلفة.",
+  "original_text": "i'm still processing that a drone can do this\n\na startup out of ETH Zurich built a drone that flies up to a bridge, sticks itself to the concrete and drills into it\n\nand it's already working on real bridges across Europe\n\nbecause right now a huge chunk of what it costs to check a bridge is just getting up there\n\ninspectors need scaffolding, lifts and closed lanes (about 40% of the bill, the company says)\n\nso this drone skips all of that:\n\n> first, it flies to the exact spot, even 50 meters up\n\n> then two vacuum-cleaner motors suck its pads onto the concrete\n\n> once it's locked on, it can push into the wall with about 30 kg of force\n\n> so it can drill out a chunk of concrete to test\n\n> then it lets go and flies home with the sample\n\nthis matters because the US alone has almost 42,000 bridges rated in poor condition\n\nso the bridge on your commute gets checked without anyone closing your lane",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "ETH Zurich"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 86,
+  "metrics": {
+   "likes": 771,
+   "replies": 27,
+   "reposts": 75,
+   "quotes": 10,
+   "bookmarks": 191,
+   "views": 40653
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3803",
+  "serial": 3803,
+  "serial_display": "#003803",
+  "source_type": "x",
+  "source_url": "https://x.com/AIatMeta/status/2131450635992412449",
+  "source_native_id": "2131450635992412449",
+  "source_name": "AI at Meta",
+  "source_site": "x.com",
+  "author": "AIatMeta",
+  "published_at": "2026-12-11T18:06:46Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ميتا تطلق معيار PSIVal لقياس الوكلاء طويلي المدى",
+  "arabic_summary": "تعرّف Meta AI على PSIVal، معيار جديد لقياس ما تسميه «الذكاء الخارق الشخصي»، يختبر قدرة الوكلاء على خلق قيمة مستمرة عبر أشهر من الزمن المحاكى، لا على إنجاز مهمة واحدة فقط كما تفعل المعايير الحالية. يغطي الاختبار سيناريوهات مثل إدارة فريق رياضي أو رعاية أحد الوالدين عبر الرسائل والمتصفحات والأجهزة المنزلية.",
+  "detailed_explanation": "تشير ميتا إلى أن النماذج الحالية قادرة على حل مسائل رياضية معقدة جدًا، لكنها تفشل في تحقيق أهداف واقعية ممتدة على أسابيع أو أشهر، وهي فجوة لم تكن المعايير السابقة (Benchmarks) تقيسها لأنها تركز على مهمة واحدة.\n\nيقدّم PSIVal بيئة محاكاة ديناميكية تمتد عبر أشهر من الزمن الافتراضي، وتشمل تطبيقات الرسائل والمتصفح وأنظمة المنزل والأجهزة القابلة للارتداء، لاختبار ما إذا كان الوكيل الشخصي يحافظ على قيمة مستمرة وسط فوضى الحياة الواقعية، لا مجرد إنجاز مهمة محددة.\n\nهذا يمسّ مباشرة مستقبل تصميم الوكلاء (Agents) وتقييمها، وهو موضوع متصل ببنية الوكلاء التي تهم عزيز، إذ يطرح معيارًا جديدًا لقياس الجدوى الطويلة الأمد لا الأداء اللحظي فقط.",
+  "why_it_matters": "يكشف عن فجوة حقيقية في تقييم الوكلاء: النجاح في مهام منفصلة لا يعني القدرة على إدارة أهداف حياتية ممتدة، وهذا يعيد تعريف ما يُعدّ وكيلًا ناجحًا فعلًا.",
+  "original_text": "AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months.\n\nToday we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons.\n\nMost agent benchmarks grade a single task. PSIVal measures whether a personal agent creates lasting value amid the messiness of real life, like managing your teen’s soccer team, caring for an aging parent, and more.\n\nAcross the suite of scenarios, agents operate in a dynamic simulated environment spanning messaging, browsers, home systems, and wearables over months of simulated time.\n\nRead more on our research blog: https://t.co/UBS0lIJhTG",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "معيار قياس"
+   },
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Meta AI",
+   "PSIVal",
+   "Muse"
+  ],
+  "change_types": [
+   "Research Release",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 478,
+   "replies": 69,
+   "reposts": 47,
+   "quotes": 48,
+   "bookmarks": 131,
+   "views": 40880
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://go.meta.me/psival"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3804",
+  "serial": 3804,
+  "serial_display": "#003804",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2131446088712499550",
+  "source_native_id": "2131446088712499550",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-11T17:48:42Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "روبوتات شنغهاي تنقل حيًّا تاريخيًا كاملًا بـ432 رجل آلية",
+  "arabic_summary": "في شنغهاي، استخدمت فرق هندسية 432 ساقًا آلية صغيرة لتحريك كتلة سكنية تاريخية كاملة وزنها 7500 طن كي يتم حفر محور تحتها لربط ثلاثة خطوط مترو. تحرك المبنى بمعدل نحو 10 أمتار يوميًا بدل هدمه، بفضل تزامن حركة الأرجل عبر حاسوب مركزي وأجهزة استشعار تراقب سلامة البناء.",
+  "detailed_explanation": "احتاجت مدينة شنغهاي لحفر محور تحت الأرض من ثلاثة طوابق لربط ثلاثة خطوط مترو، أسفل كتلة سكنية من طراز شيكومن التقليدي المحمي تاريخيًا، لكن أزقة المنطقة كانت أضيق من أن تسمح باستخدام الرافعات.\n\nبدل الهدم، وضع المهندسون مئات الأرجل الآلية الصغيرة تحت الجدران والأعمدة، بحيث يرفع نصفها الوزن بينما يتقدم النصف الآخر خطوة، بأسلوب يشبه حركة الألفية، مع حاسوب مركزي يزامن حركة الأرجل الـ432 كلها وأجهزة استشعار تراقب استقرار المبنى أثناء الحركة.\n\nتحرك المبنى بمعدل نحو 10 أمتار يوميًا حتى اكتمل بناء المحور تحته، ثم أُعيد المبنى إلى مكانه الأصلي. يبرز الكاتب أن هذا يمثل بديلاً عن الهدم المعتاد للأحياء القديمة عند الحاجة للبناء تحتها.",
+  "why_it_matters": "يوضح تطبيقًا عمليًا للروبوتات في الحفاظ على التراث العمراني أثناء التطوير الحضري، كبديل عن الهدم التقليدي في المدن المزدحمة.",
+  "original_text": "i'm not trying to be a China shill but no other country on Earth is doing stuff like this rn\n\nShanghai just slid 432 robot legs under a city block and literally WALKED the entire block of historic houses away\n\nthe city needed to dig a 3-story underground hub right under this 7,500-ton block (to link three metro lines)\n\nbut these are century-old shikumen houses (a style Shanghai protects)\n\nand the alleys around them are too tight for cranes\n\nso instead of tearing them down, they made the whole block walk\n\n> hundreds of small robot legs go under the walls and columns\n\n> half the legs lift and hold the weight while the other half step forward, like a giant millipede\n\n> a computer keeps all 432 legs moving in perfect sync (while sensors watch how the building is holding up)\n\nit moved about 10 meters a day\n\nthen once the hub underneath was built, the block walked home\n\nthis is a big deal because cities usually bulldoze old neighborhoods when they need to build under them\n\nnow the neighborhood can just step aside for a bit",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 8940,
+   "replies": 589,
+   "reposts": 1447,
+   "quotes": 304,
+   "bookmarks": 1732,
+   "views": 712835
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3805",
+  "serial": 3805,
+  "serial_display": "#003805",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2131713738000699435",
+  "source_native_id": "2131713738000699435",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-12T11:32:15Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "OpenAI تطلق GPT-6.3 Astra بأداء قياسي في ترحيل الأكواد",
+  "arabic_summary": "أطلقت OpenAI نموذج GPT-6.3 Astra، المصمَّم للتفكير المعقّد والبرمجة والبحث. سجّل النموذج نسبة 89.6% على اختبار Vals AI لترحيل الأكواد (Code Migration)، الذي يقيس قدرة النماذج على إعادة كتابة برامج بلغة أخرى دون تغيير سلوكها.",
+  "detailed_explanation": "أعلنت OpenAI عن نموذج جديد باسم GPT-6.3 Astra ضمن سلسلتها من النماذج، موصوفًا بأنه مبني خصيصًا للتعامل مع مهام التفكير المعقد، والبرمجة، والبحث. أبرز ما ورد في المنشور هو تحقيق النموذج لرقم قياسي جديد بنسبة 89.6% على اختبار Vals AI المخصص لقياس قدرة النماذج على ترحيل الأكواد البرمجية (Code Migration)، أي إعادة كتابة برنامج بلغة برمجة مختلفة مع الحفاظ على سلوكه ووظيفته كما هي.\n\nهذا النوع من الاختبارات يهم مطوري البرمجيات الذين يعملون على تحديث أو نقل أنظمة قديمة إلى لغات أو أطر برمجية أحدث، وهي مهمة شائعة لكنها مكلفة ومعقدة يدويًا، فتحسّن أداء النماذج فيها يعني توفيرًا محتملًا في وقت وجهد الفرق التقنية.",
+  "why_it_matters": "رقم قياسي جديد على benchmark متخصص بترحيل الأكواد بين اللغات البرمجية، وهو مهمة عملية مهمة لفرق الهندسة التي تنقل أنظمة قديمة.",
+  "original_text": "GPT-6.3 Astra paints Sam Altman\n\nOpenAI just rolled out GPT-6.3 Astra, and it's powerful.\n\nIt's built for complex reasoning, coding, and research.\n\nGPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration⁠(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work.",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "معيار قياس الأداء"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "Vals AI"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 18,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 1967
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-cluster",
+  "also_reported": [
+   {
+    "author": "altmemy199",
+    "url": "https://x.com/altmemy199/status/2131691306682339422"
+   },
+   {
+    "author": "smalkalbani",
+    "url": "https://x.com/smalkalbani/status/2131651041867497533"
+   },
+   {
+    "author": "smalkalbani",
+    "url": "https://x.com/smalkalbani/status/2131619564802933078"
+   },
+   {
+    "author": "smalkalbani",
+    "url": "https://x.com/smalkalbani/status/2131471098386780528"
+   },
+   {
+    "author": "Abdullah4AI",
+    "url": "https://x.com/Abdullah4AI/status/2131467094721990781"
+   },
+   {
+    "author": "trq212",
+    "url": "https://x.com/trq212/status/2131482656366121032"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3806",
+  "serial": 3806,
+  "serial_display": "#003806",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2131416178601951588",
+  "source_native_id": "2131416178601951588",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-11T15:49:51Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "بحث يبني ذاكرة لعملاء البرمجة من سجلات المحادثات الخام",
+  "arabic_summary": "فريق Every البحثي أعاد إنتاج فكرة 'الدرس المرير لذاكرة الوكلاء' التي تقول إن البحث في السجلات الخام قد يتفوق على أنظمة الذاكرة المتخصصة، وبنوا عليها نظام تخزين مؤقت (cache) اختبروه على نفس المعيار، فانخفض زمن إجابة Claude من 23 ثانية إلى 8 ثوانٍ.",
+  "detailed_explanation": "البحث الأصلي الذي يشير إليه المنشور — 'الدرس المرير لذاكرة الوكلاء' — يقترح أن البحث المباشر في نصوص المحادثات (transcripts) التي يكتبها العميل البرمجي أصلًا، قد يكون أكفأ من بناء أنظمة ذاكرة متخصصة ومعقدة فوقها.\n\nفريق Every أعاد تنفيذ هذه الفكرة عمليًا وبنى عليها طبقة تخزين مؤقت (cache)، واختبرها على نفس المعيار القياسي المستخدم في البحث الأصلي. النتيجة كانت انخفاضًا ملموسًا في زمن استجابة Claude من 23 ثانية إلى 8 ثوانٍ، وهو تحسن عملي مباشر يفيد كل من يصمم أو يستخدم عملاء برمجة طويلة المحادثة تعتمد على سياق متراكم.",
+  "why_it_matters": "يطرح بديلاً عمليًا أبسط لتصميم ذاكرة عملاء البرمجة (coding agents) بالاعتماد على النصوص الخام بدل أنظمة ذاكرة معقدة، مع تحسين قابل للقياس في زمن الاستجابة.",
+  "original_text": "new from the @every frontier team:\n\nArjun Kumar’s “The Bitter Lesson for Agent Memory” showed that searching raw logs can beat specialized memory systems.\n\n@JannikJung reproduced it and built the cache Kumar proposed. On the same benchmark, Claude answered in 8 seconds instead of 23:\n\nhttps://t.co/MHaY4NnGcr",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   },
+   {
+    "term": "cache",
+    "ar": "تخزين مؤقت"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس أداء"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude",
+   "Every"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 81,
+  "metrics": {
+   "likes": 174,
+   "replies": 45,
+   "reposts": 13,
+   "quotes": 5,
+   "bookmarks": 293,
+   "views": 18960
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://frontier.every.to/experiments/hops-memory-for-coding-agents-built-from-the-transcripts-they-already-write"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3807",
+  "serial": 3807,
+  "serial_display": "#003807",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAI/status/2131466959531442389",
+  "source_native_id": "2131466959531442389",
+  "source_name": "OpenAI",
+  "source_site": "x.com",
+  "author": "OpenAI",
+  "published_at": "2026-12-11T19:11:38Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "OpenAI تطلق GPT-6.3 Astra بقدرات بناء شاملة جديدة",
+  "arabic_summary": "أعلنت OpenAI إطلاق نموذج GPT-6.3 Astra رسميًا، وتصفه بأنه يتصدر الأداء في البرمجة والتصميم البصري والعمل المهني، مع طرحه تدريجيًا اليوم وزيادة حد الاستخدام 3 أضعاف لمشتركي Plus وPro وBusiness مقارنة بـ GPT-6.2 Astra على نفس الخطة.",
+  "detailed_explanation": "النموذج الجديد GPT-6.3 Astra يمثل تحديثًا رئيسيًا للنموذج الرائد السابق في منتجات OpenAI، وتدّعي الشركة أنه يتصدر الأداء عبر ثلاثة محاور: البرمجة، التصميم البصري، والعمل المهني العام، إضافة إلى كونه 'شريكًا' أفضل في التعاون أثناء إنجاز المهام.\n\nمن الناحية العملية، أهم تغيير ملموس للمستخدمين هو زيادة حد الاستخدام 3 أضعاف على نفس خطط الاشتراك (Plus وPro وBusiness) مقارنة بالنموذج السابق 6.2، وهو تغيير مباشر في القيمة المقدمة دون تغيير في السعر المعلن، ويُطرح النموذج تدريجيًا بدءًا من اليوم.",
+  "why_it_matters": "إصدار نموذج رئيسي جديد من OpenAI مع زيادة فعلية في حدود الاستخدام يمس مباشرة كل من يعمل على منتجات ChatGPT، ويغيّر معادلة التكلفة والقدرة للمستخدمين الحاليين.",
+  "original_text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://t.co/hnpAM1PBeR",
+  "glossary": [
+   {
+    "term": "Model",
+    "ar": "نموذج ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [
+   "New Release",
+   "Model Update",
+   "Pricing Change"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 81564,
+   "replies": 3138,
+   "reposts": 8012,
+   "quotes": 6598,
+   "bookmarks": 19631,
+   "views": 14319481
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://openai.com/index/introducing-gpt-6-3-astra/"
+  ],
+  "quoted": null,
+  "cluster_id": "astra-6-3-release",
+  "also_reported": [
+   {
+    "author": "emollick",
+    "url": "https://x.com/emollick/status/2131606595498893821"
+   },
+   {
+    "author": "emollick",
+    "url": "https://x.com/emollick/status/2131471744556802165"
+   },
+   {
+    "author": "danshipper",
+    "url": "https://x.com/danshipper/status/2131505900716257616"
+   },
+   {
+    "author": "danshipper",
+    "url": "https://x.com/danshipper/status/2131473175179571200"
+   },
+   {
+    "author": "danshipper",
+    "url": "https://x.com/danshipper/status/2131471281119977977"
+   },
+   {
+    "author": "danshipper",
+    "url": "https://x.com/danshipper/status/2131471022029160857"
+   },
+   {
+    "author": "danshipper",
+    "url": "https://x.com/danshipper/status/2131469106389905879"
+   },
+   {
+    "author": "OpenAI",
+    "url": "https://x.com/OpenAI/status/2131500728103678032"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131753497565507812"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131617747385635122"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131617712786772463"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3808",
+  "serial": 3808,
+  "serial_display": "#003808",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+  "source_native_id": "2131467777986945381",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-11T19:14:53Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "OpenAI تطلق GPT-6.3 Astra بفهم أصلي للصوت والفيديو",
+  "arabic_summary": "أعلنت OpenAI عن GPT-6.3 Astra كنموذجها الرائد الجديد للبرمجة والعمل المهني والتصميم. يتميز بفهم أفضل للتعليمات وشرح أوضح لعمله، إضافة إلى فهم أصلي للصوت والفيديو. متوفر الآن في Codex وواجهة API باعتباره أسرع نموذج طليعي حتى الآن.",
+  "detailed_explanation": "أعلنت OpenAI أن GPT-6.3 Astra هو النموذج الرائد الجديد المخصص للبرمجة والعمل المهني والتصميم، مع تحسينات في فهم نية المستخدم واتباع التعليمات وشرح الخطوات المتخذة.\n\nالميزة الأبرز هي الفهم الأصلي (native) للصوت والفيديو، أي قدرة النموذج على معالجة هذه الوسائط مباشرة دون تحويلها أولًا، وهو ما أتاح في منشورات أخرى ضمن نفس الموجة استخدامات مثل تقييم جودة المكالمات الصوتية وتوليد مشاهد ثلاثية الأبعاد من أوامر نصية واحدة.\n\nالنموذج متاح فورًا في Codex وReponses API وAgents API، ما يعني أثرًا مباشرًا على من يبني بأدوات OpenAI، ويُوصف بأنه أسرع نموذج طليعي أصدرته الشركة حتى الآن.",
+  "why_it_matters": "إصدار نموذج رائد جديد من OpenAI يضيف فهم الصوت والفيديو أصالةً، ويتوفر مباشرة في Codex والـ API، ما يمسّ أدوات يستخدمها عزيز فعليًا.",
+  "original_text": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.",
+  "glossary": [
+   {
+    "term": "Native",
+    "ar": "أصلي/مدمج دون تحويل وسيط"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "Codex"
+  ],
+  "change_types": [
+   "New Release",
+   "Model Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 10584,
+   "replies": 332,
+   "reposts": 1002,
+   "quotes": 569,
+   "bookmarks": 1807,
+   "views": 1850381
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-astra",
+  "also_reported": [
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131617387330043976"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131544715032207695"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131544704227708999"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131544687844708548"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131537032006762719"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131522461548302670"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131497013447729453"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131483727880425480"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2131479130537357662"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3809",
+  "serial": 3809,
+  "serial_display": "#003809",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+  "source_native_id": "2131403865073274908",
+  "source_name": "Google DeepMind",
+  "source_site": "x.com",
+  "author": "GoogleDeepMind",
+  "published_at": "2026-12-11T15:00:55Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذجا ديب مايند لتخفيف ازدحام شبكة الكهرباء",
+  "arabic_summary": "تعرّف Google DeepMind على نموذجين جديدين باسم CANOS-PST وCANOS-Switch، مبنيّين على فهم فيزيائي لشبكة الكهرباء، يهدفان لإعادة توجيه التيار الكهربائي حول نقاط الازدحام خلال أجزاء من الثانية. تستخدم النماذج العتاد الموجود أصلًا في الشبكة دون حاجة لأجهزة جديدة.",
+  "detailed_explanation": "يقدّم الإعلان نموذجين متخصصين يستندان إلى قوانين الفيزياء لفهم سلوك الشبكة الكهربائية، بهدف اكتشاف الاختناقات وإعادة توجيه الطاقة أسرع من الأدوات التقليدية المستخدمة في إدارة الشبكات.\n\nالميزة الأساسية هي استغلال العتاد الحالي في الشبكة دون الحاجة لاستثمارات بنية تحتية جديدة، ما يجعل الحل قابلًا للتطبيق بسرعة أكبر مقارنة بالحلول التي تتطلب تحديث الأجهزة.\n\nهذا النوع من التطبيقات يقع في خانة الأبحاث البعيدة عن عمل عزيز المباشر في الأدوات والـ Skills، لكنه يعكس اتجاهًا عامًا مهمًا في توظيف الذكاء الاصطناعي لحل مشكلات فيزيائية معقدة في الوقت الحقيقي.",
+  "why_it_matters": "تطبيق لذكاء اصطناعي في بنية تحتية حرجة (الشبكة الكهربائية) يوضح اتساع استخدامات النماذج خارج مجال البرمجيات التقليدي.",
+  "original_text": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.\n\nThey use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools. Find out more → https://t.co/dpbNrc9yXK https://t.co/qOXSZNzw3o",
+  "glossary": [
+   {
+    "term": "Model",
+    "ar": "نموذج"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Google DeepMind",
+   "CANOS-PST",
+   "CANOS-Switch"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 86,
+  "metrics": {
+   "likes": 645,
+   "replies": 162,
+   "reposts": 78,
+   "quotes": 61,
+   "bookmarks": 162,
+   "views": 59507
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://goo.gle/3Y3LjTb"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "Abdullah4AI",
+    "url": "https://x.com/Abdullah4AI/status/2131404643074764828"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3810",
+  "serial": 3810,
+  "serial_display": "#003810",
+  "source_type": "x",
+  "source_url": "https://x.com/ollama/status/2131443943548260678",
+  "source_native_id": "2131443943548260678",
+  "source_name": "ollama",
+  "source_site": "x.com",
+  "author": "ollama",
+  "published_at": "2026-12-11T17:40:11Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Ollama تدعم رسالة «السياق القابل للتبادل» لسيادة البيانات",
+  "arabic_summary": "أعلنت Ollama دعمها لرسالة Interoperable Context، التي تؤكد على مبدأ أن بيانات المستخدم يجب أن تبقى ملكًا له، وأن الذكاء الاصطناعي الذي يعمل عليها ينبغي أن يكون مفتوح المصدر.",
+  "detailed_explanation": "تعلن Ollama انضمامها إلى رسالة مفتوحة باسم Interoperable Context، تدعو إلى مبدأين أساسيين: أن تبقى بيانات المستخدم ملكًا خالصًا له، وأن تكون أنظمة الذكاء الاصطناعي التي تعمل على هذه البيانات مفتوحة المصدر.\n\nتصف Ollama هذين المبدأين بأنهما جزء من هويتها منذ البداية، وهذا الموقف العلني يعكس اتجاهًا في الصناعة نحو مطالبة بمعايير تشغيل بيني (Interoperability) تحمي خصوصية البيانات من الاحتكار داخل منصات مغلقة.\n\nبما أن Ollama أداة يستخدمها عزيز، فإن هذا التوجه الفلسفي والسياسي قد يترجم مستقبلًا إلى قرارات تقنية تمس طريقة تعامل الأداة مع البيانات المحلية مقابل السحابية.",
+  "why_it_matters": "موقف علني من Ollama، التي يستخدمها عزيز، بشأن مبادئ الانفتاح وسيادة البيانات قد يؤثر على كيفية تطور المنصة وتكاملها مستقبلًا.",
+  "original_text": "Open source and data sovereignty have been core to Ollama from day one. Your data should stay yours. The AI you run on it should be open.\n\nThat's why Ollama is supporting the Interoperable Context letter.\n\nhttps://t.co/MtsX6Hn0q6",
+  "glossary": [
+   {
+    "term": "Open Source",
+    "ar": "مفتوح المصدر"
+   },
+   {
+    "term": "Data Sovereignty",
+    "ar": "سيادة البيانات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Ollama",
+   "Interoperable Context"
+  ],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 88,
+  "metrics": {
+   "likes": 764,
+   "replies": 128,
+   "reposts": 83,
+   "quotes": 35,
+   "bookmarks": 281,
+   "views": 166372
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://interoperable-context.org/en/letter"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3811",
+  "serial": 3811,
+  "serial_display": "#003811",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2131697947603550592",
+  "source_native_id": "2131697947603550592",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-12T10:29:30Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تطبيق Fennec يشغّل وكلاء البرمجة في السحابة من الآيفون",
+  "arabic_summary": "أطلقت شركة Runta تطبيق Fennec مفتوح المصدر لأجهزة ماك، يتيح تشغيل وكلاء برمجة مثل Claude Code وCodex على أجهزة افتراضية سحابية. عند حاجة الوكيل لموافقة أو توضيح، يصل إشعار للآيفون يمكن الرد عليه مباشرة، مع إمكانية الاستضافة على سيرفر محلي خاص.",
+  "detailed_explanation": "التطبيق يحل مشكلة شائعة عند استخدام وكلاء البرمجة: ضرورة إبقاء الجهاز مفتوحًا ومتصلًا طوال تنفيذ المهمة. بنقل التنفيذ لأجهزة افتراضية سحابية، يصبح بالإمكان إغلاق اللابتوب والمتابعة من الجوال فقط.\n\nخاصية الإشعارات التفاعلية عبر الآيفون عند حاجة الوكيل لموافقة تحل مشكلة الانتظار اليدوي أمام الشاشة، وتجعل سير العمل أقرب لإدارة عن بُعد حقيقية.\n\nكون التطبيق مفتوح المصدر ويدعم الاستضافة الذاتية على سيرفر محلي يمنح المستخدم تحكمًا كاملًا في بيئة العمل وخصوصية البيانات، بخلاف الحلول السحابية المغلقة.",
+  "why_it_matters": "يمسّ Claude Code وCodex مباشرة بوصفهما أداتين يستعملهما عزيز، ويضيف طبقة تحكم عن بُعد تفيد في متابعة المشاريع البرمجية من الجوال.",
+  "original_text": "تقدر تطفي اللابتوب وتخلي الذكاء الاصطناعي يكمل البرمجة، وإذا احتاج منك أي شيء بيسألك على جوالك!\n\nشركة Runta أطلقت تطبيق Fennec مفتوح المصدر لأجهزة الماك، يتيح لك تشغيل وكلاء البرمجة مثل Claude Code وCodex على أجهزة افتراضية في السحابة.\n\nوالحلو هنا إنك لو طفيت جهازك وطلعت، واحتاج الوكيل منك توضيح أو موافقة عشان يكمل شغله، بيوصلك إشعار على الآيفون، وتقدر ترد عليه مباشرة من التطبيق ويكمل من وين وقف.\n\nوالأجمل إنك تقدر تستضيفه على سيرفرك المحلي وتتحكم ببيئة العمل بنفسك.\n\nيعني تقدر تتابع مشاريعك البرمجية وأنت بعيد عن مكتبك وبدون ما تضطر تخلي اللابتوب شغال.",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent",
+   "تطبيق"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Runta",
+   "Fennec",
+   "Claude Code",
+   "Codex"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 54,
+  "metrics": {
+   "likes": 21,
+   "replies": 1,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 18,
+   "views": 2073
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3812",
+  "serial": 3812,
+  "serial_display": "#003812",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2131516549282550041",
+  "source_native_id": "2131516549282550041",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-11T22:28:41Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Factory: GPT-6.3 Astra أقوى في المهام الطرفية والبرمجية متعددة الملفات",
+  "arabic_summary": "فريق منصة Factory للبرمجة نشر ملاحظات حول أداء GPT-6.3 Astra مقارنة بالنسخة السابقة، مشيرًا إلى تحسّن في التعامل مع الطرفية (terminal) والمهام الخلفية ومهام الملفات المتعددة، مع استدعاءات أدوات أنظف ورفض أقل للمهام الأمنية والبنية التحتية.",
+  "detailed_explanation": "أشار فريق Factory إلى ثلاث نقاط تحسّن رئيسية بين GPT-6.2 وGPT-6.3 Astra: أداء أقوى على مهام الطرفية والواجهة الخلفية والمهام متعددة الملفات، واستدعاءات أدوات (tool calls) أنظف مع سرد أقل أثناء التنفيذ، وانخفاض في حالات الرفض الخاطئ للمهام المتعلقة بالأمن والبنية التحتية والتقييم.\n\nهذا النوع من الملاحظات العملية من منصات تطوير تستخدم النموذج فعليًا يفيد من يقيّم جدوى الترقية لمهام برمجية حقيقية، لا مجرد أرقام بنچمارك معزولة.",
+  "why_it_matters": "يقدّم تقييمًا تطبيقيًا من جهة خارجية تستخدم النموذج فعليًا في بيئة تطوير حقيقية، ما يفيد من يقارن النماذج لمهام الهندسة.",
+  "original_text": "RT @FactoryDevs: GPT-6.3 Astra is now available in Factory.\n\nObservations vs. GPT-6.2 Astra:\n• Stronger on terminal, backend, & multi-file tasks\n• Cleaner tool calls, less mid-turn narration\n• Fewer false refusals on security, infra, & eval work\n\nSee how it stacks up: https://t.co/4LEAdbdFm8 https://t.co/v4JNfG1whY",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "Factory"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 73,
+  "metrics": {
+   "likes": 252,
+   "replies": 31,
+   "reposts": 25,
+   "quotes": 6,
+   "bookmarks": 29,
+   "views": 28757
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://factory.com/news/factory-enterprise-intelligence-index"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3813",
+  "serial": 3813,
+  "serial_display": "#003813",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2131449211287666918",
+  "source_native_id": "2131449211287666918",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-11T18:01:07Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تحويل فيديو مولَّد بالذكاء الاصطناعي إلى أصول ألعاب ثلاثية الأبعاد",
+  "arabic_summary": "عرض المستخدم طريقة لتحويل مقطع فيديو قصير لانفجار نار (مولَّد بنموذج LTX-2.5) إلى مشهد ثلاثي الأبعاد تفاعلي داخل المتصفح، باستخدام Claude لقصّ اللقطات إلى شرائح (sprites) ثلاثية الأبعاد تُضيء المشهد.",
+  "detailed_explanation": "يشرح المنشور تقنية تسمى \"video-to-game assets\": تُستخدم أربع ثوانٍ من فيديو نار مولَّد بنموذج LTX-2.5 (بتكلفة نحو دولار واحد لمحاولتين)، ثم يقوم Claude بتقطيع اللقطات إلى شرائح ثلاثية الأبعاد (3D sprites) تضيء المشهد في الوقت الفعلي داخل المتصفح.\n\nهذا يمثل مثالًا على دمج نماذج الفيديو التوليدي مع نماذج لغوية لإنتاج أصول تفاعلية بتكلفة زهيدة، وهو ما يهم المطوّرين والمصممين المهتمين بخطوط إنتاج سريعة ورخيصة للمحتوى التفاعلي بدل الاعتماد على أدوات تصميم ثلاثية الأبعاد التقليدية.",
+  "why_it_matters": "يوضّح سير عمل عملي لتحويل فيديو توليدي رخيص الكلفة إلى أصول قابلة للاستخدام في الألعاب، وهو استخدام غير شائع يجمع بين نموذج فيديو ونموذج لغوي.",
+  "original_text": "Meet \"video-to-game\" assets\n\n4 seconds of AI fire → a real-time 3D explosion in the browser\n→ generated on LTX-2.5 model\n→ about $1 for two takes\n→ Claude cut the footages into 3D sprites that light the scene\n\nPrompt below https://t.co/7Qp7TaVhR4",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "LTX-2.5",
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 67,
+   "replies": 16,
+   "reposts": 5,
+   "quotes": 2,
+   "bookmarks": 60,
+   "views": 5265
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3814",
+  "serial": 3814,
+  "serial_display": "#003814",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2131407014698074119",
+  "source_native_id": "2131407014698074119",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-11T15:13:26Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "أداة تشغّل نماذج ذكاء اصطناعي محلية بلا قيود",
+  "arabic_summary": "أداة مفتوحة المصدر على GitHub تفحص مواصفات جهازك تلقائيًا وتختار نموذج ذكاء اصطناعي محلي غير مقيد مناسبًا، ثم تثبّت Ollama والنموذج وتضبط حجم Context Window حسب الذاكرة المتاحة. تعمل بدون اتصال إنترنت ودون إرسال بيانات لأي خادم، مع دعم للجوال وتكامل مع GrokBot.",
+  "detailed_explanation": "الأداة تبني على Ollama، وهي أداة ضمن اهتمامات عزيز، وتضيف طبقة أتمتة تجعل تشغيل النماذج المحلية أسهل لغير المتخصصين عبر اختيار النموذج المناسب تلقائيًا بحسب العتاد.\n\nميزة ضبط Context Window تلقائيًا بين 8K و64K حسب الذاكرة المتاحة تحل مشكلة شائعة عند من يجرب النماذج المحلية بدون خبرة تقنية عميقة.\n\nكون الأداة أوفلاين بالكامل يجعلها مناسبة لمن يهتم بالخصوصية أو يريد تجاوز قيود المحتوى في النماذج التجارية.",
+  "why_it_matters": "تتيح تشغيل نماذج محلية دون قيود الرقابة أو رفع البيانات، وهو بديل مباشر لأدوات سحابية مثل Claude وGemini.",
+  "original_text": "بديلك عن Claude و Gemini مجاني،  بدون قيود وبدون ما ترفع بياناتك\n\nأداة قوية وسهلة عشان تشغل ذكاء اصطناعي محلي غير مقيد على جهازك أو جوالك\n\n⬛ وش تسوي بالضبط؟\n- بأمر واحد يفحص جهازك (الرام، كرت الشاشة، المساحة).\n- يختار أفضل نموذج uncensored يناسب جهازك من قائمة مرتبة (حسب حرية الإجابة + المعرفة).\n- يثبت Ollama + النموذج، ويضبط حجم السياق (context) تلقائياً حسب الذاكرة المتاحة (من 8K لـ 64K).\n\n- يشتغل أوفلاين ، مجاني، وما يرسل أي بيانات لأي سيرفر.\n- فيه دعم للجوال عبر تطبيق PocketPal AI.\n- فيه تكامل مع GrokBot.\n\nhttps://t.co/lGBjc23OJL",
+  "glossary": [
+   {
+    "term": "Context Window",
+    "ar": "نافذة السياق"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Ollama",
+   "GitHub",
+   "PocketPal AI",
+   "GrokBot"
+  ],
+  "change_types": [
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 286,
+   "replies": 5,
+   "reposts": 37,
+   "quotes": 0,
+   "bookmarks": 310,
+   "views": 19366
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://github.com/51bodila/all-uncensored-ai"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3815",
+  "serial": 3815,
+  "serial_display": "#003815",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2131447249553203342",
+  "source_native_id": "2131447249553203342",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-11T17:53:19Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GitHub Copilot يضيف دعمًا أصليًا لتطبيقات Office",
+  "arabic_summary": "أصبح تطبيق GitHub Copilot يدعم الآن Word وExcel وPowerPoint بشكل أصلي، بما يتيح للوكيل بناء عروض تقديمية، والتعديل المباشر داخل مساحة العمل (Canvas)، والتعاون الفوري مع آخرين.",
+  "detailed_explanation": "تعلن GitHub عن دعم أصلي كامل داخل تطبيق Copilot لتطبيقات Word وExcel وPowerPoint بدلًا من محاكاة تقريبية لها، ما يعني أن المستخدم يتعامل مباشرة مع الملفات الحقيقية لهذه البرامج عبر الوكيل.\n\nمن الأمثلة المذكورة: جعل الوكيل يبني شرائح عرض لمراجعة معمارية، والتعديل الدقيق مباشرة داخل مساحة العمل (Canvas)، والتعاون الفوري بين عدة أشخاص على نفس الملف في وقت واحد.\n\nهذا التكامل يوسّع نطاق GitHub Copilot ليشمل مهام الإنتاجية المكتبية لا البرمجة فقط، وهو تطور مباشر في أداة يستخدمها عزيز.",
+  "why_it_matters": "دمج Copilot مباشرة مع أدوات Office يوسّع استخدام الوكلاء خارج البرمجة إلى مهام مكتبية يومية، ما يمسّ أداة يستعملها عزيز فعليًا.",
+  "original_text": "RT @pierceboggan: Why settle for a rough approximation of @Office when you can have the real thing?\n\nThe GitHub Copilot app now includes native support for Word, Excel, and PowerPoint! \n\nHave your agent build slides for an architectural review, fine-tune directly in the canvas, and collaborate in real-time with others.",
+  "glossary": [
+   {
+    "term": "Canvas",
+    "ar": "مساحة العمل"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "GitHub Copilot",
+   "Microsoft Office",
+   "Word",
+   "Excel",
+   "PowerPoint"
+  ],
+  "change_types": [
+   "New Feature",
+   "New Integration"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 279,
+   "replies": 17,
+   "reposts": 43,
+   "quotes": 15,
+   "bookmarks": 96,
+   "views": 68880
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3816",
+  "serial": 3816,
+  "serial_display": "#003816",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2131421857572356130",
+  "source_native_id": "2131421857572356130",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-11T16:12:25Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Apify لميزة Server Actors لبيانات الويب الفورية",
+  "arabic_summary": "أطلقت Apify ميزة جديدة تسمى Server Actors تتيح استجابات فورية ومنخفضة الكمون لأن هناك خادمًا جاهزًا لخدمة الطلبات، مع تحجيم تلقائي حسب الحاجة. الواجهة الكلاسيكية للدُفعات الكبيرة لا تزال متاحة.",
+  "detailed_explanation": "تقدّم Apify ميزة Server Actors كخيار جديد إلى جانب الواجهة الكلاسيكية للدُفعات. الفرق الجوهري أن الخادم يظل جاهزًا لخدمة الطلبات فورًا، ما يقلّل زمن الاستجابة بشكل كبير مقارنة بالنموذج التقليدي القائم على تشغيل مهمة عند كل طلب.\n\nهذا يناسب تحديدًا بناء Agents تحتاج إلى استعلامات متكررة وفورية من الويب بدل الدفعات الكبيرة، بينما تبقى الواجهة القديمة أرخص وأفضل للمهام الدفعية الكبيرة. بما أن Apify ضمن أدوات عزيز المعتمدة، فهذا تغيير مباشر في كيفية تصميم خطوط البيانات لأي Agent يعتمد عليها.",
+  "why_it_matters": "يمسّ هذا مباشرة طريقة استخدام Apify في بناء Agents تحتاج إلى بيانات ويب فورية ومتكررة، وهي أداة من قائمة أدوات عزيز.",
+  "original_text": "RT @svpino: There's only one correct way of giving your agents access to real-time web data.\n\nI've used @apify for years now. It's the best way to use live Internet data.\n\nCheck out the list of actors you can run. I bet you $100 that whatever you need is here: https://t.co/NueUmM1cXC\n\nApify has now released Server Actors, and this opens up many more possibilities:\n\n• Responses are now real-time and low-latency because there's a server waiting to serve your requests.\n\n• This is great if you are building an agent that requires real-time lookups.\n\n• Servers are dynamically scaled up and down by the platform.\n\nYou can still use their classic input interface. It's cheaper and the better option for big batch jobs, but the new one is great for frequent calls.\n\nI recorded a video because you need to see this.\n\nThanks to the team for partnering with me on this post.",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK",
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Apify"
+  ],
+  "change_types": [
+   "New Feature",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 60,
+  "metrics": {
+   "likes": 39,
+   "replies": 4,
+   "reposts": 6,
+   "quotes": 0,
+   "bookmarks": 33,
+   "views": 8543
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://apify.it/4kbk3eC"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3817",
+  "serial": 3817,
+  "serial_display": "#003817",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2131531981146259788",
+  "source_native_id": "2131531981146259788",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-11T23:30:00Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "استخدام GPT-6.3 Astra داخل DaVinci عبر MCP لتحرير الفيديو",
+  "arabic_summary": "يشير المنشور إلى إمكانية استخدام GPT-6.3 Astra داخل برنامج DaVinci عبر MCP لتنفيذ مهام مونتاج فيديو، لكنه يوضّح أن من لا يعرف DaVinci يمكنه الاستغناء عن MCP وطلب ذلك مباشرة من Codex الذي يختار أفضل طريقة مناسبة لأسلوب الفيديو المطلوب.",
+  "detailed_explanation": "يبرز هذا الاستخدام فكرة أن MCP يفتح الطريق لربط النماذج اللغوية الحديثة ببرامج احترافية متخصصة مثل DaVinci دون الحاجة لتعلم واجهته المعقدة، إذ يتولى النموذج فهم الأوامر وتنفيذها داخل البرنامج.\n\nالملاحظة المهمة في المنشور أن الحل الأبسط لمن لا يملك خبرة بـ DaVinci هو تفويض المهمة كاملة لـ Codex ليختار الأداة والطريقة المناسبة بنفسه، ما يقلل من تعقيد الإعداد التقني المطلوب لاستخدام MCP.",
+  "why_it_matters": "يوضح استخدامًا عمليًا لبروتوكول MCP في ربط نموذج GPT-6.3 Astra ببرنامج مونتاج احترافي، وهو مثال مباشر على بنية الوكلاء في سياق إنتاج الفيديو.",
+  "original_text": "Absolutely cooking. If you use davinci you can do this, but if you don't know davinci, you don't need the mcp to edit videos. Just tell codex to use the best method for the style of video you're trying to create.",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GPT-6.3 Astra",
+   "DaVinci",
+   "Codex"
+  ],
+  "change_types": [
+   "New Integration",
+   "MCP Support"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 76,
+  "metrics": {
+   "likes": 192,
+   "replies": 7,
+   "reposts": 8,
+   "quotes": 2,
+   "bookmarks": 165,
+   "views": 13683
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "GPT-6.3 Astra in DaVinci via MCP. https://t.co/AGHiJk8qnb"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3818",
+  "serial": 3818,
+  "serial_display": "#003818",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2131439559682777407",
+  "source_native_id": "2131439559682777407",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2026-12-11T17:22:45Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مطوّر يشارك Skill شامل لتفاصيل واجهات المستخدم",
+  "arabic_summary": "ناشر يعرض Skill باسم emil-design-eng يصفه بأنه الأفضل بين ملفاته، ويهتم بتفاصيل دقيقة في الواجهات مثل حركة الحالات النشطة عبر clip-path، وتوقيت ظهور tooltip، وإضافة damping لحركات السحب، وضبط transform origin الصحيح.",
+  "detailed_explanation": "المنشور يقدّم مثالاً عمليًا على استخدام Skill واحد كملف مرجعي شامل (catch-all) يضبط سلوكيات واجهة دقيقة يصعب تذكرها أو توثيقها يدويًا في كل مشروع.\n\nالتفاصيل المذكورة—مثل نوع الحركة المستخدمة للحالات النشطة، وتوقيت ظهور التلميحات، والتعامل مع إيماءات السحب، وتصحيح نقطة أصل التحويل—كلها قرارات تصميمية صغيرة لكنها تراكمية الأثر على جودة الواجهة، وتبرز قيمة تحويل الخبرة العملية إلى Skill قابل لإعادة الاستخدام.",
+  "why_it_matters": "يوضّح كيف تُستخدم ملفات Skills لحفظ معايير تصميم دقيقة تتكرر في مشاريع الواجهات بدل إعادة كتابتها كل مرة.",
+  "original_text": "If you had to use just one of my skills, it should be /emil-design-eng.\n\nIt's a catch-all skill that gets the details right.\n\n- Animates active states using clip-path.\n- Skips tooltip delays when appropriate.\n- Adds damping to drag gestures.\n- Sets the correct transform origin. https://t.co/56t9A2tGLl",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة"
+   },
+   {
+    "term": "clip-path",
+    "ar": "خاصية قصّ عنصر الواجهة"
+   },
+   {
+    "term": "transform origin",
+    "ar": "نقطة أصل التحويل"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2018,
+   "replies": 53,
+   "reposts": 54,
+   "quotes": 3,
+   "bookmarks": 1913,
+   "views": 61711
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3819",
+  "serial": 3819,
+  "serial_display": "#003819",
+  "source_type": "x",
+  "source_url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+  "source_native_id": "2131425756920304017",
+  "source_name": "ClaudeDevs",
+  "source_site": "x.com",
+  "author": "ClaudeDevs",
+  "published_at": "2026-12-11T16:27:55Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Claude يغيّر طريقة عرض حالة النظام على صفحة Status",
+  "arabic_summary": "أعلنت Anthropic أن صفحة حالة Claude ستعرض الآن نسبة الطلبات الناجحة بدلًا من الاعتماد فقط على سجل الأعطال المُعلنة، بهدف إعطاء صورة أدق عن أداء الخدمة.",
+  "detailed_explanation": "بدل الاعتماد فقط على الإعلانات اليدوية للأعطال، ستعرض صفحة حالة Claude الآن مقياسًا كميًا: نسبة الطلبات التي نجحت فعليًا. هذا يمنح صورة أكثر دقة وشفافية عن أداء النظام في الوقت الحقيقي بدل الانتظار حتى يُعلن عن حادثة رسميًا.\n\nبما أن Claude من أدوات عزيز الأساسية، فإن أي تحسين في طريقة مراقبة موثوقية الخدمة يفيد مباشرة في تقدير مدى الاعتماد عليها في العمل، خصوصًا عند بناء أنظمة تعتمد على استدعاءات متكررة لـ API الخاص به.",
+  "why_it_matters": "تغيير مباشر في كيفية معرفة مستخدمي Claude ومطوّريه بحالة الخدمة الفعلية، وهو أداة أساسية ضمن أدوات عزيز.",
+  "original_text": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://t.co/qyWQ7n1PUo https://t.co/uhYyJeuC0b",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "change_types": [
+   "New Feature",
+   "Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 96,
+  "metrics": {
+   "likes": 2455,
+   "replies": 122,
+   "reposts": 83,
+   "quotes": 59,
+   "bookmarks": 261,
+   "views": 245268
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://status.claude.com/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3820",
+  "serial": 3820,
+  "serial_display": "#003820",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2131692711883534493",
+  "source_native_id": "2131692711883534493",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-12T10:08:42Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ملاحظة ميدانية على اختلاف أداء نماذج Sol وOpus بين الأدوات",
+  "arabic_summary": "الكاتب يشارك ملاحظة عملية من استخدامه اليومي: نموذج Sol يبدو الأضعف عند تشغيله داخل أدوات البرمجة مثل Claude Code وCodex وAntigravity مقارنة بـOpus، لكنه يتفوق عليه حين يُستخدم داخل واجهة الدردشة العادية. كما يشير إلى أن بحث الويب في ChatGPT أفضل حاليًا من بحث الويب في Claude.",
+  "detailed_explanation": "",
+  "why_it_matters": "ملاحظة عملية مباشرة تفيد من يقارن أداء Claude وChatGPT في مهام مختلفة (برمجة مقابل بحث ومحادثة).",
+  "original_text": "Everyone knows if you put the same instruction into Claude Code, Codex, and Antigravity:\n\nSol will be the odd one out. I love Sol, but it's no Opus or Neon.\n\nBut here's what haven't heard that many people talk about: Sol in Chat routinely gives me much better answers that Opus in Chat. ChatGPT's websearch is so much better than Claude's right now.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Claude Code",
+   "Codex",
+   "ChatGPT",
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 38,
+  "metrics": {
+   "likes": 11,
+   "replies": 7,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 1110
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3821",
+  "serial": 3821,
+  "serial_display": "#003821",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2131492985753960513",
+  "source_native_id": "2131492985753960513",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-11T20:55:03Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مشاركة برومبت لإعداد استوديو حركة احترافي عبر GPT 6.3 Astra",
+  "arabic_summary": "شارك المستخدم برومبتًا قال إن رئيس التصميم في OpenAI نشره لإنتاج فيديوهات حركة واقعية جدًا باستخدام GPT 6.3 Astra، ويقترح استخدامه لإعداد \"استوديو حركة\" كامل داخل النموذج.",
+  "detailed_explanation": "",
+  "why_it_matters": "برومبت عملي جاهز للاستخدام مباشرة يمسّ طريقة استعمال أداة التوليد البصري ضمن ChatGPT/GPT، وهو مفيد لمن يبني محتوى فيديو بالذكاء الاصطناعي.",
+  "original_text": "f*ck, OpenAI's Head of Design just shared his prompt for building hyper-realistic motion videos with GPT 6.3 Astra\n\nthis is f*cking brilliant\n\npaste it into your GPT 6.3 Astra and ask it to set up a premier motion studio for you based on it https://t.co/kQScNdlq9C",
+  "glossary": [
+   {
+    "term": "Prompt",
+    "ar": "برومبت (نص توجيه النموذج)"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Prompt"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "تسويق ومحتوى"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT 6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 1547,
+   "replies": 45,
+   "reposts": 111,
+   "quotes": 7,
+   "bookmarks": 3515,
+   "views": 151677
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "openai-design-prompt",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2131523399918801360"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3822",
+  "serial": 3822,
+  "serial_display": "#003822",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2131544675098005587",
+  "source_native_id": "2131544675098005587",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-12T00:20:27Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "موظف OpenAI: فهم الصوت في Astra يفيد مراجعة مكالمات الصوت",
+  "arabic_summary": "أحد العاملين في OpenAI وصف تجربته مع ميزة فهم الصوت والفيديو في GPT-6.3 Astra، وقال إنها فعالة كأداة غير متصلة لتفريغ المكالمات الصوتية وتقييمها وتقديم ملاحظات، وتلتقط تفاصيل دقيقة مثل بيئة التسجيل.",
+  "detailed_explanation": "",
+  "why_it_matters": "يوضح استخدامًا عمليًا جديدًا لقدرة الفهم الصوتي في النموذج يتجاوز التفريغ النصي البسيط إلى تحليل جودة الصوت والمحادثة.",
+  "original_text": "RT @pbbakkum: We've enabled audio and video perception with 6.3 Astra. I've mucked with the audio perception and would recommend it as an offline tool for voice calls, it can do transcription, scoring/grading, feedback, etc. It's impressive the things it will pick up, e.g. \"microphone is inside a small room\". It's also really powerful when you run the model in a loop to check its work, e.g. hill climbing audio quality.",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "صوت",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 72,
+  "metrics": {
+   "likes": 181,
+   "replies": 12,
+   "reposts": 11,
+   "quotes": 4,
+   "bookmarks": 80,
+   "views": 17405
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-astra-audio",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3823",
+  "serial": 3823,
+  "serial_display": "#003823",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2131617600513712345",
+  "source_native_id": "2131617600513712345",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-12T05:10:14Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ردود فعل متحمّسة حول قدرات GPT-6.3 Astra في بناء الألعاب",
+  "arabic_summary": "مستخدم شارك تجربته في بناء لعبة كاملة ثلاثية الأبعاد بمحرك ثري.جي إس باستخدام GPT-6.3 Astra خلال 50 دقيقة فقط، مع توليد نماذج وصوت وتأثيرات من الصفر دون ملفات خارجية.",
+  "detailed_explanation": "",
+  "why_it_matters": "يعكس حجم القفزة في قدرات النموذج على التوليد البرمجي المعقّد متعدد الوسائط، لكنه مجرد انطباع فردي غير موثّق بمقياس.",
+  "original_text": "RT @TokenGremlin: I'm speechless. GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota.\n\nA war-torn European city in the middle of a storm, burning vehicles, volumetric fog, real-time reflections, and zombie hordes with 19-bone procedurally animated skeletons.\n\nAstra wrote Python scripts to generate 80 original meshes in Blender, totaling 759,212 triangles. Zero external assets. Native audio created by the model itself.\n\nEven the thunder you hear is synthesized in real time. The whole thing runs in the browser using Three.js and weighs just 9.86 MB.\n\nHow the hell is this already possible? What did OpenAI do to reach this level so fast?\n\nLink to play below.",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 6500,
+   "replies": 345,
+   "reposts": 515,
+   "quotes": 174,
+   "bookmarks": 3172,
+   "views": 1030237
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-astra",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3824",
+  "serial": 3824,
+  "serial_display": "#003824",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2131539883302981912",
+  "source_native_id": "2131539883302981912",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-12T00:01:24Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "عرض توضيحي لنموذج GPT Astra 6.3 مع Blender",
+  "arabic_summary": "نشر المستخدم فيديو يُظهر قدرة نموذج GPT Astra 6.3 الجديد على إنتاج مشاهد وتحريكها داخل برنامج Blender. المنشور عبارة عن عرض سريع بلا تفاصيل تقنية موسّعة.",
+  "detailed_explanation": "",
+  "why_it_matters": "يُظهر قفزة في قدرة النماذج التوليدية على التعامل مع أدوات ثلاثية الأبعاد احترافية مثل Blender.",
+  "original_text": "GPT Astra 6.3 + Blender...\nthis model is f*cking incredible\n\n(sound on) https://t.co/WvX8RNg5r7",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "GPT Astra 6.3",
+   "Blender"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 64,
+  "metrics": {
+   "likes": 103,
+   "replies": 12,
+   "reposts": 4,
+   "quotes": 4,
+   "bookmarks": 27,
+   "views": 10619
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "gpt63-astra-blender",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c3825",
+  "serial": 3825,
+  "serial_display": "#003825",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2131411046430871609",
+  "source_native_id": "2131411046430871609",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-11T15:29:27Z",
+  "fetched_at": "2026-12-12T14:37:25Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تطبيق تفاعلي مبني بالذكاء الاصطناعي لتعليم الروبوتات",
+  "arabic_summary": "نشر المستخدم رابط تطبيق ويب تفاعلي يدّعي أنه يحل مشكلة تعليم هندسة الروبوتات، دون تفاصيل إضافية عن كيفية بنائه أو محتواه.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال على استخدام أدوات التوليد لبناء تطبيقات تعليمية تفاعلية سريعة، لكن المنشور لا يشرح الأداة أو الطريقة المستخدمة.",
+  "original_text": "f*ck, i just solved robotics engineering education forever\n\nhttps://t.co/1mW9Jl2Pek\n\nsave it. you'll thank me later",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "بحث وتعليم",
+   "روبوتات وعتاد"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 84,
+  "metrics": {
+   "likes": 265,
+   "replies": 21,
+   "reposts": 20,
+   "quotes": 3,
+   "bookmarks": 401,
+   "views": 16766
+  },
+  "metrics_captured_at": "2026-12-12T14:37:25Z",
+  "external_links": [
+   "https://robotics-lab-app.vercel.app"
+  ],
+  "quoted": null,
+  "cluster_id": "robotics-lab-app",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2131480915356389700"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
