@@ -1,0 +1,2972 @@
+[
+ {
+  "id": "c4007",
+  "serial": 4007,
+  "serial_display": "#004007",
+  "source_type": "x",
+  "source_url": "https://x.com/itsolelehmann/status/2133626379518484733",
+  "source_native_id": "2133626379518484733",
+  "source_name": "Ole Lehmann",
+  "source_site": "x.com",
+  "author": "itsolelehmann",
+  "published_at": "2026-12-17T18:12:24Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Hedra تطلق إطارًا لتفسير آليات عمل نماذج العالم من الداخل",
+  "arabic_summary": "شركة Hedra أطلقت إطار عمل اسمه mINT لتفسير التمثيلات الداخلية لنماذج العالم (world models) بدل إعادة تدريبها كاملة عند حدوث خلل. في تجربة، حدّد الباحثون 3 مكونات فقط من أصل 2,800 كانت سبب تجاهل النموذج للتعليمات، ورفعها رفع معدل الالتزام بالتعليمات من 15.2% إلى 77.7% دون أي إعادة تدريب. كما حوّلوا الطريقة إلى Skill تتبعه وكلاء البرمجة، ورفعت دقة الإعداد البحثي على Claude من 75% إلى 97.4%.",
+  "detailed_explanation": "الفكرة الأساسية هي أن الطريقة التقليدية لإصلاح عطل في نموذج تتطلب إما البحث اليدوي المضني بين آلاف الأجزاء الداخلية أو إعادة تدريب النموذج بالكامل، وكلاهما مكلف. أداة mINT من Hedra تتيح تحديد الأجزاء الدقيقة المسؤولة عن سلوك معيّن بدقة عالية.\n\nالنتيجة المذكورة لافتة: من بين 2,800 جزء في النموذج، حُدّدت 3 فقط كانت مسؤولة عن تجاهل التعليمات، وتعديلها رفع الالتزام بالتعليمات من 15.2% إلى 77.7% دون أي إعادة تدريب — وهذا يختصر وقتًا وتكلفة هائلين مقارنة بإعادة التدريب الكاملة.\n\nالأهم لعمل عزيز هو أن الباحثين حوّلوا هذه الطريقة إلى Skill يتبعه وكلاء برمجية، وطبّقوه على Claude تحديدًا، فارتفعت دقة إعداد التجارب البحثية من 75% إلى 97.4%. هذا يفتح الباب أمام فكرة وكلاء يشخّصون ويصلحون أخطاءهم بأنفسهم مستقبلًا.",
+  "why_it_matters": "يمثل تقدمًا في قابلية تفسير النماذج (interpretability) يتيح إصلاح مشاكل دقيقة دون إعادة تدريب مكلفة، وتحويله إلى Skill يستخدمه وكلاء البرمجة يجعله ذا صلة مباشرة بمن يبني أنظمة agentic.",
+  "original_text": "AI is literally doing brain surgery on other AI now\n\nwhen a model breaks, researchers normally have to dig through 1000s of tiny parts by hand to find the broken one\n\nso the usual fix is to skip the search and retrain the whole model\n\nbut Hedra just found a way to pinpoint the exact parts that are broken\n\nin their test, they traced a model's habit of ignoring instructions to just 3 parts out of 2,800\n\nturning those 3 up took it from following the instruction 15.2% of the time to 77.7% without retraining anything\n\nthen they turned the whole method into a skill that AI coding agents can follow\n\nwith it, agents running on Claude got 97.4% of these research setups right, up from 75%\n\nthe obvious next step is an agent running the whole find, test and fix loop by itself lol",
+  "glossary": [
+   {
+    "term": "mechanistic interpretability",
+    "ar": "التفسير الآلي (لبنية النموذج الداخلية)"
+   },
+   {
+    "term": "world model",
+    "ar": "نموذج العالم"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Hedra",
+   "Claude"
+  ],
+  "change_types": [
+   "Research Release",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 55,
+  "metrics": {
+   "likes": 33,
+   "replies": 4,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 15,
+   "views": 4537
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Today we're launching Hedra mINT, the world's first mechanistic interpretability framework for world models.\n\nUnderstanding world models' internal representations is critical for efficient pre- and post-training, and for ensuring they are safe to deploy in autonomous systems.\n\nIn a robotic manipulation task, we used mINT to identify the core components of the world model responsible for cross-envi"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4008",
+  "serial": 4008,
+  "serial_display": "#004008",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2133439824182857758",
+  "source_native_id": "2133439824182857758",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-17T05:51:06Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تحليل: جودة الكود المُولَّد بالذكاء الاصطناعي تتحسّن بمرور الوقت",
+  "arabic_summary": "إيثان مولِك يعلّق على دراسة حول vibe coding حلّلت أكثر من 300 ألف commit مؤكّد من الذكاء الاصطناعي عبر آلاف مستودعات GitHub الحقيقية، ويضيف تحليلًا إضافيًا باستخدام Astra يبيّن أنه حتى مع تثبيت باقي المتغيرات، احتمال ظهور مشكلة في الكود المولَّد بالذكاء الاصطناعي انخفض 23% خلال أشهر قليلة فقط، والبيانات تتوقف عند منتصف فبراير 2026 وهي فترة بعيدة نسبيًا في عالم البرمجة الوكيلية المتسارع.",
+  "detailed_explanation": "الدراسة الأصلية التي يعلّق عليها مولِك حلّلت أكثر من 300 ألف commit تم التحقق من أنها من تأليف الذكاء الاصطناعي، عبر آلاف مستودعات GitHub الحقيقية، وشملت أدوات مثل GitHub Copilot وClaude وCursor وGemini وDevin، مع تحليل ساكن قبل وبعد كل commit لرصد المشاكل.\n\nمولِك يضيف بعدًا زمنيًا لم تتناوله الورقة الأصلية: هل تتحسن جودة الكود المولَّد بمرور الوقت؟ باستخدام نموذج Astra وتثبيت متغيرات مثل المشروع وأداة البرمجة وحجم التغيير، وجد أن احتمال ظهور مشكلة انخفض 23% خلال أشهر قليلة فقط.\n\nالملاحظة المهمة أن بيانات الدراسة تتوقف عند منتصف فبراير 2026، وهي فترة طويلة نسبيًا بمقاييس تطور البرمجة الوكيلية السريع، ما يعني أن التحسن الفعلي الحالي قد يكون أكبر مما تُظهره الدراسة.",
+  "why_it_matters": "يقدّم دليلًا كميًا على أن جودة الكود الذي تنتجه أدوات الذكاء الاصطناعي تتحسن فعليًا وبسرعة، وهذا يهم كل من يقيّم مدى إمكانية الاعتماد على هذه الأدوات في مشاريع إنتاجية حقيقية.",
+  "original_text": "First, hats off to the authors for including a replication dataset for an interesting paper (which is not that well summarized by the poster's AI).\n\nBut I was curious about something the paper didn't discuss, so I used Astra for help. Was AI code getting better over time? Unsurprisingly, the answer was yes.\n\nEven holding the project, AI coding assistant & size of the code change constant, the chance of introducing an issue dropped by 23% in just a few months.\n\nAnd the data ends in mid-February 2026, which was a long time ago in agentic coding time.",
+  "glossary": [
+   {
+    "term": "vibe coding",
+    "ar": "البرمجة بالاعتماد شبه الكامل على الذكاء الاصطناعي"
+   },
+   {
+    "term": "commit",
+    "ar": "تثبيت تغيير في الكود"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub Copilot",
+   "Claude",
+   "Cursor",
+   "Gemini"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 212,
+   "replies": 96,
+   "reposts": 11,
+   "quotes": 15,
+   "bookmarks": 77,
+   "views": 25785
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Researchers published the most uncomfortable paper on vibe coding.\n\nThey analyzed 302,579 verified AI-authored commits across 6,299 real-world GitHub repositories, covering GitHub Copilot, Claude, Cursor, Gemini, and Devin.\n\nNot toy benchmarks. Not synthetic tests. Actual production codebases in the wild.\n\nand the results are ugly.\n\nThey ran static analysis before and after every single AI commit "
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4009",
+  "serial": 4009,
+  "serial_display": "#004009",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2133644166940778537",
+  "source_native_id": "2133644166940778537",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-17T19:23:05Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "بناء نموذج أولي لعبة ثلاثية الأبعاد بـ Codex وAstra 6.3",
+  "arabic_summary": "مستخدم بنى نموذجًا أوليًا للعبة ثلاثية الأبعاد قابلة للعب خلال 14 ساعة فقط، دون خبرة سابقة في Unreal Engine، باستخدام GPT-6.3 Astra عبر Codex مع تفعيل الوضع الدائم (Persistent)، ونماذج ثلاثية الأبعاد مجانية من Poly Haven.",
+  "detailed_explanation": "وثّق مستخدم تجربته في بناء نموذج أولي للعبة ثلاثية الأبعاد باستخدام GPT-6.3 Astra عبر Codex بوضع Ultra، بالتزامن مع محرك Unreal Engine 5.9 ولغة C++، رغم عدم امتلاكه أي خبرة سابقة في هذا المحرك.\n\nاستغرقت العملية 14 ساعة فقط، واعتمدت على 4 نماذج ثلاثية الأبعاد مجانية و34 نسيجًا (Textures) من موقع Poly Haven، إضافة إلى 26 خريطة نسيج تم توليدها عبر سكريبتات، دون استخدام برنامج Blender أو إضافة Blender MCP.\n\nتضمن سير العمل مئات التفاعلات، واختبارات لعب مستمرة، ومقارنات لقطات شاشة، ونقدًا بصريًا مستقلًا من عدة وكلاء ذكاء اصطناعي. يوضح المنشور تفاصيل دقيقة في النتيجة النهائية — مثل محاكاة تفاوت ارتفاع مفاتيح البيانو إيحاءً بإصلاحات سابقة — ما يعكس مستوى عاليًا من الدقة الإبداعية التي يمكن تحقيقها عبر التكرار والتوجيه الدقيق بدلاً من الاعتماد على نتيجة أولى مثالية.",
+  "why_it_matters": "مثال تفصيلي على استخدام Codex (أداة من أدوات عزيز) في مهمة بناء ألعاب معقدة، يوضح سير عمل عملي لتحويل الذكاء الاصطناعي إلى نتائج بصرية وتفاعلية دقيقة.",
+  "original_text": "RT @hakimieiqbal: 14 hours with GPT-6.3 Astra and Unreal Engine 5.9, starting with zero experience in Unreal Engine.\n\nThis is already a playable 3D game prototype featuring detailed environments, physics, interactive objects, and a spider's perspective.\n\nThe technical breakdown:\n\n- GPT-6.3 Astra on Ultra via Codex\n- Unreal Engine 5.9 + C++\n- Persistent mode enabled\n- 4 free 3D models from Poly Haven\n- 34 textures sourced from Poly Haven\n- 26 texture maps generated through scripts\n- No Blender or Blender MCP\n\nThe piano, books, spider, and most other objects were built from scratch directly in Unreal Engine.\n\nThe attention to detail is particularly impressive.\n\nSome piano keys sit slightly higher than others to suggest previous repairs. Another sits lower to simulate worn felt underneath.\n\nEven the peeling corner of a paper label on a book was individually modeled.\n\nThe workflow involved hundreds of interactions, continuous playtesting, screenshot comparisons, and independent visual critiques from multiple AI agents.\n\nThe first render looked terrible. The quality came from iteration, detailed feedback, and a clear creative direction.\n\nThis is still an early gameplay prototype, but it",
+  "glossary": [
+   {
+    "term": "Persistent Mode",
+    "ar": "الوضع الدائم"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Codex",
+   "GPT-6.3 Astra",
+   "Unreal Engine",
+   "Poly Haven"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 91,
+  "metrics": {
+   "likes": 991,
+   "replies": 38,
+   "reposts": 53,
+   "quotes": 8,
+   "bookmarks": 479,
+   "views": 50945
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://x.com/nelsonwerd/status/2133291081135722730/video/1"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4010",
+  "serial": 4010,
+  "serial_display": "#004010",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2133538776672555100",
+  "source_native_id": "2133538776672555100",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-17T12:24:18Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "zh",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة: استخدام Claude Code لإيجاد حلول من تخصصات أخرى",
+  "arabic_summary": "يروي منشور تجربتين لباحثَين استخدما Claude Code للبحث عن حلول مشابهة من تخصصات علمية مختلفة. الأول وجد حلًا من بحوث العمليات لمشكلة في جدولة المهام بالتعلم المعزز، والثاني فشل أولًا بسبب البحث الحرفي بالكلمات ثم نجح حين وصف المسألة بلغة رياضية مجردة.",
+  "detailed_explanation": "يصف المنشور حالتين عمليتين: الأولى لمهندس توزيع عمل استخدم تعلمًا معزّزًا لضبط طابور مهام لكنه تعثر لأشهر، فلجأ إلى Claude Code ليبحث عن حلول من تخصصات أخرى، فوجد أن بحوث العمليات ونظرية الطوابير في الثمانينيات توصلت إلى حدود استقرار لا تعتمد على افتراضات حركة مرور محددة.\n\nالحالة الثانية لطالب دكتوراه في ميكانيكا المواد كان يبحث عن \"نطاقات القص\"، فأعاد النموذج نتائج غير ذات صلة لأن البحث كان حرفيًا بالكلمات المفتاحية. بعد أن أعاد صياغة المسألة بلغة رياضية مجردة (قوانين الحفظ، المؤثرات غير المحلية، شروط التفرد) من دون مصطلحات تخصصية، تمكن من مطابقتها بنموذج \"الحقل الطوري\" المستخدم في ميكانيكا الكسر منذ أربعين عامًا.\n\nالخلاصة التي يطرحها الكاتب أن الفائدة الحقيقية ليست في توفير وقت قراءة الأدبيات، بل في إلزام الباحث بتفكيك مشكلته إلى قيود وتغذية راجعة وكميات محفوظة قبل البحث، وأن النموذج يقترح عدة أسماء عبر التخصصات يحتاج الباحث بعدها لتمييز الحقيقي منها بمراجعة سريعة.",
+  "why_it_matters": "يوضح أن قيمة الذكاء الاصطناعي هنا ليست في توفير وقت القراءة بل في إجبار الباحث على تجريد مشكلته إلى قيود ومتغيرات أساسية قبل البحث عبر التخصصات.",
+  "original_text": "RT @Fred834567: 群里一个做分布式调度的老哥，组里用强化学习调任务队列卡了小半年，奖励函数改了十几版，流量一换峰谷就抖。\n\n后来他把问题丢给Claude Code跨学科找结构，没翻强化学习论文，反而撞出运筹学八十年代的流体极限和排队论调度，人家早写出了不依赖具体流量假设的稳定界。\n\n也有搜歪的时候。另一个做材料力学的博士生查剪切带，AI前两轮吐回来一堆气象云图和神经网络的同义词废话，因为只按字面词检索。\n\n后来他把方程里的守恒律、非局部算子、奇点条件写成纯数学描述，把所有领域黑话删掉，才匹配到断裂力学里用了四十年的相场模型。\n\n这套用法值钱的地方不是替人读文献，是逼你先把手头烂摊子剥成约束、反馈延迟和守恒量。\n\n模型吐出十个跨界名字，看两篇综述就能判断哪个是换壳同行，哪个是真老祖宗。\n\n省下的不是检索时间，是整套重新发明坐标系的几年",
+  "glossary": [
+   {
+    "term": "Reinforcement Learning",
+    "ar": "التعلم المعزّز"
+   },
+   {
+    "term": "Fluid limit",
+    "ar": "الحد المائع"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Claude Code"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 58,
+  "metrics": {
+   "likes": 31,
+   "replies": 1,
+   "reposts": 8,
+   "quotes": 0,
+   "bookmarks": 25,
+   "views": 2575
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2133508872849809694"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4011",
+  "serial": 4011,
+  "serial_display": "#004011",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2133563017191129526",
+  "source_native_id": "2133563017191129526",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2026-12-17T14:00:37Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "باحثون صينيون يزرعون أدمغة مصغّرة بشرية على رقائق سيليكون",
+  "arabic_summary": "تمكّن باحثون صينيون من زرع 800 دماغ مصغر مصنوع من خلايا جذعية بشرية على رقاقة سيليكون واحدة وربطها ببعضها، بهدف بناء جيل جديد من الحواسيب يعتمد على الحوسبة البيولوجية لتشغيل نماذج الذكاء الاصطناعي. الهدف المعلن هو خفض استهلاك الطاقة الهائل في تشغيل الذكاء الاصطناعي، ويخطط الفريق لبناء جهاز بوزن 7 طن يحوي 80 مليون دماغ مصغر.",
+  "detailed_explanation": "يصف المنشور تجربة بحثية صينية تجمع بين الأعصاب الحية وشرائح السيليكون: خلايا عصبية مستمدة من خلايا جذعية بشرية تُشكَّل في هيئة 'أدمغة مصغرة' تُزرع على رقاقة واحدة وتُربط فيما بينها، بحيث تتولى الخلايا الحية تنفيذ العمليات الحسابية فعليًا بينما تقرأ الرقاقة الإشارات العصبية وتحفّزها.\n\nالطموح المعلن أكبر من مجرد تجربة مخبرية؛ إذ يخطط الفريق لبناء حاسوب بيولوجي ضخم يزن 7 أطنان، مكوّن من ألف رقاقة تحمل كل منها 80 ألف دماغ مصغر، أي ما مجموعه نحو 80 مليون دماغ مصغر في جهاز واحد.\n\nالدافع الأساسي هو أن الحوسبة البيولوجية قد تقلل استهلاك الطاقة بشكل كبير مقارنة بالرقائق التقليدية التي تستهلكها نماذج الذكاء الاصطناعي الحالية، وهي مشكلة متفاقمة مع تضخم هذه النماذج.",
+  "why_it_matters": "يفتح الباب أمام مسار بديل جذريًا للحوسبة التقليدية المستخدمة في تشغيل نماذج الذكاء الاصطناعي، مدفوعًا بأزمة استهلاك الطاقة.",
+  "original_text": "باحثين صينيين قدروا يزرعوا 800 دماغ مصغر من خلايا جذعية بشرية على رقاقة سيليكون واحدة ويربطوها ببعض، والهدف بناء جيل جديد من أجهزة الكمبيوتر لتشغيل نماذج الذكاء الاصطناعي.\n\nالفكرة إن الخلايا العصبية الحية هي اللي بتنفذ العمليات الحسابية، وشرائح السيليكون تتولى قراءة الإشارات العصبية وتحفيزها.\n\nوالأغرب إنهم يخططوا لبناء كمبيوتر بيولوجي وزنه 7 طن، مكون من ألف رقاقة، كل رقاقة تستوعب 80 ألف دماغ مصغر، يعني نتكلم عن 80 مليون دماغ مصغر في جهاز واحد.\n\nطبعا الدافع وراء كل هذا إن الحوسبة البيولوجية ممكن تقلل بشكل كبير من استهلاك الطاقة في تشغيل الذكاء الاصطناعي.\n\nمدري ليش أحس إني أقرأ مقدمة فيلم رعب وخيال علمي.",
+  "glossary": [
+   {
+    "term": "Biological Computing",
+    "ar": "الحوسبة البيولوجية"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [],
+  "change_types": [
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 64,
+  "metrics": {
+   "likes": 89,
+   "replies": 11,
+   "reposts": 8,
+   "quotes": 3,
+   "bookmarks": 27,
+   "views": 5432
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4012",
+  "serial": 4012,
+  "serial_display": "#004012",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2133623050910195885",
+  "source_native_id": "2133623050910195885",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-17T17:59:10Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Perplexity تتحول إلى أداة برمجة وكيلية داخلية",
+  "arabic_summary": "كشف المؤسس التنفيذي لـ Perplexity أن الشركة حوّلت أداتها إلى Agent برمجي يُستخدم داخليًا بكثافة، حيث أُنشئ 80٪ من طلبات الدمج البرمجية في أول أسبوع من ديسمبر عبره. الأداة تعمل عبر الأجهزة المحلية والسحابية معًا بدل الاقتصار على بيئة سحابية معزولة.",
+  "detailed_explanation": "يشرح المنشور أن Perplexity انتقلت من إطلاق \"Perplexity Computer\" كوكيل سحابي داخل بيئة معزولة (sandbox) إلى نظام أعمّ يعمل عبر الأجهزة المحلية والبعيدة والسحابة معًا، لحل مشكلة عدم توافق بيئة السحابة مع بيئات التطوير الفعلية حيث يحتفظ المهندسون ببيانات اعتمادهم وأدواتهم المخصصة.\n\nكما أُعيدت كتابة الإطار (harness) بما يسمى Code Mode بحيث تصبح كل مهمة -سواء نفذها مهندس أو موظف مبيعات- مجرد كود، ما يجعل الشركة بأكملها تعمل ضمن إطار واحد تتراكم فيه التحسينات.\n\nالأرقام المذكورة تشمل نمو طلبات الدمج البرمجية (PRs) المدمجة بمقدار 3.7 أضعاف خلال 6 أشهر، وانخفاض الحوادث بنسبة 11٪، وتراجع معدل التراجع عن التغييرات (revert rate) بأكثر من 55٪ خلال 3 أشهر.",
+  "why_it_matters": "يوثّق حالة واقعية لاعتماد Agent برمجي على نطاق شركة كاملة مع أرقام أداء فعلية بدل وعود تسويقية، وهو مؤشر على اتجاه الصناعة نحو دمج الوكلاء في دورة العمل اليومية للمهندسين.",
+  "original_text": "RT @AravSrinivas: Perplexity is now a coding agent. Our bar to ship was waiting until our engineers moved organically from their existing tools. Everyone says they built an internal coding harness, but few see their engineers actually adopt it. In the 1st week of December, 80% of our PRs were created with Perplexity.\n\nIt’s come a long way. Perplexity Computer launched as a cloud agent inside a sandbox. Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have credentials and tinker locally or on custom dev machines. We solved that by running across machines too, building the first general-purpose agent that orchestrates across models, runtime machines, clients, files, and tools.\n\nWe also rewrote the harness in Code Mode, so every task, whether run by an engineer or a sales rep, is just code. The whole company works in 1 harness, so improvements anywhere in the stack compound across the org. That lets us close the loop against production metrics to self-improve.\n\nEvery engineer at Perplexity uses it now. Over the past 6 months, merged PRs grew 3.7x (and 2.6x from peo",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   },
+   {
+    "term": "harness",
+    "ar": "إطار تشغيل"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Perplexity"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 88,
+  "metrics": {
+   "likes": 903,
+   "replies": 114,
+   "reposts": 60,
+   "quotes": 32,
+   "bookmarks": 250,
+   "views": 91367
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "perplexity-coding-agent",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4013",
+  "serial": 4013,
+  "serial_display": "#004013",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2133657300233748901",
+  "source_native_id": "2133657300233748901",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-17T20:15:16Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة: GPT-6.3 Astra Persistent يتفوق في تحرير النصوص",
+  "arabic_summary": "فريق Every أجرى اختبارًا مقارنًا بين نسخة GPT-6.3 Astra Persistent ونسختي Astra 6.3 و6.2 العاديتين في مهمة تحرير النصوص (Copy Editing). وجدت التجربة أن النسخة الدائمة اكتشفت تعديلات مفيدة أكثر بنسبة 36% عبر 12 مسودة وثلاث جولات لكل نموذج.",
+  "detailed_explanation": "أجرى فريق Every Frontier تجربة مقارنة منهجية بين ثلاث نسخ من نموذج GPT: Astra 6.3 Persistent (وضع الاستمرارية)، وAstra 6.3 high، وAstra 6.2 high، في مهمة تحرير نصوص (Copy Editing) حقيقية.\n\nشملت التجربة 12 مسودة نصية، مع ثلاث جولات تشغيل لكل نموذج لضمان الاتساق الإحصائي. النتيجة كانت أن النسخة ذات وضع الاستمرارية اكتشفت تعديلات مفيدة أكثر بنسبة 36% مقارنة بالنسختين الأخريين.\n\nهذا يشير إلى أن طريقة تشغيل النموذج (وضع Persistent تحديدًا) قد تكون عاملًا حاسمًا في جودة المخرجات بقدر النموذج نفسه، وهو أمر عملي لكل من يستخدم هذه النماذج في مهام التحرير والمراجعة.",
+  "why_it_matters": "يقدم دليلًا كميًا على أن وضع «الاستمرارية» (Persistent) في النموذج يحسّن جودة التحرير فعليًا، وهذا مفيد لمن يعتمد على الذكاء الاصطناعي في الكتابة والتحرير.",
+  "original_text": "new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy editing\n\nhead to head against Astra 6.3 high and Astra 6.2 high it found 36% more useful edits (three runs per model, on 12 drafts each)\n\nfull experiment from @JannikJung here: https://t.co/JwsKRglgI7",
+  "glossary": [
+   {
+    "term": "Persistent",
+    "ar": "وضع الاستمرارية"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "تسويق ومحتوى",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Every",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 63,
+  "metrics": {
+   "likes": 64,
+   "replies": 12,
+   "reposts": 6,
+   "quotes": 0,
+   "bookmarks": 42,
+   "views": 6581
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://frontier.every.to/experiments/katepass-weekly-week-51-full-mode-finds-a-third-more-of-kate-s-changes"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4014",
+  "serial": 4014,
+  "serial_display": "#004014",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2133641926641668201",
+  "source_native_id": "2133641926641668201",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-17T19:14:11Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دراسة: أفكار النماذج المختلفة تتجمع في عناقيد متشابهة",
+  "arabic_summary": "ورقة بحثية جديدة من باحثة في مختبر إيثان مولِك تبيّن أن الأفكار التي تولّدها النماذج المختلفة تميل للتجمّع حول مناطق متشابهة: عائلة GPT وعائلة Gemini تمثلان مناطق متمايزة، بينما تتشابه أفكار النماذج مفتوحة الأوزان مع أفكار Claude. يخلص البحث إلى أن الجمع بين نماذج من عناقيد مختلفة يحسّن تنوّع الأفكار الناتجة.",
+  "detailed_explanation": "البحث يفحص كيف تتوزع الأفكار التي تولّدها نماذج لغوية مختلفة عند طلب أفكار إبداعية أو حلول، ويجد أن النماذج لا تتوزع عشوائيًا بل تتجمع في «عناقيد» من الأفكار المتشابهة حسب عائلة النموذج.\n\nالنتيجة اللافتة هي أن عائلتي GPT وGemini تشكّلان منطقتين متمايزتين من الأفكار، بينما تميل النماذج مفتوحة الأوزان إلى التشابه مع أفكار Claude أكثر من تشابهها مع GPT أو Gemini.\n\nالتوصية العملية المستخلصة هي أن الجمع بين نماذج من عناقيد مختلفة (لا نماذج متعددة من نفس العائلة) هو ما يرفع فعليًا تنوع الأفكار الناتجة، وهذا مفيد لأي استخدام يعتمد على العصف الذهني بمساعدة عدة نماذج.",
+  "why_it_matters": "يقدّم دليلًا عمليًا على أن استخدام نموذج واحد فقط لتوليد الأفكار يحدّ من التنوّع، وأن الجمع بين نماذج من عائلات مختلفة (وليس فقط نماذج أكثر) هو ما يوسّع مساحة الأفكار الممكنة.",
+  "original_text": "New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family & Gemini family are distinct areas, but open weights AIs have similar ideas to Claude. Combining models of different clusters helps https://t.co/sVT86LdlYJ https://t.co/I9hOvzZFpb",
+  "glossary": [
+   {
+    "term": "clustering",
+    "ar": "التجمّع في عناقيد"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM",
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "GPT",
+   "Gemini",
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 85,
+  "metrics": {
+   "likes": 443,
+   "replies": 111,
+   "reposts": 52,
+   "quotes": 27,
+   "bookmarks": 280,
+   "views": 33469
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4015",
+  "serial": 4015,
+  "serial_display": "#004015",
+  "source_type": "x",
+  "source_url": "https://x.com/MistralAI/status/2133629913743663493",
+  "source_native_id": "2133629913743663493",
+  "source_name": "Mistral",
+  "source_site": "x.com",
+  "author": "MistralAI",
+  "published_at": "2026-12-17T18:26:27Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Mistral تطلق نموذجي NemoChonk مفتوحَي الوزن",
+  "arabic_summary": "أطلقت Mistral بالشراكة مع NVIDIA نموذجين مفتوحَي الوزن ضمن ما يسمى Mistral 5 Nano وFlash (المعروفين بـ NemoChonks). تدّعي الشركة أن النموذج الصغير يقدّم أداءً يضاهي النماذج الكبرى بحجم أقل بكثير، بينما ينافس النموذج الأكبر نماذج DeepSeek وGLM وQwen بحجم أصغر بنسبة 33٪.",
+  "detailed_explanation": "النموذج الأول، NemoChonk Nano، يضم 95 مليار معامل إجمالي مع 7 مليارات معامل نشط فقط، وتصفه الشركة بأنه يقدّم ذكاءً بمستوى النماذج الكبرى بحجم يقارب عُشر حجمها المعتاد.\n\nالنموذج الثاني، NemoChonk Flash، يضم 422 مليار معامل إجمالي مع 24 مليار معامل نشط، وتقول الشركة إنه يضاهي أداء أحدث إصدارات DeepSeek وGLM وQwen رغم كونه أصغر بنحو 33٪، متفوقًا -بحسب ادعائها- على كل نموذج مفتوح أمريكي الصنع.\n\nالنموذجان جرى تدريبهما المسبق بالشراكة مع NVIDIA ضمن ما يسمى Nemotron Coalition، في إطار جهد معلن لإعادة أوروبا والولايات المتحدة إلى صدارة النماذج المفتوحة.",
+  "why_it_matters": "إطلاق كهذا يعزز موقع النماذج المفتوحة الأوروبية والأمريكية في منافسة النماذج الصينية المفتوحة، ويقدّم خيارات أداء-تكلفة جديدة لمن يبني على نماذج مفتوحة الوزن.",
+  "original_text": "As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best open OR proprietary models in their weight-class.\n\nNemoChonk Nano (95B / 7B Active) delivers frontier-class intelligence at ~1/10th the size of the average frontier model, with higher intelligence-per-dollar output than any model today, open or closed.\n\nThe larger NemoChonk Flash (422B / 24B Active) matches the performance of the latest models from DeepSeek, GLM, and Qwen while being roughly 33% smaller, and handily outperforms every US-built open model.\n\nThe NemoChonks are jointly pretrained with @NVIDIAAI  as part of the Nemotron Coalition. Together, we’re bringing Europe and the US back to the open frontier.",
+  "glossary": [
+   {
+    "term": "open weights",
+    "ar": "أوزان مفتوحة"
+   },
+   {
+    "term": "active parameters",
+    "ar": "معاملات نشطة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Mistral",
+   "NVIDIA"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 12006,
+   "replies": 412,
+   "reposts": 1398,
+   "quotes": 502,
+   "bookmarks": 2206,
+   "views": 743061
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "mistral-nemochonk",
+  "also_reported": [
+   {
+    "author": "MistralAI",
+    "url": "https://x.com/MistralAI/status/2133584867233268201"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4016",
+  "serial": 4016,
+  "serial_display": "#004016",
+  "source_type": "x",
+  "source_url": "https://x.com/addyosmani/status/2133454138059231672",
+  "source_native_id": "2133454138059231672",
+  "source_name": "Addy Osmani",
+  "source_site": "x.com",
+  "author": "addyosmani",
+  "published_at": "2026-12-17T06:47:58Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ظاهرة «Tech Credit»: تأجيل العمل بانتظار نماذج أقوى",
+  "arabic_summary": "مهندس من Anthropic يلاحظ ظاهرة جديدة: مع تحسّن النماذج، بدأ المهندسون يؤجلون بناء الميزات اليوم انتظارًا لنموذج أقوى في المستقبل القريب ينجزها بسرعة وجودة أفضل. يسمّي الكاتب هذا «Tech Credit» كعكس لمفهوم الدين التقني، لأنه يعني تأجيل العمل مقابل كسب وقت لاحق بدل دفع تكلفة لاحقًا.",
+  "detailed_explanation": "الملاحظة تأتي من شخص قريب من تطوير Claude Code في Anthropic، وتصف نمط تفكير جديدًا: بدل الاستثمار في حل مشكلة بطيئة الآن، ينتظر المهندسون نموذجًا أقوى بعد شهر أو شهرين لحلّها بسرعة أكبر.\n\nيطرح الكاتب تفسيرين: الأول إيجابي، وهو أن فرصة التكلفة البديلة لوقت المهندس أصبحت كبيرة بسبب «فائض المنتج» (product overhang)، فساعة شحنٍ فعلي أثمن من ساعة تقدّم بطيء. والثاني أقل تفاؤلًا: أن المهندسين يصبحون أكثر اتكالًا وأقل تحمّلًا للعمل الذي لا يمكن للنموذج تنفيذه بذاتية كاملة.\n\nهذا النوع من الملاحظات يفيد في فهم كيف تتغيّر ثقافة العمل الهندسي مع تطور الأدوات، وهو مرتبط مباشرة بكيفية التخطيط لمشاريع تعتمد على الذكاء الاصطناعي.",
+  "why_it_matters": "يصف تحوّلًا سلوكيًا حقيقيًا في فرق الهندسة نتيجة تسارع قدرات النماذج، وهو ملاحظة ثقافية-تقنية تهم كل من يدير أو يعمل في فريق يستخدم أدوات الذكاء الاصطناعي في البرمجة.",
+  "original_text": "RT @bcherny: As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+  "glossary": [
+   {
+    "term": "Tech Credit",
+    "ar": "رصيد تقني (تأجيل العمل انتظارًا لنموذج أقوى)"
+   },
+   {
+    "term": "Tech Debt",
+    "ar": "الدين التقني"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Anthropic"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 11758,
+   "replies": 831,
+   "reposts": 674,
+   "quotes": 488,
+   "bookmarks": 3310,
+   "views": 1093080
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4017",
+  "serial": 4017,
+  "serial_display": "#004017",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2133570255540588562",
+  "source_native_id": "2133570255540588562",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-17T14:29:23Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "سخان مياه ذكي يستغل حرارة كروت RTX 4090 لتشغيل مهام AI",
+  "arabic_summary": "كشفت شركة Superheat عن جهاز يستخدم الحرارة الناتجة من كرتي NVIDIA RTX 4090 لتسخين مياه الاستحمام، بينما يشغّل في نفس الوقت مهام ذكاء اصطناعي ويتيح تأجير قوته الحاسوبية مقابل عائد مالي يخفّض تكلفة الاستئجار الشهرية.",
+  "detailed_explanation": "يستغل جهاز Superheat الحرارة الناتجة طبيعيًا من تشغيل كرتي NVIDIA RTX 4090 بدلًا من عناصر التسخين الكهربائية التقليدية، فيسخّن مياه الاستحمام أثناء تشغيل مهام ذكاء اصطناعي في الخلفية.\n\nيعتمد الجهاز على معالج AMD Ryzen 9 9950X3D مع 128 جيجابايت ذاكرة عشوائية و6.5 تيرابايت تخزين، ويمكن للمستخدم تأجير قوته الحاسوبية لتحقيق عائد مالي يخفف تكلفة الاستئجار الشهرية من نحو 2,996 ريالًا إلى نحو 746 ريالًا تقريبًا، بحسب أرقام الشركة.\n\nالفكرة تحل مشكلة الحرارة المهدورة الناتجة عن تشغيل كروت الشاشة القوية في مهام الذكاء الاصطناعي، وتحوّلها لفائدة عملية يومية، وهي مقاربة قد تُلهم حلولًا مشابهة لمشكلة استهلاك الطاقة في الحوسبة المكثفة.",
+  "why_it_matters": "فكرة مبتكرة للاستفادة من الحرارة المهدورة في مراكز الحوسبة، وقد تمثل اتجاهًا جديدًا في دمج العتاد الحاسوبي بأجهزة منزلية.",
+  "original_text": "شركة Superheat كشفت عن سخان مياه ذكي، لكن بدل ما يعتمد على عناصر التسخين التقليدية، يستخدم الحرارة الناتجة من كرتين RTX 4090!\n\nالجهاز يسخّن مياه الاستحمام، وفي نفس الوقت يشغّل مهام الذكاء الاصطناعي، ويتيح لك تأجير القوة الحاسوبية مقابل عائد مالي.\n\nالمواصفات التقنية:\n\nكرتان NVIDIA RTX 4090.\n-معالج AMD Ryzen 9 9950X3D.\n-ذاكرة عشوائية 128GB.\n-سعة تخزين 6.5TB.\n\nتكلفة استئجار الجهاز حوالي 2,996 ريال شهرياً، لكن الشركة تقول إنك تقدر تحقق عوائد تصل إلى 2,250 ريال شهرياً من تأجير المعالجة، لتنخفض التكلفة إلى حوالي 746 ريال، قبل احتساب استهلاك الكهرباء.\n\nيعني بدل ما تروح حرارة كروت الشاشة هدر، تستفيد منها في تسخين الموية وتحقيق دخل في نفس الوقت!",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Superheat",
+   "NVIDIA"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 52,
+  "metrics": {
+   "likes": 30,
+   "replies": 4,
+   "reposts": 1,
+   "quotes": 1,
+   "bookmarks": 11,
+   "views": 6490
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4018",
+  "serial": 4018,
+  "serial_display": "#004018",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2133610114070597908",
+  "source_native_id": "2133610114070597908",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-17T17:07:46Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "EmbeddingGemma for Biomedicine: نموذج مفتوح للبحث الطبي المحلي",
+  "arabic_summary": "أطلقت Google نموذجًا مفتوحًا جديدًا باسم EmbeddingGemma for Biomedicine مبنيًا على Gemma 4، يساعد التطبيقات الصحية على البحث عبر صور الأشعة والملاحظات السريرية والأدلة الإرشادية في مكان واحد. النموذج يعمل بدون اتصال بالإنترنت وتبقى بيانات المرضى داخل شبكة المستشفى.",
+  "detailed_explanation": "النموذج الجديد EmbeddingGemma for Biomedicine مبني على Gemma 4، ومصمم خصيصًا للتطبيقات الصحية التي تحتاج للبحث عبر أنواع بيانات متعددة مثل صور الأشعة والملاحظات السريرية والأدلة الإرشادية الطبية، بحيث يحصل الأطباء وفرق الرعاية على صورة أشمل لحالة المريض من مصدر واحد.\n\nيتيح استخدامه مع MedGemma 2 طرح أسئلة عن تاريخ المريض مع إمكانية مراجعة مصدر كل إجابة، وهو ما يعزز الثقة في النتائج الصادرة عن النظام بدل التعامل معها كصندوق أسود.\n\nالخاصية الأهم هي أن النموذج يعمل دون اتصال بالإنترنت وتبقى بيانات المرضى الحساسة داخل الشبكة الآمنة للمستشفى، وهذا يحل مشكلة جوهرية تواجه تبني الذكاء الاصطناعي في القطاع الصحي المرتبط بقوانين خصوصية صارمة.",
+  "why_it_matters": "يتيح بناء أنظمة بحث طبي محلية آمنة تحافظ على خصوصية بيانات المرضى دون الاعتماد على خدمات سحابية خارجية.",
+  "original_text": "🔍 Google أطلقت نموذج مفتوح اسمه EmbeddingGemma for Biomedicine\n\n🩻 بصورة أشعة وحدة يقدر الطبيب يلقى حالات مشابهة في أرشيف المستشفى\n\n📋 مع MedGemma 2 يقدر يسأل عن تاريخ المريض ويراجع مصدر كل إجابة\n\n🔒 ويشتغل بدون نت وبيانات المرضى تبقى داخل المستشفى",
+  "glossary": [
+   {
+    "term": "Embedding",
+    "ar": "تمثيل رقمي للبيانات (Embedding)"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "صحة"
+  ],
+  "entities": [
+   "Google",
+   "Gemma",
+   "MedGemma"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 58,
+  "metrics": {
+   "likes": 24,
+   "replies": 0,
+   "reposts": 7,
+   "quotes": 0,
+   "bookmarks": 29,
+   "views": 4412
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "EmbeddingGemma for Biomedicine is a new open model built on Gemma 4.\n\nIt helps health apps search across X-rays, clinical notes, and guidelines in one place. Care teams get a fuller view of each patient, while sensitive data stays inside a secure network. https://t.co/AqlHO9umSl"
+  },
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4019",
+  "serial": 4019,
+  "serial_display": "#004019",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2133626600902242715",
+  "source_native_id": "2133626600902242715",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-17T18:13:17Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ميزة Quick write في Claude تصيغ الردود صوتيًا داخل أي تطبيق",
+  "arabic_summary": "أطلقت Anthropic ميزة Quick write التجريبية التي تتيح للمستخدم التحدث بدل الكتابة ليصيغ Claude الرد داخل أي تطبيق على الكمبيوتر. الإملاء يدعم 60 لغة، والمحادثة الصوتية تدعم 50 لغة منها العربية، مع ترجمة فورية بالصوت بين شخصين لمشتركي Pro وMax وUltra.",
+  "detailed_explanation": "ميزة Quick write الجديدة من Anthropic تتيح للمستخدم استخدام اختصار لوحة مفاتيح والتحدث بدل الكتابة، فيقوم Claude بصياغة رد مكتوب داخل أي تطبيق تقريبًا على الكمبيوتر، وهي متاحة تجريبيًا حتى لمستخدمي الحساب المجاني.\n\nيدعم الإملاء 60 لغة، بينما تدعم المحادثة الصوتية الكاملة 50 لغة من ضمنها العربية. كما تضيف الميزة قدرة على الترجمة الفورية بالصوت بين شخصين يتحدثان لغتين مختلفتين على جهاز جوال واحد، لكن هذه الميزة الأخيرة محصورة بمشتركي الخطط المدفوعة Pro وMax وUltra.\n\nهذا التوسع يضع Claude في منافسة مباشرة مع مساعدات الكتابة الصوتية المدمجة في أنظمة التشغيل، ويعزز استخدامه كأداة إنتاجية يومية تتجاوز واجهة الدردشة التقليدية.",
+  "why_it_matters": "يحوّل Claude إلى مساعد كتابة صوتي عام يعمل عبر النظام بأكمله لا داخل التطبيق فقط، ما يوسّع استخدامه اليومي في الكتابة والعمل.",
+  "original_text": "💻 الحين تقدر تتكلم وClaude يصيغ لك الرد داخل أي تطبيق تقريبًا على الكمبيوتر\n\n⌨️ ميزة Quick write متاحة تجريبيًا حتى للحساب المجاني\n\n🎙️ الإملاء يدعم 60 لغة والمحادثة الصوتية 50 منها العربية\n\n📱 ترجمة فورية بالصوت بين شخصين على جوال واحد لمشتركي Pro وMax وUltra",
+  "glossary": [
+   {
+    "term": "Quick write",
+    "ar": "ميزة الكتابة السريعة"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 55,
+  "metrics": {
+   "likes": 28,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 23,
+   "views": 4900
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. https://t.co/Lu0I632kfY"
+  },
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "claudeai",
+    "url": "https://x.com/claudeai/status/2133624240683589660"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4020",
+  "serial": 4020,
+  "serial_display": "#004020",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2133667858706231473",
+  "source_native_id": "2133667858706231473",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-17T20:57:13Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "من نوافذ الدردشة إلى الوكلاء الدائمين: تحول الواجهات",
+  "arabic_summary": "مقال يتتبع تطور واجهات الذكاء الاصطناعي من نوافذ الدردشة إلى سطح المكتب وصولًا إلى وكلاء مستمرين يعملون على جهاز المستخدم بالنيابة عنه. يستشهد بأداة Skydive كمثال على هذا الاتجاه الجديد.",
+  "detailed_explanation": "يناقش الكاتب دان شيبر عبر مقال في Every فكرة أن التحولات الكبرى في الذكاء الاصطناعي ليست فقط في قدرات النماذج، بل في الواجهة التي نستخدمها للتفاعل معها. يرصد المسار التاريخي: من نوافذ الدردشة البسيطة، إلى محاكيات الطرفية (Terminal)، ثم إلى تطبيقات سطح المكتب المخصصة.\n\nيقدم مثال Skydive كخطوة أبعد في هذا المسار — وكيل يعيش بشكل دائم على جهاز المستخدم ويستخدمه نيابة عنه، بدلاً من انتظار الأوامر في كل مرة. هذا النمط من «الوكيل الدائم» (Persistent Agent) يمثل تحولًا في فكرة كيف يجب أن يبدو برنامج الذكاء الاصطناعي.\n\nالرهان المطروح هو أن التقدم القادم في النماذج قد لا يُترجم فقط إلى إجابات أفضل، بل إلى تغيير جذري في الواجهة التي نتعامل بها معها — وهو ما يهم كل من يبني منتجات أو تجارب تعتمد على Agent.",
+  "why_it_matters": "يطرح فكرة أن تقدم النماذج قد يغيّر شكل الواجهة التي نتفاعل بها معها، وهذا يمسّ كيفية تصميم المنتجات المستقبلية القائمة على Agent.",
+  "original_text": "RT @every: Model changes sometimes lead into paradigm shifts.\n\n@danshipper traces the shift from chat windows to terminals, back into desktop apps, and now toward persistent agents.\n\nSkydive takes that progression further: an agent that lives on your computer and uses it for you. Dan bets that the next model advance can change the interface you reach for, too.\n\nRead the full Vibe Check: https://t.co/j2h2NXYXNn",
+  "glossary": [
+   {
+    "term": "Persistent Agent",
+    "ar": "وكيل دائم"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Every",
+   "Skydive"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 37,
+  "metrics": {
+   "likes": 5,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 1874
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://every.to/vibe-check/vibe-check-open-ai-skydive?utm_source=x&utm_campaign=vibecheck-open-ai-skydive&utm_content=every-skydive-interface"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4021",
+  "serial": 4021,
+  "serial_display": "#004021",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2133472792754442354",
+  "source_native_id": "2133472792754442354",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-17T08:02:06Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "ElevenCreative MCP يضيف الصوت والمؤثرات لتطبيقات ChatGPT",
+  "arabic_summary": "أطلقت ElevenLabs أداة ElevenCreative MCP التي تتيح لـ ChatGPT إضافة الموسيقى والمؤثرات الصوتية والأصوات البشرية إلى التطبيقات والألعاب التي يطورها المستخدم عبر المحادثة. في تجربة توضيحية، طُوّرت لعبة روبوت كاملة بالصوت داخل محادثة واحدة بأمرين فقط.",
+  "detailed_explanation": "أداة ElevenCreative MCP من ElevenLabs تربط ChatGPT بقدرات ElevenLabs الصوتية عبر بروتوكول MCP، بحيث يمكن للنموذج أثناء محادثة واحدة إضافة موسيقى ومؤثرات صوتية وأصوات بشرية إلى تطبيق أو لعبة يجري تطويرها مباشرة.\n\nفي العرض التوضيحي المذكور، تم بناء لعبة روبوت متكاملة الصوت داخل محادثة واحدة باستخدام أمرين فقط، حيث تولّت ElevenLabs إنتاج صوت الشخصية والمؤثرات الصوتية للعبة بالكامل.\n\nيضيف المنشور أن جميع الأصوات المُنتجة يمكن الرجوع إليها وتعديلها أو إعادة توليدها بشكل مستقل عبر مساحة عمل تُدعى ElevenLabs Flow، وهذا يعني أن عملية الإنتاج الصوتي لم تعد مرحلة منفصلة بعد التطوير بل جزءًا من سير العمل التفاعلي نفسه.",
+  "why_it_matters": "يمنح ChatGPT قدرة إنتاج صوتي احترافي داخل سير العمل البرمجي عبر MCP، مما يختصر الحاجة لأدوات صوت منفصلة أثناء تطوير الألعاب والتطبيقات.",
+  "original_text": "شركة ElevenLabs أطلقت أداة ElevenCreative MCP، واللي تسمح لـ ChatGPT بإضافة الموسيقى والمؤثرات الصوتية والأصوات البشرية إلى التطبيقات والألعاب اللي يطورها.\n\nوفي تجربة لاستعراض قدراتها، تم تطوير لعبة روبوت كاملة داخل محادثة واحدة في ChatGPT باستخدام أمرين فقط، بينما تولّت أداة ElevenLabs إنتاج:\n\n-صوت الروبوت.\n-المؤثرات الصوتية داخل اللعبة.\n\nوالأجمل إنك تقدر ترجع لجميع الأصوات اللي تم إنشاؤها من خلال ElevenLabs Flow، وهي مساحة عمل تسمح لك بتعديل كل عنصر صوتي أو إعادة توليده بشكل مستقل.\n\nيعني تقدر تطور لعبة متكاملة بالصوت والصورة من خلال المحادثة مع الذكاء الاصطناعي!\n\n#ChatGPT #ElevenLabs #الذكاء_الاصطناعي #تطوير_الألعاب",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات (MCP)"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "ElevenLabs",
+   "ChatGPT",
+   "ElevenCreative MCP",
+   "ElevenLabs Flow"
+  ],
+  "change_types": [
+   "New Release",
+   "MCP Support"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 41,
+  "metrics": {
+   "likes": 5,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 5,
+   "views": 1988
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4022",
+  "serial": 4022,
+  "serial_display": "#004022",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2133639087714168887",
+  "source_native_id": "2133639087714168887",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-17T19:02:54Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Voyager Cloud: خادم MCP لتشغيل Blender وUnreal Engine عبر GPU سحابية",
+  "arabic_summary": "أطلقت Voyager خدمة Voyager Cloud، وهي MCP يشغّل Blender وUnreal Engine على وحدات معالجة رسومية سحابية لصالح عملاء الذكاء الاصطناعي، بتثبيت بسطر واحد ورندر أسرع بما يصل إلى 20 ضعفًا.",
+  "detailed_explanation": "يوضح المنشور أن وكيل البرمجة (Coding Agent) قد يتمكن من بناء لعبة كاملة لكنه يتعثر عندما يتجمد برنامج Blender على جهاز المستخدم بسبب ثقل المعالجة. الحل المطروح هو Voyager Cloud، وهو MCP جديد يشغّل Blender وUnreal Engine على وحدات معالجة رسومية (GPU) سحابية بدلًا من الجهاز المحلي.\n\nبحسب المنشور المقتبس، تتضمن الخدمة تثبيتًا بسطر واحد (MCP أو CLI)، ومكتبة تضم أكثر من 20 ألف أصل ثلاثي الأبعاد، ونظام تحكم بالإصدارات للمشاهد، وإمكانية الوصول إلى نماذج صور وفيديو وثلاثية الأبعاد مثل Meshy وTripo. يذكر المنشور الأصلي أن الرندر يصبح أسرع بما يصل إلى 20 ضعفًا باستخدام هذه الخدمة.",
+  "why_it_matters": "يحل مشكلة عملية تواجه وكلاء البرمجة عند محاولة بناء مشاهد ثلاثية الأبعاد أو ألعاب على أجهزة محدودة الموارد، بنقل العبء الحسابي إلى السحابة عبر بروتوكول MCP قياسي.",
+  "original_text": "Your coding agent can build a whole game, right up until Blender freezes your laptop\n\nVoyager just launched Voyager Cloud, an MCP that runs Blender and Unreal Engine on cloud GPUs for your agent\n\nIt installs in one line, and renders scenes up to 20x faster",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول سياق النموذج"
+   },
+   {
+    "term": "CLI",
+    "ar": "واجهة سطر الأوامر"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Voyager",
+   "Blender",
+   "Unreal Engine",
+   "Meshy",
+   "Tripo"
+  ],
+  "change_types": [
+   "New Release",
+   "MCP Support"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 45,
+  "metrics": {
+   "likes": 14,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 8,
+   "views": 2859
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Introducing the fastest way to run Blender & Unreal Engine. \n\nVoyager Cloud gives your agent GPUs to render scenes up to 20x faster.\n\nOne MCP or CLI install, with:\n- Cloud boxes optimized to run Blender & Unreal\n- Library of 20k+ high quality 3D assets\n- Version control for scenes\n- Access 3D, image, video models like Meshy & Tripo\n\nComment what you're building and we'll hook you up with free cred"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4023",
+  "serial": 4023,
+  "serial_display": "#004023",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+  "source_native_id": "2133673008145498177",
+  "source_name": "Google AI Studio",
+  "source_site": "x.com",
+  "author": "GoogleAIStudio",
+  "published_at": "2026-12-17T21:17:41Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Google AI Studio يطلق Managed Agents على Gemini API",
+  "arabic_summary": "ميزة جديدة في Gemini API تسمى Managed Agents تتيح بمكالمة واحدة تشغيل بيئة Linux معزولة (sandbox) يمكن للوكلاء داخلها كتابة وتنفيذ الكود، وإدارة الملفات، والبحث في الويب، وضبط مهام مجدولة. يمكن الآن إدارة ومراقبة هذه الوكلاء من داخل Google AI Studio.",
+  "detailed_explanation": "الفكرة الجوهرية هنا هي اختصار خطوات بناء وكيل قادر على تنفيذ كود وإدارة ملفات والبحث في الويب إلى استدعاء API واحد يُنشئ بيئة Linux كاملة معزولة تعمل فيها هذه القدرات، بدل أن يبني المطوّر البنية التحتية بنفسه.\n\nإضافة إمكانية إدارة ومراقبة هذه الوكلاء مباشرة من Google AI Studio تجعل تجربة التطوير والمتابعة أكثر تكاملًا، وتقلل الحاجة للانتقال بين أدوات متعددة لمتابعة سلوك الوكيل أثناء التشغيل.\n\nهذا يمسّ عمل عزيز مباشرة إن كان يبني وكلاء أو يختبر إمكانيات agentic عبر Google AI Studio، لأنه يفتح بابًا لتشغيل مهام معقدة ومجدولة دون تعقيد في الإعداد.",
+  "why_it_matters": "يبسّط بناء وكلاء مستقلين ذوي قدرات تنفيذية كاملة دون الحاجة لإعداد بنية تحتية منفصلة، وهو تطور مباشر في بنية الوكلاء وأدوات تطويرها.",
+  "original_text": "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can:\n\n- write & execute code\n- manage files & search the web\n- create triggers & run on schedules\n\nnow you can manage & observe them in Google AI Studio\n\nhttps://t.co/lOOspvwsgj https://t.co/Mr7aY2BDWF",
+  "glossary": [
+   {
+    "term": "Managed Agents",
+    "ar": "الوكلاء المُدارون"
+   },
+   {
+    "term": "sandbox",
+    "ar": "بيئة معزولة للتجربة"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Google AI Studio",
+   "Gemini"
+  ],
+  "change_types": [
+   "New Feature",
+   "New Integration"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 85,
+  "metrics": {
+   "likes": 602,
+   "replies": 52,
+   "reposts": 52,
+   "quotes": 13,
+   "bookmarks": 246,
+   "views": 31634
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://aistudio.google.com/docs/managed-agents-quickstart"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4024",
+  "serial": 4024,
+  "serial_display": "#004024",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2133712260950634527",
+  "source_native_id": "2133712260950634527",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-17T23:53:40Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "محاكاة سباق دراجات جبلية كاملة بنموذج ChatGPT Astra 6.3",
+  "arabic_summary": "مستخدم أعاد بناء محاكاة واقعية لسباق دراجات هبوطية حضرية (Urban Downhill) اعتمادًا على فيديوهات يوتيوب، باستخدام ChatGPT Astra 6.3، في مدة استغرقت يومين وأنتجت لعبة قابلة للعب فعليًا.",
+  "detailed_explanation": "عرض مستخدم تجربته في استخدام ChatGPT Astra 6.3 لإعادة إنشاء محاكاة لرياضة سباق الدراجات الجبلية الهبوطية في بيئة حضرية، معتمدًا على مقاطع فيديو من يوتيوب كمرجع بصري وفيزيائي.\n\nاستغرقت العملية يومين كاملين، ونتج عنها محاكاة قابلة للعب بشكل كامل، ووصفها الكاتب بأنها واقعية بدرجة ملحوظة رغم عدم وجود خبرة برمجية مسبقة واضحة في المنشور.\n\nهذا النوع من التجارب يوضح مدى قدرة النماذج الحديثة من فئة Astra 6.3 على التعامل مع مهام برمجة الألعاب والفيزياء التفاعلية انطلاقًا من مدخلات غير تقنية (فيديوهات مرجعية)، وهو مؤشر عملي على اتساع نطاق استخدامات النموذج في البرمجة الإبداعية.",
+  "why_it_matters": "مثال عملي على قدرة النموذج على بناء محاكاة فيزيائية معقدة من الصفر انطلاقًا من مراجع فيديو، وهو مؤشر على قدرات البرمجة والمحاكاة لدى Astra 6.3.",
+  "original_text": "RT @Split82: My second test of ChatGPT Astra 6.3. This time I tried to recreate urban downhill bike racing, based on youtube videos. The result is fully playable simulation (quite realistic in some way). Took about two days to make. https://t.co/FKUnC57myU",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Astra 6.3"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 4541,
+   "replies": 239,
+   "reposts": 209,
+   "quotes": 91,
+   "bookmarks": 2077,
+   "views": 418693
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "c1",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4025",
+  "serial": 4025,
+  "serial_display": "#004025",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2133614172369834393",
+  "source_native_id": "2133614172369834393",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-17T17:23:53Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "سوّاح: نموذج سعودي مفتوح المصدر متخصص في السفر والثقافة",
+  "arabic_summary": "أطلق فريق سعودي نموذج 'سوّاح'، نموذج ذكاء اصطناعي مفتوح المصدر ومجاني بالكامل، حجمه 4 مليارات معامل، متخصص في السفر والثقافة والوجهات السعودية. يقول المطورون إنه أسرع بثلاث مرات من Qwen-4B وبدقة 97.3%.",
+  "detailed_explanation": "يعلن المنشور إطلاق نموذج 'سوّاح'، وهو نموذج ذكاء اصطناعي سعودي مفتوح المصدر ومجاني، بحجم 4 مليارات معامل (4B) وحجم ملف 2.6 جيجابايت فقط، ما يجعله خفيفًا نسبيًا مقارنة بالنماذج الكبيرة.\n\nيركّز النموذج على مجال ضيق ومحدد هو السفر والثقافة والوجهات السياحية السعودية، بدلًا من محاولة تغطية كل المجالات كما تفعل النماذج العامة الكبيرة.\n\nبحسب المطورين فإن النموذج أسرع بثلاث مرات من Qwen-4B في الاستجابة، مع دقة تبلغ 97.3%، وهذا يعكس توجهًا متزايدًا نحو بناء نماذج صغيرة متخصصة محليًا بدل الاعتماد الكامل على النماذج العامة الكبرى.",
+  "why_it_matters": "مثال على نموذج صغير متخصص محليًا بدل الاعتماد على نماذج عامة ضخمة، وهو اتجاه مفيد لمن يبني تطبيقات محلية متخصصة.",
+  "original_text": "RT @yousefrol: من الرياض... الى العالم 🇸🇦\n\nنطلق اليوم ســوّاح، نموذج ذكاء اصطناعي مفتوح المصدر ومجاني بالكامل، صغير الحجم (4B) متخصص في السفر والثقافة والوجهات السعودية.\n\nحجمه 2.6 قيقا، 3 مرات أسرع في الرد من Qwen-4B، بدقة 97.3%، تفاصيل أكثر تحت 🔗⬇️ https://t.co/SZh5ANkkpN",
+  "glossary": [
+   {
+    "term": "Open Source",
+    "ar": "مفتوح المصدر"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "سوّاح",
+   "Qwen"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 94,
+  "metrics": {
+   "likes": 868,
+   "replies": 100,
+   "reposts": 130,
+   "quotes": 28,
+   "bookmarks": 697,
+   "views": 127822
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "SultanAlsafran",
+    "url": "https://x.com/SultanAlsafran/status/2133586849704853807"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4026",
+  "serial": 4026,
+  "serial_display": "#004026",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2133541558259515411",
+  "source_native_id": "2133541558259515411",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2026-12-17T12:35:21Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Skill جديد باسم ui-research يبحث أنماط التصميم قبل البناء",
+  "arabic_summary": "إيميل كوالسكي يطلق Skill جديدًا باسم «/ui-research» يهدف لمساعدة المصمم أو المطور على البحث في مجال مشكلة ما، والاطلاع على الأنماط القائمة، قبل اتخاذ قرار تصميمي. يرى الكاتب أن مع تحسّن النماذج في التنفيذ، أصبح التحدي الأهم هو تحديد ماذا يُبنى أصلًا لا كيفية بنائه.",
+  "detailed_explanation": "يشير الكاتب إلى أن النماذج أصبحت قادرة بما يكفي على التنفيذ، لكن المشكلة الحقيقية الباقية هي معرفة ماذا نبني أصلًا — أي اتخاذ القرار التصميمي الصحيح قبل كتابة أي كود.\n\nSkill الجديد «/ui-research» يقوم بالبحث في مجال المشكلة، واستعراض الأنماط الموجودة فعليًا في الصناعة، ليساعد المستخدم على اتخاذ قرار مبني على معلومات بدل التخمين.\n\nهذا يمثل تطورًا في كيفية استخدام Skills، إذ ينتقل دورها من مجرد تنفيذ مهام تقنية إلى دعم مرحلة التفكير والبحث التي تسبق التنفيذ، وهو مفيد مباشرة لمن يبني واجهات بمساعدة الوكلاء.",
+  "why_it_matters": "ملف Skill جديد يعالج مرحلة سابقة على البرمجة نفسها (البحث واتخاذ القرار)، وهذا يوسّع استخدام Skills من التنفيذ إلى التخطيط، وهو ما يهمّ من يبني واجهات بمساعدة الوكلاء.",
+  "original_text": "New skill: /ui-research\n\nAs the models get better at implementation, it's time to take care of the more difficult problems: what to build in the first place.\n\nThis skill researches a problem area for you, looks at the existing patterns, and help you make an informed decision. https://t.co/tfHpou4PoE",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة قابل للاستدعاء من قبل الوكيل"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "تصميم وواجهات",
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 3317,
+   "replies": 58,
+   "reposts": 101,
+   "quotes": 8,
+   "bookmarks": 3682,
+   "views": 93137
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4027",
+  "serial": 4027,
+  "serial_display": "#004027",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2133473547460718606",
+  "source_native_id": "2133473547460718606",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-17T08:05:06Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Antigravity من Google قد تتيح نشر التطبيقات عبر Cloud Run مجانًا",
+  "arabic_summary": "تستعد Google لإضافة ميزة جديدة لمنصة Antigravity تتيح إنشاء التطبيقات ونشرها واستضافتها مباشرة عبر Cloud Run، مع إمكانية استضافة 10 تطبيقات مجانًا. الميزة تتطلب تثبيت إضافات وتفعيل مشروع فوترة على Google Cloud منفصل عن اشتراك Gemini.",
+  "detailed_explanation": "الميزة الجديدة المرتقبة لمنصة Antigravity من Google تتيح للمستخدم إنشاء تطبيقات بالذكاء الاصطناعي، ثم استعراضها وإدارتها، ونشرها واستضافتها سحابيًا مباشرة عبر خدمة Cloud Run، مع حد مجاني يصل إلى 10 تطبيقات.\n\nهذه القدرة مشابهة لما هو متاح حاليًا في Google AI Studio، ما يعني توسيع هذا النمط من سير العمل (من الفكرة إلى النشر) إلى منصة برمجية أخرى.\n\nالملاحظة المهمة التي يثيرها الناشر هي أن الميزة تتطلب تثبيت إضافات وتفعيل مشروع فوترة منفصل على Google Cloud، بدل أن تكون الاستضافة مشمولة ضمن اشتراك Gemini مباشرة، وهي نقطة احتكاك قد تقلل من سلاسة التجربة.",
+  "why_it_matters": "يختصر دورة بناء التطبيق من الفكرة إلى النشر داخل أداة واحدة، لكنه يفرض ربط حساب فوترة منفصل بدل دمجه ضمن اشتراك Gemini.",
+  "original_text": "قوقل تستعد لإضافة ميزة جديدة لمنصة Antigravity، تتيح لك إنشاء التطبيقات ونشرها واستضافتها مباشرة عبر خدمة Cloud Run، مع إمكانية استضافة 10 تطبيقات مجاناً.\n\nالميزة مشابهة للموجودة حالياً في Google AI Studio، وبتسمح لك بـ:\n\nإنشاء التطبيقات باستخدام الذكاء الاصطناعي.\nاستعراض وإدارة تطبيقاتك.\nنشر التطبيقات واستضافتها سحابياً مباشرة.\n\nلكن فيه نقطة تحتاج قوقل تشتغل عليها، وهي أن الميزة تتطلب تثبيت إضافات وتفعيل مشروع فوترة على Google Cloud.\n\nالمفروض بما إني مشترك في Gemini، تكون الاستضافة ضمن اشتراكي مباشرة، حتى لو كان عدد التطبيقات المجانية أقل.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Google",
+   "Antigravity",
+   "Google Cloud",
+   "Google AI Studio"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 9,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 6,
+   "views": 2028
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "قوقل تستعد لإضافة ميزة الإملاء الصوتي مباشرة داخل منصة البرمجة Antigravity.\n\nالميزة الجديدة ما تكتفي بتحويل كلامك إلى نص، بل تسمح بإرسال التسجيل الصوتي الأصلي مع النص إلى Gemini، حتى يفهم طلبك بشكل أفضل.\n\nإضافة ممتازة خصوصاً للبرمجة بأسلوب Vibe Coding، بحيث تقدر تشرح فكرة التطبيق أو التعديلات اللي تبيها بصوتك بدلاً من كتابة الأوامر."
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4028",
+  "serial": 4028,
+  "serial_display": "#004028",
+  "source_type": "x",
+  "source_url": "https://x.com/addyosmani/status/2133682180950032404",
+  "source_native_id": "2133682180950032404",
+  "source_name": "Addy Osmani",
+  "source_site": "x.com",
+  "author": "addyosmani",
+  "published_at": "2026-12-17T21:54:08Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل جديد من Anthropic لأفضل ممارسات استخدام Claude Code",
+  "arabic_summary": "نشرت Anthropic شرحًا تفصيليًا حول كيفية تطوير أسلوب العمل مع Claude Code مع تحسّن النماذج وإطالة مدة جلسات العمل، ويتضمن كيفية إعداد المستودع (repo) بشكل يسمح بالثقة في النتائج التي يعيدها النموذج.",
+  "detailed_explanation": "مع تحسّن قدرات نماذج Claude وإطالة مدة الجلسات التي يمكن أن تعمل فيها بشكل مستقل، تغيّرت طريقة التعامل الأمثل معها داخل Claude Code، وهذا ما تناولته المدونة الجديدة من Anthropic بالتفصيل.\n\nيركّز الشرح على كيفية إعداد المستودع البرمجي (repo) بطريقة تتيح للمطور الوثوق بالنتائج التي يعيدها النموذج بعد جلسات عمل طويلة ومعقدة، وهي مشكلة عملية يواجهها كل من يعتمد على Agent برمجي لمهام تمتد لساعات.\n\nهذا النوع من الأدلة يهم مباشرة كل من يستخدم Claude Code في مهام تطوير حقيقية، إذ يوفر ممارسات محدّثة تتناسب مع الجيل الجديد من قدرات النموذج بدل الاعتماد على عادات قديمة لم تعد مناسبة.",
+  "why_it_matters": "يقدّم إرشادات عملية محدّثة لمن يستخدم Claude Code بكثافة، تساعد في بناء ثقة أكبر بمخرجاته خلال جلسات العمل الطويلة.",
+  "original_text": "RT @ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.\n\nhttps://t.co/uaAnftDy8d",
+  "glossary": [
+   {
+    "term": "Repo",
+    "ar": "مستودع الكود (Repository)"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code",
+   "Anthropic"
+  ],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 9143,
+   "replies": 253,
+   "reposts": 555,
+   "quotes": 132,
+   "bookmarks": 16219,
+   "views": 949440
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2133677663692947473"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4029",
+  "serial": 4029,
+  "serial_display": "#004029",
+  "source_type": "x",
+  "source_url": "https://x.com/addyosmani/status/2133626124265816114",
+  "source_native_id": "2133626124265816114",
+  "source_name": "Addy Osmani",
+  "source_site": "x.com",
+  "author": "addyosmani",
+  "published_at": "2026-12-17T18:11:23Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل Claude لتحويل دورة تطوير البرمجيات إلى نمط AI-native",
+  "arabic_summary": "مقال من Claude يشرح كيف يمكن لفرق الهندسة الانتقال تدريجيًا نحو دورة تطوير برمجيات تعتمد الذكاء الاصطناعي، مستندًا إلى تجربة فريق Claude Code الداخلي. يذكر المقال أن عدد الـ PRs المدمجة تضاعف بين يونيو وسبتمبر، وأن نسبة التراجع عنها انخفضت أكثر من 40%.",
+  "detailed_explanation": "يستند المقال إلى تجربة داخلية حقيقية لفريق Claude Code نفسه، وليس إلى توصيات نظرية، وهذا ما يمنحه قيمة عملية مضاعفة لمن يريد تبنّي نهج مشابه.\n\nالأرقام المذكورة — تضاعف الـ PRs المدمجة وانخفاض نسبة التراجع بأكثر من 40% خلال أشهر قليلة — تدل على أن اعتماد أدوات الذكاء الاصطناعي بعمق في دورة التطوير يمكن أن يحسّن الإنتاجية والجودة معًا، لا أحدهما على حساب الآخر.\n\nبما أن Claude Code من أدوات عزيز الأساسية، فإن مثل هذه الأدلة التوجيهية من المصدر نفسه قد تفيد في تحسين طريقة استخدامه الفعلية.",
+  "why_it_matters": "يقدّم خارطة طريق عملية من فريق يستخدم أدواته على نفسه، وهذا يهمّ أي فريق هندسي يفكر في دمج Claude Code بعمق في سير العمل.",
+  "original_text": "The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the Claude Code codebase more than doubled. The share we had to revert fell by more than 40%. Here's how to start working towards that on your own team. https://t.co/TY0xRnMLkr",
+  "glossary": [
+   {
+    "term": "SDLC",
+    "ar": "دورة حياة تطوير البرمجيات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code",
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 97,
+  "metrics": {
+   "likes": 875,
+   "replies": 61,
+   "reposts": 92,
+   "quotes": 8,
+   "bookmarks": 1259,
+   "views": 58400
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4030",
+  "serial": 4030,
+  "serial_display": "#004030",
+  "source_type": "x",
+  "source_url": "https://x.com/AIatMeta/status/2133686767366586715",
+  "source_native_id": "2133686767366586715",
+  "source_name": "AI at Meta",
+  "source_site": "x.com",
+  "author": "AIatMeta",
+  "published_at": "2026-12-17T22:12:21Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Meta تطلق Muse Realtime Voice نموذج صوت-إلى-صوت على API",
+  "arabic_summary": "أطلقت Meta نموذج Muse Realtime Voice عبر Meta Model API، وهو نموذج محادثة صوتية فورية يفوّض المهام المعقدة لنموذج استدلال ووكيل خلفي نصي، مما يبقي المحادثة مستمرة أثناء معالجة المهام في الخلفية.",
+  "detailed_explanation": "يعتمد النموذج على تصميم مزدوج: طبقة صوتية سريعة تحافظ على استمرارية المحادثة بشكل طبيعي، وطبقة نصية أعمق مسؤولة عن الاستدلال والمهام المعقدة التي قد تحتاج وقتًا أطول، وهذا يحل مشكلة شائعة في أنظمة الصوت التفاعلي وهي التوقف أو التأخر أثناء معالجة طلب معقد.\n\nكونه متاحًا الآن عبر API يعني أن المطورين خارج Meta يمكنهم بناء تطبيقاتهم الصوتية الخاصة بالاعتماد على هذا النموذج، بدل الاقتصار على تجربة محادثة Muse المعروفة مسبقًا.\n\nهذا يهم من يبني تطبيقات صوتية تفاعلية أو agentic voice، إذ يقدّم بديلاً تنافسيًا في سوق نماذج الصوت الفوري بميزة الجمع بين السرعة والقدرة الاستدلالية.",
+  "why_it_matters": "يتيح للمطورين بناء تطبيقات صوتية تفاعلية فورية تجمع بين سرعة الاستجابة الصوتية وقدرة النموذج على تنفيذ مهام agentic معقدة بالتوازي.",
+  "original_text": "RT @shengjia_zhao: We are launching Muse Realtime Voice, the speech-to-speech model that powers voice in Muse on the Meta Model API. It’s a conversational voice model that delegates to a reasoning and agentic text backend, so the conversation keeps going while a Muse model, or your own agent, handles complex tasks in the background. This delivers the combination of realtime audio and top tier performance.\n\nRead our research blog → https://t.co/5wcfa5k74g",
+  "glossary": [
+   {
+    "term": "speech-to-speech",
+    "ar": "نموذج صوت-إلى-صوت"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج",
+   "API/SDK"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Meta",
+   "Muse"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 68,
+  "metrics": {
+   "likes": 146,
+   "replies": 11,
+   "reposts": 23,
+   "quotes": 1,
+   "bookmarks": 23,
+   "views": 10698
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "http://research.meta.ai/blog/muse-realtime-voice"
+  ],
+  "quoted": null,
+  "cluster_id": "muse-voice",
+  "also_reported": [
+   {
+    "author": "AIatMeta",
+    "url": "https://x.com/AIatMeta/status/2133676617226723754"
+   },
+   {
+    "author": "AIatMeta",
+    "url": "https://x.com/AIatMeta/status/2133641181951345142"
+   },
+   {
+    "author": "AIatMeta",
+    "url": "https://x.com/AIatMeta/status/2133627662203855283"
+   },
+   {
+    "author": "AIatMeta",
+    "url": "https://x.com/AIatMeta/status/2133626130967965841"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4031",
+  "serial": 4031,
+  "serial_display": "#004031",
+  "source_type": "x",
+  "source_url": "https://x.com/venturetwins/status/2133614542450311564",
+  "source_native_id": "2133614542450311564",
+  "source_name": "Justine Moore",
+  "source_site": "x.com",
+  "author": "venturetwins",
+  "published_at": "2026-12-17T17:25:22Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Hedra تطلق mINT إطارًا لتفسير آلية النماذج العالمية",
+  "arabic_summary": "أطلقت Hedra إطار عمل باسم mINT لتفسير الآلية الداخلية لنماذج العالم (world models)، يساعد على فهم التمثيلات الداخلية لهذه النماذج لأغراض التدريب والتأكد من أمان نشرها في الأنظمة المستقلة. استُخدم الإطار لتحديد المكونات المسؤولة عن التعميم بين البيئات في مهمة تلاعب روبوتي.",
+  "detailed_explanation": "يصف المنشور mINT بأنه أول إطار للتفسير الآلي (mechanistic interpretability) مخصص لنماذج العالم، وهو مجال بحثي يسعى لفهم كيف تمثل الشبكات العصبية المعلومات داخليًا بدل التعامل معها كصندوق أسود.\n\nفي تجربة على مهمة تلاعب روبوتي، استُخدم الإطار لتحديد المكونات الداخلية المسؤولة عن التعميم بين البيئات المختلفة والتماسك الفيزيائي، ثم استُخدم تعديل تنشيط الأوزان أثناء التشغيل (دون إعادة تدريب) لتمكين تكيّف وقت الاختبار. هذا النوع من الأبحاث يخدم سلامة الأنظمة المستقلة ويُعد خطوة بحثية بعيدة عن الاستخدام اليومي المباشر.",
+  "why_it_matters": "فتح الصندوق الأسود لنماذج العالم يساعد الباحثين على فهم سلوكها الداخلي قبل الاعتماد عليها في أنظمة مستقلة حساسة مثل الروبوتات.",
+  "original_text": "RT @hedra_labs: Today we're launching Hedra mINT, the world's first mechanistic interpretability framework for world models.\n\nUnderstanding world models' internal representations is critical for efficient pre- and post-training, and for ensuring they are safe to deploy in autonomous systems.\n\nIn a robotic manipulation task, we used mINT to identify the core components of the world model responsible for cross-environment generalization and physical coherence during rollouts. We then used online weight activation, with no retraining, to enable test-time adaptation.\n\nAn autonomous swarm used mINT to probe the inner workings of our models. Watch to learn what we found ↓",
+  "glossary": [
+   {
+    "term": "Mechanistic Interpretability",
+    "ar": "التفسير الآلي للنماذج"
+   },
+   {
+    "term": "World Model",
+    "ar": "نموذج العالم"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "روبوتات وعتاد",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Hedra",
+   "mINT"
+  ],
+  "change_types": [
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 89,
+  "metrics": {
+   "likes": 781,
+   "replies": 126,
+   "reposts": 99,
+   "quotes": 104,
+   "bookmarks": 206,
+   "views": 260900
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4032",
+  "serial": 4032,
+  "serial_display": "#004032",
+  "source_type": "x",
+  "source_url": "https://x.com/AnthropicAI/status/2133613460378243115",
+  "source_native_id": "2133613460378243115",
+  "source_name": "Anthropic",
+  "source_site": "x.com",
+  "author": "AnthropicAI",
+  "published_at": "2026-12-17T17:21:04Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Anthropic تطلق Claude Conjectures لاكتشافات بيولوجية جزيئية",
+  "arabic_summary": "استخدمت Anthropic نموذج Claude لتوليد عشرات الآلاف من الفرضيات العلمية المرشّحة في مجال البيولوجيا الجزيئية، وتنشر الآن أول عدة مئات منها. كما تخصّص تمويلًا يصل إلى 100 مليون دولار كمنح للعلماء لاختبار هذه الفرضيات ميدانيًا.",
+  "detailed_explanation": "تطرح Anthropic هنا تجربة تتجاوز الاستخدام المعتاد لـ Claude كمساعد كتابة أو برمجة، إذ وظّفته لتوليد فرضيات علمية قابلة للاختبار في مجال البيولوجيا الجزيئية، وهو مجال يتطلب عادة خبرة بشرية متخصصة عميقة.\n\nالخطوة الأهم هنا ليست توليد الفرضيات بحد ذاته، بل ربطها بتمويل فعلي يصل إلى 100 مليون دولار لتشجيع علماء حقيقيين على اختبارها، مما يحوّل الفكرة من تجربة تقنية إلى مسار بحثي علمي قابل للتحقق.\n\nهذا النوع من الإعلانات يهم عزيز بوصفه مؤشرًا على اتجاه الشركات الكبرى نحو تسخير النماذج في مهام بحثية متقدمة، لا مجرد مهام إنتاجية يومية.",
+  "why_it_matters": "يوضّح استخدامًا بحثيًا عمليًا للنماذج اللغوية في تسريع الاكتشاف العلمي بدل كونها مجرد أداة إنتاجية.",
+  "original_text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://t.co/Yfx1KLsmJ2",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Anthropic",
+   "Claude"
+  ],
+  "change_types": [
+   "Research Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 21002,
+   "replies": 876,
+   "reposts": 2783,
+   "quotes": 1435,
+   "bookmarks": 5842,
+   "views": 3721868
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://www.anthropic.com/conjectures"
+  ],
+  "quoted": null,
+  "cluster_id": "claude-conjectures",
+  "also_reported": [
+   {
+    "author": "claudeai",
+    "url": "https://x.com/claudeai/status/2133614049317257431"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4033",
+  "serial": 4033,
+  "serial_display": "#004033",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2133639418737291736",
+  "source_native_id": "2133639418737291736",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-17T19:04:13Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل إعداد التفويض الموحّد للإضافات في ChatGPT للشركات",
+  "arabic_summary": "شرح خطوات تفعيل ميزة Managed Authorization للإضافات (Plugins) في ChatGPT للمسؤولين عبر إعدادات مساحة العمل، وهي الآن في مرحلة تجريبية (Beta) لخطط ChatGPT Business وEnterprise.",
+  "detailed_explanation": "تشرح هذه التدوينة الخطوات العملية لتفعيل ميزة التفويض الموحّد (Managed Authorization) للإضافات المدعومة داخل ChatGPT، وذلك عبر الذهاب إلى إعدادات مساحة العمل، ثم قسم الإضافات، واختيار إضافة مدعومة، ثم تفعيل الإعداد ضمن خيار Managed Authorization.\n\nالميزة متاحة حاليًا في مرحلة Beta لكل من خطط ChatGPT Business وEnterprise، وتهدف لتبسيط عملية ربط الفرق بالإضافات المختلفة دون الحاجة لتسجيل دخول منفصل لكل عضو.\n\nهذا يرتبط مباشرة بتجربة استخدام ChatGPT وCodex في بيئة الفرق والمؤسسات، إذ يقلل الاحتكاك الإداري في تفعيل الأدوات والإضافات المرتبطة بهما.",
+  "why_it_matters": "يسهّل على مسؤولي الفرق في المؤسسات ربط أدوات الفريق بالإضافات دون إعدادات تسجيل دخول متكررة، وهذا يمسّ ChatGPT وCodex كأدوات يستخدمها عزيز.",
+  "original_text": "RT @DaniyalMohaa: Here’s how admins can set it up for their teams.\n\nGo to Workspace settings → Plugins, choose a supported plugin, then select Set up under Managed authorization.\n\nNow in beta on all ChatGPT Business and Enterprise plans.\nhttps://t.co/8DtpSn9B7w https://t.co/7QMkB5cd0x",
+  "glossary": [
+   {
+    "term": "Managed Authorization",
+    "ar": "التفويض الموحّد المُدار"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "أعمال وإدارة",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Codex"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 63,
+  "metrics": {
+   "likes": 56,
+   "replies": 3,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 43,
+   "views": 32156
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://help.openai.com/articles/20001751"
+  ],
+  "quoted": null,
+  "cluster_id": "c2",
+  "also_reported": [
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2133639411166494902"
+   },
+   {
+    "author": "OpenAIDevs",
+    "url": "https://x.com/OpenAIDevs/status/2133639395102343309"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4034",
+  "serial": 4034,
+  "serial_display": "#004034",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+  "source_native_id": "2133690825628688765",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-17T22:28:29Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إضافة Exa للبحث الوكيلي على الويب في ChatGPT وCodex",
+  "arabic_summary": "إضافة (Plugin) من Exa AI Labs تمنح ChatGPT وCodex قدرة بحث وكيلي (Agentic) أعمق على الويب. كما طوّر فريق Exa باستخدام نماذج OpenAI معيار ATLAS لقياس كفاءة الوكلاء في العثور على إجابات صحيحة عبر الإنترنت.",
+  "detailed_explanation": "أطلقت Exa AI Labs إضافة (Plugin) تتكامل مع ChatGPT وCodex لتزويدهما بقدرة بحث وكيلي (Agentic Web Search) على الإنترنت، أي بحث يقوم به الوكيل بشكل مستقل وتكراري بدلاً من استعلام بسيط واحد.\n\nإلى جانب الإضافة، طوّر فريق Exa بقيادة jeeyoungk باستخدام نماذج OpenAI معيارًا جديدًا يُسمى ATLAS، مخصصًا لقياس مدى كفاءة الوكلاء (Agents) في العثور على إجابات دقيقة عبر الويب.\n\nهذا التطور يهم مباشرة مستخدمي ChatGPT وCodex ممن يعتمدون على البحث الوكيلي في عملهم، إذ يوفر أداة بحث أقوى بالإضافة إلى معيار موضوعي لقياس جودة هذا النوع من الأداء.",
+  "why_it_matters": "يوسّع هذا التكامل قدرة ChatGPT وCodex، وهما من أدوات عزيز، على البحث الذكي في الويب، مع توفر معيار جديد لقياس جودة هذه القدرة.",
+  "original_text": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw",
+  "glossary": [
+   {
+    "term": "Agentic Web Search",
+    "ar": "بحث وكيلي على الويب"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "معيار قياس"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "ChatGPT",
+   "Codex",
+   "Exa AI Labs",
+   "ATLAS"
+  ],
+  "change_types": [
+   "New Integration",
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 473,
+   "replies": 69,
+   "reposts": 40,
+   "quotes": 23,
+   "bookmarks": 147,
+   "views": 47716
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4035",
+  "serial": 4035,
+  "serial_display": "#004035",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2133617725402657095",
+  "source_native_id": "2133617725402657095",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-17T17:38:01Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Landmark: نموذج جديد لاستخراج البيانات من المستندات بسرعة أعلى",
+  "arabic_summary": "أطلقت Landbase نموذج Landmark المتخصص في استخراج البيانات المهيكلة من المستندات. النموذج لا يولّد نصًا بل يعيد سجلات نظيفة مع تحديد مصدر كل قيمة، ما يجعل عملية الاستخراج أسرع وأرخص من استخدام نماذج اللغة التقليدية لهذه المهمة.",
+  "detailed_explanation": "تقول Landbase إن نموذجها الجديد Landmark مصمم خصيصًا لاستخراج البيانات المهيكلة من المستندات، بدلًا من استخدام نماذج اللغة الكبيرة التي تعيد كتابة البيانات الموجودة أصلًا في المستند كنص جديد.\n\nبحسب المنشور المقتبس، النموذج أسرع بخمسين ضعفًا في اختبارهم الخاص، وأرخص بما يصل إلى 190 ضعفًا من حيث تكلفة المدخلات، لأن المخرجات لا تتضمن توليد نص فعليًا فتكون بلا تكلفة إضافية.\n\nهذا النوع من النماذج المتخصصة يمثل اتجاهًا مقابل الاعتماد الكامل على LLM عام في كل مهمة، خصوصًا في حالات استخراج البيانات من الفواتير والعقود والنماذج المملوءة.",
+  "why_it_matters": "يقدّم بديلًا متخصصًا لمهمة استخراج البيانات بدل الاعتماد على LLM عام، وهو ما يهم من يبني أنظمة معالجة مستندات.",
+  "original_text": "Document extraction just got 50x faster.\n\nLandbase just launched Landmark. You tell it what to find, and it returns clean records with the exact spot each value came from.\n\nIt writes no text, so output tokens are free. https://t.co/APZVuiBGNn",
+  "glossary": [
+   {
+    "term": "Structured Extraction",
+    "ar": "استخراج بيانات مهيكلة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Landbase",
+   "Landmark"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 57,
+  "metrics": {
+   "likes": 28,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 33,
+   "views": 3501
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "You're paying LLMs to retype data already in your documents.\n\nToday Landbase is launching Landmark, the first System One model for {struct}ured extraction. \nEvery record in one call, no text generated.\n\n- 50x faster in our benchmark\n- Up to 190x cheaper on input\n- Output tokens are free\n\nReply if you spot all the Easter eggs in the video (3 hidden QR codes)."
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4036",
+  "serial": 4036,
+  "serial_display": "#004036",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2133636309348704465",
+  "source_native_id": "2133636309348704465",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-17T18:51:51Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "محاكاة إعصار (تورنيدو) متقدمة بالمتصفح عبر GPT-6.3",
+  "arabic_summary": "بنى مطور محاكاة فيزيائية لإعصار (تورنيدو) داخل المتصفح، معتمدًا على GPT-6.3 لاستكشاف فيزياء الغلاف الجوي ومحاكاة قوى الدوران والرياح التي تصل إلى 270 كم/س. المشروع مفتوح المصدر.",
+  "detailed_explanation": "استعان مطور بنموذج GPT-6.3 لإجراء بحث متعمق في فيزياء الغلاف الجوي، بهدف بناء محاكاة واقعية لإعصار (تورنيدو) تعمل بالكامل داخل متصفح الويب.\n\nتشمل المحاكاة تمثيل قوى الرياح الصاعدة الدوارة العنيفة، وانخفاضات الضغط الجوي، ورياحًا تصل سرعتها إلى 270 كيلومترًا في الساعة، ووُصفت بأنها الأكثر تقدمًا من نوعها على الويب.\n\nالمشروع متاح كمصدر مفتوح، مما يتيح للمطورين الاطلاع على الكود والتقنيات المستخدمة في بناء هذا النوع من المحاكاة الفيزيائية المعقدة باستخدام الذكاء الاصطناعي كأداة بحث وتوليد كود.",
+  "why_it_matters": "مثال إضافي على استخدام GPT-6.3 في مهام محاكاة فيزيائية معقدة ومفتوحة المصدر، يفيد مطوري الألعاب والمحاكاة العلمية.",
+  "original_text": "RT @BlendiByl: this is the most advanced tornado sim ever built on the browser\n\ngpt 6.3 went deep into atmospheric physics research to simulate the forces inside a tornado, from violent rotating updrafts to pressure drops and winds reaching 270 km/h\n\nopen source: https://t.co/EUgWwzB7HM https://t.co/VDzBGbVwVp",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GPT-6.3"
+  ],
+  "change_types": [
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 92,
+  "metrics": {
+   "likes": 934,
+   "replies": 32,
+   "reposts": 56,
+   "quotes": 26,
+   "bookmarks": 592,
+   "views": 80111
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://patch.gg/blendi/supercell"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4037",
+  "serial": 4037,
+  "serial_display": "#004037",
+  "source_type": "x",
+  "source_url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+  "source_native_id": "2133640119160598638",
+  "source_name": "ClaudeDevs",
+  "source_site": "x.com",
+  "author": "ClaudeDevs",
+  "published_at": "2026-12-17T19:07:00Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "كيف يستعمل فريق Claude Code نظام Artifacts داخليًا",
+  "arabic_summary": "نشرت Anthropic مقالًا يشرح كيف يستخدم فريق Claude Code ميزة Artifacts لاختبار الفرضيات، وحسم قرارات التصميم، ومتابعة مؤشرات الأداء الحية، وإدارة قائمة مراجعة تُحدّث نفسها تلقائيًا. المقال يعرض أمثلة فعلية ومعايير اختيار ما يُحتفظ به من هذه الـ Artifacts.",
+  "detailed_explanation": "المقال يوضّح أن فريق Claude Code لا يستخدم Artifacts فقط كمخرجات عرض، بل كأداة عمل داخلية: بناء نماذج أولية لاختبار فرضية معينة، عرض خيارات تصميم بديلة لاتخاذ قرار أسرع، لوحات لمتابعة مؤشرات الأداء (KPIs) بشكل حي، وقوائم مراجعة تتحدّث ذاتيًا بدل تحديثها يدويًا.\n\nهذا يهمّ من يستخدم Claude Code لأنه يفتح أفقًا لاستغلال Artifacts في سير عمل حقيقي بدل الاكتفاء باستخدامها لعرض كود أو نص بسيط، وقد يلهم طرقًا جديدة لتنظيم المشاريع والمتابعة.",
+  "why_it_matters": "يكشف استخدامًا عمليًا داخليًا لأداة يعتمد عليها عزيز، ويقدّم نمط عمل قابلًا للتطبيق في إدارة المشاريع والمراجعات عبر Claude Code.",
+  "original_text": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:\n\nhttps://t.co/He32hFS4xi",
+  "glossary": [
+   {
+    "term": "Artifacts",
+    "ar": "عناصر عمل تفاعلية داخل Claude"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة",
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Claude Code",
+   "Anthropic"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2869,
+   "replies": 76,
+   "reposts": 157,
+   "quotes": 33,
+   "bookmarks": 4667,
+   "views": 421040
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4038",
+  "serial": 4038,
+  "serial_display": "#004038",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2133472918101172669",
+  "source_native_id": "2133472918101172669",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-17T08:02:36Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Antigravity من Google تضيف الإملاء الصوتي لمنصة البرمجة",
+  "arabic_summary": "تستعد Google لإضافة ميزة إملاء صوتي داخل منصة البرمجة Antigravity، بحيث تُرسَل التسجيلات الصوتية الأصلية مع النص المحوّل إلى Gemini لفهم الطلب بشكل أفضل، وهو ما يخدم أسلوب البرمجة بالوصف الصوتي المعروف بـ Vibe Coding.",
+  "detailed_explanation": "الميزة الجديدة في Antigravity لا تكتفي بتحويل كلام المستخدم إلى نص، بل ترسل التسجيل الصوتي الأصلي مع النص المستخرج إلى Gemini معًا، بحيث يفهم النموذج السياق والنبرة بشكل أدق من النص وحده.\n\nهذا يخدم بشكل مباشر أسلوب البرمجة المعروف بـ Vibe Coding، حيث يشرح المطور فكرة التطبيق أو التعديلات المطلوبة بصوته بدل كتابة أوامر دقيقة، ما يسرّع التكرار ويقلل الاحتكاك في بداية المشروع.\n\nكونها ميزة داخل منصة برمجية تستخدم Gemini، فهي تمتد لتخدم تجربة البرمجة بالذكاء الاصطناعي ككل لا مجرد الإملاء النصي التقليدي.",
+  "why_it_matters": "يتيح شرح فكرة التطبيق أو طلب التعديلات بالصوت مباشرة بدل كتابتها، ما يسرّع تفاعل المطور مع أداة البرمجة بالذكاء الاصطناعي.",
+  "original_text": "قوقل تستعد لإضافة ميزة الإملاء الصوتي مباشرة داخل منصة البرمجة Antigravity.\n\nالميزة الجديدة ما تكتفي بتحويل كلامك إلى نص، بل تسمح بإرسال التسجيل الصوتي الأصلي مع النص إلى Gemini، حتى يفهم طلبك بشكل أفضل.\n\nإضافة ممتازة خصوصاً للبرمجة بأسلوب Vibe Coding، بحيث تقدر تشرح فكرة التطبيق أو التعديلات اللي تبيها بصوتك بدلاً من كتابة الأوامر.",
+  "glossary": [
+   {
+    "term": "Vibe Coding",
+    "ar": "البرمجة بالوصف الحر (Vibe Coding)"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Google",
+   "Antigravity",
+   "Gemini"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 31,
+  "metrics": {
+   "likes": 4,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 1,
+   "bookmarks": 1,
+   "views": 2787
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "antigravity-dictation",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4039",
+  "serial": 4039,
+  "serial_display": "#004039",
+  "source_type": "x",
+  "source_url": "https://x.com/claudeai/status/2133640163351777650",
+  "source_native_id": "2133640163351777650",
+  "source_name": "Claude",
+  "source_site": "x.com",
+  "author": "claudeai",
+  "published_at": "2026-12-17T19:07:10Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Claude Platform تطرح ميزة عدم الاحتفاظ بالبيانات للشركات",
+  "arabic_summary": "أعلنت Claude أن الشركات التي تبني منتجات على Claude Platform يمكنها الآن تفعيل خاصية Zero Data Retention لعملائها المؤهلين، ضمن حزمة Enterprise Frontier Safeguards، وهي متاحة الآن في نسخة تجريبية عامة.",
+  "detailed_explanation": "هذه الميزة موجهة للشركات التي تبني حلولًا فوق Claude Platform وتحتاج أن تطمئن عملاءها بأن بياناتهم لا تُحفظ أو تُستخدم لتدريب النماذج، وهو شرط شائع في القطاعات الحساسة كالتمويل والصحة.\n\nكونها جزءًا من حزمة أوسع تسمى Enterprise Frontier Safeguards يشير إلى أن Anthropic تبني طبقة كاملة من ضمانات الأمان والامتثال للعملاء المؤسسيين، لا مجرد ميزة منفردة.\n\nيهم عزيز بوصفه مستخدمًا لـ Claude، خصوصًا إن كان يبني أو ينصح ببناء منتجات فوق المنصة تحتاج ضمانات خصوصية للعملاء النهائيين.",
+  "why_it_matters": "خطوة تخص الخصوصية والامتثال تهم أي شركة تبني منتجات على منصة Claude وتحتاج ضمانات تعاقدية بشأن البيانات.",
+  "original_text": "Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\n\nRead more: https://t.co/O0o1v1Z88H",
+  "glossary": [
+   {
+    "term": "Zero Data Retention",
+    "ar": "عدم الاحتفاظ بالبيانات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "أمن سيبراني",
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "change_types": [
+   "New Feature",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 3010,
+   "replies": 193,
+   "reposts": 171,
+   "quotes": 58,
+   "bookmarks": 1220,
+   "views": 298850
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4040",
+  "serial": 4040,
+  "serial_display": "#004040",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdullah4AI/status/2133666166715351275",
+  "source_native_id": "2133666166715351275",
+  "source_name": "Abdullah4AI | عبدالله الرشودي",
+  "source_site": "x.com",
+  "author": "Abdullah4AI",
+  "published_at": "2026-12-17T20:50:30Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Claude Code على سطح المكتب يرد أثناء العمل دون توقف المهمة",
+  "arabic_summary": "أضافت Anthropic ميزة جديدة لتطبيق Claude Code على الكمبيوتر تتيح للمستخدم سؤال الأداة عن تقدّم العمل أو إضافة طلب جديد أثناء تنفيذ المهمة، دون انتظار انتهاء العملية الجارية مثل الاختبارات. الميزة تصل تدريجيًا لمستخدمي التطبيق.",
+  "detailed_explanation": "تتيح الميزة الجديدة في Claude Code لسطح المكتب للمستخدم التفاعل مع الأداة أثناء تنفيذها لمهمة طويلة، مثل تشغيل اختبارات على الكود، فبدلًا من الانتظار حتى انتهاء العملية بالكامل، يمكن سؤال Claude عن مدى تقدّم العمل أو إضافة طلب تعديل جديد مثل تغيير لون زر في الواجهة.\n\nهذا يحل مشكلة شائعة في أدوات الـAgent البرمجية حيث يضطر المستخدم للانتظار دون أي تفاعل حتى تكتمل المهمة الجارية، ما يقطع سير العمل ويبطئ التكرار السريع.\n\nالميزة تُطرح تدريجيًا، وتتطلب تحديث التطبيق للاستفادة منها.",
+  "why_it_matters": "يحسّن تجربة الانتظار الطويل أثناء مهام البرمجة المعقدة، ويتيح تدخلًا فوريًا بدل التوقف الكامل حتى انتهاء المهمة.",
+  "original_text": "💻 الحين Claude Code على الكمبيوتر يرد عليك بدون ما يوقف شغله\n\n🧪 لو سألته وين وصلت وهو يختبر الكود ما عاد تنتظر لين تخلص الاختبارات\n\n🎨 وتقدر تضيف طلب بنص الشغل مثل تغيير لون زر بالصفحة الرئيسية\n\n🔄 الميزة بدت توصل تدريجيًا فحدّث التطبيق",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code",
+   "Anthropic"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 53,
+  "metrics": {
+   "likes": 31,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 17,
+   "views": 4022
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app. https://t.co/XxuaRN7kf3"
+  },
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2133656801111679125"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4041",
+  "serial": 4041,
+  "serial_display": "#004041",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2133721553296667107",
+  "source_native_id": "2133721553296667107",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-18T00:30:35Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GitHub يستعرض ميزات جديدة لـ Actions وCopilot",
+  "arabic_summary": "نشر GitHub حلقة تعريفية بميزات جديدة تشمل إتاحة سير العمل الوكيلي (agentic workflows) بشكل عام في GitHub Actions، ومستويات جهد إضافية في مراجعة الكود عبر Copilot، وحالات أوضح للمشكلات (issues)، إضافة إلى موصّلات (Connectors) وميزة تجريبية تسمى Copilot dreaming.",
+  "detailed_explanation": "الميزة الأبرز هي أن سير العمل الوكيلي (Agentic Workflows) أصبح متاحًا بشكل عام (General Availability) ضمن GitHub Actions، ما يعني خروجه من مرحلة التجربة إلى الاستخدام الإنتاجي الكامل.\n\nكما أضيفت مستويات جهد (effort levels) متعددة لمراجعة الكود عبر Copilot، تتيح للمستخدم التحكم بعمق المراجعة، إلى جانب تحسينات في وضوح حالات المشكلات (issue statuses) وإضافة موصّلات (Connectors) وميزة تجريبية باسم Copilot dreaming.",
+  "why_it_matters": "هذه الميزات تمسّ مباشرة أدوات GitHub وCopilot المستخدمة فعليًا في سير عمل المطورين، خصوصًا إتاحة سير العمل الوكيلي بشكل عام (GA).",
+  "original_text": "Have you tried these new GitHub features? Get tips from the people who built them.\n\n• Agentic workflows, now generally available in GitHub Actions\n• More effort levels in Copilot code review\n• Clearer issue statuses\n• Connectors, Copilot dreaming, and more\n\nWatch the Changelog now ▶️",
+  "glossary": [
+   {
+    "term": "Agentic Workflows",
+    "ar": "سير عمل وكيلي"
+   },
+   {
+    "term": "Connectors",
+    "ar": "موصّلات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "Copilot"
+  ],
+  "change_types": [
+   "General Availability",
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 58,
+  "metrics": {
+   "likes": 56,
+   "replies": 18,
+   "reposts": 4,
+   "quotes": 5,
+   "bookmarks": 10,
+   "views": 16085
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4042",
+  "serial": 4042,
+  "serial_display": "#004042",
+  "source_type": "x",
+  "source_url": "https://x.com/ollama/status/2133625030491975831",
+  "source_native_id": "2133625030491975831",
+  "source_name": "ollama",
+  "source_site": "x.com",
+  "author": "ollama",
+  "published_at": "2026-12-17T18:07:02Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج EmbeddingGemma الطبي المفتوح متاح على Ollama",
+  "arabic_summary": "أتاح Ollama تشغيل نموذج EmbeddingGemma for Biomedicine من Google DeepMind، وهو نموذج تضمين مفتوح مخصص للنصوص والصور الطبية، يمكّن من البحث عبر الملاحظات السريرية والتقارير والصور الطبية مجتمعة في مكان واحد ومحليًا على جهاز المستخدم.",
+  "detailed_explanation": "النموذج هو نموذج تضمين (embedding) مفتوح متخصص في النصوص والصور الطبية، يُستخدم لتحويل البيانات السريرية إلى تمثيلات رقمية تمكّن من البحث الدلالي عبر الملاحظات السريرية والتقارير والصور الطبية معًا في نظام واحد.\n\nكونه متاحًا للتشغيل على عتاد المستخدم الخاص عبر Ollama يجعله خيارًا مناسبًا لبناء حلول RAG طبية تحافظ على خصوصية البيانات الحساسة دون الاعتماد على خدمات سحابية خارجية.",
+  "why_it_matters": "يتيح للمطورين في المجال الطبي بناء أنظمة بحث واسترجاع محلية (RAG) على بيانات حساسة دون إرسالها لسحابة خارجية، وهذا مباشرة عبر أداة Ollama المستخدمة فعليًا.",
+  "original_text": ".@GoogleDeepMind's EmbeddingGemma for Biomedicine is now on Ollama.\n\nAn open embedding model for medical text and images. Use it to search across clinical notes, reports, and scans in one place.\n\nRun it on your own hardware.\n\nollama pull embeddinggemma-biomed",
+  "glossary": [
+   {
+    "term": "Embedding",
+    "ar": "تضمين"
+   },
+   {
+    "term": "RAG",
+    "ar": "التوليد المعزز بالاسترجاع"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "صحة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Ollama",
+   "Google DeepMind"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 112,
+   "replies": 14,
+   "reposts": 9,
+   "quotes": 2,
+   "bookmarks": 34,
+   "views": 9572
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4043",
+  "serial": 4043,
+  "serial_display": "#004043",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2133618005741645871",
+  "source_native_id": "2133618005741645871",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-17T17:39:07Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Perplexity for Engineering كوكيل برمجة موحّد",
+  "arabic_summary": "أطلقت Perplexity منتجًا جديدًا باسم Perplexity for Engineering يحوّل أداتها إلى Agent برمجي يعمل عبر بيئات التطوير المحلية والأجهزة البعيدة والسحابة من مساحة عمل واحدة. يدير النظام عدة نماذج متقدمة ووكلاء دائمين (Teammates) في آن واحد.",
+  "detailed_explanation": "المنتج الجديد يدمج تنسيق النماذج المتقدمة (frontier models) مع وكلاء دائمين يُطلق عليهم Teammates ضمن مساحة عمل واحدة، ويعمل عبر ثلاث بيئات: بيئات التطوير المحلية، الأجهزة البعيدة، والسحابة.\n\nهذا الإطلاق يأتي استكمالًا لتجربة داخلية أعلن عنها فريق الشركة نفسه، حيث استُخدم هذا النظام لإنتاج غالبية التعديلات البرمجية الداخلية قبل طرحه للعموم.",
+  "why_it_matters": "يمثل دخول Perplexity رسميًا إلى سوق أدوات البرمجة الوكيلية المنافسة لأدوات مثل Cursor وCopilot، وهو تحول استراتيجي لشركة كانت معروفة بمحرك البحث فقط.",
+  "original_text": "Introducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace. https://t.co/yOxNzYSszE",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   },
+   {
+    "term": "Teammates",
+    "ar": "زملاء وكلاء دائمون"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Perplexity"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 96,
+  "metrics": {
+   "likes": 1561,
+   "replies": 156,
+   "reposts": 124,
+   "quotes": 161,
+   "bookmarks": 531,
+   "views": 246312
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "perplexity-coding-agent",
+  "also_reported": [
+   {
+    "author": "perplexity_ai",
+    "url": "https://x.com/perplexity_ai/status/2133622273936359640"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4044",
+  "serial": 4044,
+  "serial_display": "#004044",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2133505107471876466",
+  "source_native_id": "2133505107471876466",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-17T10:10:30Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Apify تشرح فروق مستويات تمكين الوكلاء من تصفح المواقع",
+  "arabic_summary": "تقارن Apify بين ثلاث طرق للسماح للذكاء الاصطناعي بقراءة موقع ويب: النسخ اليدوي، ترك الوكيل يتصفح فيُحظر ويختلق إجابات، أو تزويد الوكيل بأدوات Apify مباشرة.",
+  "detailed_explanation": "المنشور يصف ثلاثة مستويات للتعامل مع مهمة قراءة موقع ويب بالذكاء الاصطناعي: النسخ اليدوي للمحتوى في المحادثة، أو ترك الـ Agent يتصفح الموقع مباشرة وقد يتعرض للحظر فيختلق إجابة غير صحيحة، أو تزويد الـ Agent بأدوات متخصصة من Apify للتعامل مع هذه المهمة بشكل موثوق.\n\nالفائدة العملية هنا لمن يبني أنظمة Agent تعتمد على استخراج بيانات من الويب، حيث يحذر المنشور ضمنيًا من مشكلة شائعة وهي أن الوكلاء قد يقدمون إجابات مختلقة حين يُحظر وصولهم بدل الاعتراف بالفشل.",
+  "why_it_matters": "يوضح فرقًا عمليًا مهمًا في بناء Agent يحتاج قراءة الويب: الاعتماد على التصفح المباشر قد يؤدي لإجابات ملفّقة إذا حُظر الوصول.",
+  "original_text": "How to get your AI to read a website, by seniority:\n\nJunior copy-pastes the page into the chat.\nMid lets the agent browse, it gets blocked and makes up the answer.\nSenior gives the agent Apify tools and takes a break.\n\nWhich one are you? https://t.co/cMi2TvjYMG",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Apify"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 31,
+  "metrics": {
+   "likes": 5,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 617
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4045",
+  "serial": 4045,
+  "serial_display": "#004045",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2133643436830151111",
+  "source_native_id": "2133643436830151111",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-17T19:20:11Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "رأي: ميزة ZDR في Claude قد تضعف جدوى عتاد الذكاء الاصطناعي المحلي",
+  "arabic_summary": "يطرح الكاتب أن ميزة Zero Data Retention في Claude تتيح للشركات استخدام الخدمة السحابية دون الاحتفاظ ببياناتها، مما يقلل من الحاجة لشراء عتاد محلي بدافع حماية الخصوصية. يتساءل عن جدوى الاستثمار في الأجهزة المحلية في ظل هذا التطور.",
+  "detailed_explanation": "ميزة Zero Data Retention (ZDR) تعني أن مزود الخدمة لا يحتفظ بأي نسخة من بيانات العميل بعد معالجتها، وهذا يفكك أحد أهم المبررات التقليدية لشراء عتاد محلي باهظ الثمن، وهو الحفاظ على البيانات الحساسة بعيدًا عن السحابة.\n\nالمنشور رأي وليس بحثًا، لكنه يفتح نقاشًا عمليًا حول جدوى الإنفاق على بنية تحتية محلية حين تقدم الخدمات السحابية ضمانات خصوصية مكافئة دون تكلفة العتاد وصيانته.",
+  "why_it_matters": "يطرح سؤالًا استراتيجيًا للشركات التي استثمرت في بنية تحتية محلية بدافع الخصوصية، وقد يغيّر حساباتها المستقبلية.",
+  "original_text": "عتاد الذكاء الاصطناعي المحلي قد يتحول إلى استثمار خاسر!\n\nClaude يتيح للشركات خدمة عملائها المؤهلين دون الاحتفاظ ببياناتهم (ZDR)، مما يضعف مبرر الشراء لأجل الخصوصية.\n\nكم دفعت على جهازك؟ وهل ندمت؟",
+  "glossary": [
+   {
+    "term": "Zero Data Retention (ZDR)",
+    "ar": "عدم الاحتفاظ بالبيانات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة",
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Claude"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 14,
+   "replies": 6,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 2044
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:\n\nhttps://t.co/He32hFS4xi"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4046",
+  "serial": 4046,
+  "serial_display": "#004046",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2133475558789112203",
+  "source_native_id": "2133475558789112203",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-17T08:13:05Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "غوغل تطلق Gemini Live Duplex 1 بمحادثة صوتية متزامنة",
+  "arabic_summary": "أعلنت غوغل عن أول نموذج لديها بتقنية Full Duplex يمكنه الرؤية والاستماع والتحدث في آن واحد، وتصدّر مؤشر Artificial Analysis لتحويل الكلام إلى كلام عند إطلاقه.",
+  "detailed_explanation": "يذكر المنشور أن غوغل أطلقت Gemini Live Duplex 1، وهو أول نموذج لديها يعمل بتقنية Full Duplex، أي أنه يستطيع الرؤية والاستماع والتحدث في الوقت نفسه بدلًا من انتظار دور المستخدم لينتهي قبل الرد.\n\nيشير المنشور أيضًا إلى أن النموذج تصدّر المركز الأول عند إطلاقه في مؤشر Artificial Analysis لتحويل الكلام إلى كلام (Speech to Speech)، وهو مقياس مستقل يقارن أداء النماذج الصوتية.",
+  "why_it_matters": "يمثل تقدمًا في قدرة النماذج على التفاعل الصوتي اللحظي المتزامن بدل التبادل التقليدي بالأدوار، وهو عنصر أساسي في المساعدات الصوتية المستقبلية.",
+  "original_text": "RT @CodeByPoonam: Google is on 🔥\n\nThey just introduced Gemini Live Duplex 1, their first full duplex model that can see, listen, and talk at the same time.\n\nAnd it’s debuting at #1 on the Artificial Analysis Speech to Speech Index. https://t.co/6Gx5ami3rN",
+  "glossary": [
+   {
+    "term": "Full Duplex",
+    "ar": "الاتصال الثنائي المتزامن"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 12,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 3407
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4047",
+  "serial": 4047,
+  "serial_display": "#004047",
+  "source_type": "x",
+  "source_url": "https://x.com/vercel/status/2133634668465418525",
+  "source_native_id": "2133634668465418525",
+  "source_name": "Vercel",
+  "source_site": "x.com",
+  "author": "vercel",
+  "published_at": "2026-12-17T18:45:20Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Vercel تطلق طبقة ZDR مدققة في AI Gateway",
+  "arabic_summary": "أضافت Vercel طبقة جديدة في منتجها AI Gateway تسمى Audited ZDR، تتيح توجيه الطلبات فقط إلى مزودي النماذج الذين يملكون تدقيقًا منشورًا من طرف ثالث يثبت التزامهم بسياسة عدم الاحتفاظ بالبيانات (zero data retention).",
+  "detailed_explanation": "الميزة الجديدة تضيف فئة ثقة إضافية داخل AI Gateway، بحيث يمكن للمطور تقييد توجيه الطلبات بحيث تذهب فقط إلى مزودي خدمة أثبتوا عبر تدقيق خارجي معتمد أنهم لا يحتفظون ببيانات الطلبات (zero data retention)، ما يرفع مستوى الثقة في الامتثال الأمني عند استخدام واجهات النماذج عبر هذه البوابة.",
+  "why_it_matters": "يمنح المطورين الذين يستخدمون Vercel ضمانًا موثقًا لحماية البيانات عند توجيه طلبات النماذج، وهو مهم لمن يبني تطبيقات تتعامل مع بيانات حساسة عبر هذه البنية.",
+  "original_text": "Audited ZDR is now live on AI Gateway.\n\nThis new tier lets you route requests only to providers with a published third-party audit of their zero data retention practices.\n\nhttps://t.co/Qexe0RsEYM",
+  "glossary": [
+   {
+    "term": "zero data retention",
+    "ar": "عدم الاحتفاظ بالبيانات"
+   },
+   {
+    "term": "AI Gateway",
+    "ar": "بوابة الذكاء الاصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "أمن سيبراني",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Vercel"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 114,
+   "replies": 20,
+   "reposts": 5,
+   "quotes": 6,
+   "bookmarks": 24,
+   "views": 35725
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4048",
+  "serial": 4048,
+  "serial_display": "#004048",
+  "source_type": "x",
+  "source_url": "https://x.com/ElevenLabs/status/2133598182601072837",
+  "source_native_id": "2133598182601072837",
+  "source_name": "ElevenLabs",
+  "source_site": "x.com",
+  "author": "ElevenLabs",
+  "published_at": "2026-12-17T16:20:21Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إليفن لابس تطلق Eleven Lipsync لمزامنة الشفاه عند الدبلجة",
+  "arabic_summary": "أطلقت ElevenLabs أداة جديدة باسم Eleven Lipsync تتيح دبلجة الفيديو إلى أي لغة مع مطابقة حركة الشفاه لصوت الدبلجة الجديد. الهدف سدّ الفجوة البصرية التي كانت تظهر عند دبلجة الفيديوهات سابقًا.",
+  "detailed_explanation": "تعتمد الأداة على نموذج lipsync يعيد توليد حركة الفم لتتوافق مع المسار الصوتي الجديد بعد الدبلجة، بدل الاكتفاء باستبدال الصوت فقط كما كان يحدث سابقًا.\n\nهذا يفتح الباب أمام صنّاع المحتوى لإصدار نسخ متعددة اللغات من نفس الفيديو دون أن تبدو الحركة مصطنعة أو غير متزامنة مع الكلام الجديد، وهو ما يهم بشكل خاص القنوات والمشاريع التي تستهدف جماهير متعددة اللغات.",
+  "why_it_matters": "يحل مشكلة واقعية في صناعة المحتوى متعدد اللغات، حيث كانت الدبلجة تبدو غير متناسقة بصريًا رغم جودة الصوت.",
+  "original_text": "Dubbing has always had a visual gap. Today we're closing it with Eleven Lipsync.\n\nDub your video into any language, and the lip sync model matches each speaker's mouth to the new audio track. https://t.co/hXdvZA4d6P",
+  "glossary": [
+   {
+    "term": "Lipsync",
+    "ar": "مزامنة حركة الشفاه مع الصوت"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "ElevenLabs",
+   "Eleven Lipsync"
+  ],
+  "change_types": [
+   "New Release",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 216,
+   "replies": 26,
+   "reposts": 21,
+   "quotes": 25,
+   "bookmarks": 85,
+   "views": 22107
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "venturetwins",
+    "url": "https://x.com/venturetwins/status/2133627580205224079"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4049",
+  "serial": 4049,
+  "serial_display": "#004049",
+  "source_type": "x",
+  "source_url": "https://x.com/CodeByPoonam/status/2133483841834897671",
+  "source_native_id": "2133483841834897671",
+  "source_name": "Poonam Soni",
+  "source_site": "x.com",
+  "author": "CodeByPoonam",
+  "published_at": "2026-12-17T08:46:00Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ملخص لبحث مايكروسوفت حول أتمتة الوظائف بالذكاء الاصطناعي",
+  "arabic_summary": "يقدّم الكاتب قراءته لبحث نشرته مايكروسوفت حول مستقبل العمل وتأثير الذكاء الاصطناعي على الوظائف، في ظل نقاش واسع حول فقدان الوظائف بسبب الأتمتة.",
+  "detailed_explanation": "يذكر الكاتب أنه قرأ بحثًا حديثًا لمايكروسوفت عن مستقبل العمل في ظل انتشار الذكاء الاصطناعي، وأنه سيقدّم تلخيصًا لنقاطه الرئيسية، لكن نص المنشور نفسه لا يحتوي على أي من هذه النقاط أو الاستنتاجات، إذ يحيل القارئ إلى رابط خارجي (مقال) للاطلاع على التفاصيل.\n\nبما أن الطلب يقتصر على ما ورد حرفيًا في النص، فلا يمكن استخلاص محتوى فعلي من البحث المذكور سوى الإشارة إلى وجوده وموضوعه العام.",
+  "why_it_matters": "يتناول سؤالًا يشغل الكثيرين عن مستقبل سوق العمل، لكن المنشور لا يكشف تفاصيل البحث أو استنتاجاته الفعلية.",
+  "original_text": "Will AI automate all jobs?\n\nEveryone is talking about losing their jobs to AI.\n\nI spent some time reading Microsoft's latest research on the future of work.\n\nHere's my breakdown. 👇 https://t.co/89GJAIZOuO",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "Microsoft"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 44,
+  "metrics": {
+   "likes": 17,
+   "replies": 9,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 3477
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [
+   "https://x.com/i/article/2133479641134616576"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4050",
+  "serial": 4050,
+  "serial_display": "#004050",
+  "source_type": "x",
+  "source_url": "https://x.com/runwayml/status/2133570826431860739",
+  "source_native_id": "2133570826431860739",
+  "source_name": "Runway",
+  "source_site": "x.com",
+  "author": "runwayml",
+  "published_at": "2026-12-17T14:31:39Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Runway يطلق إضافة لتوليد الفيديو داخل Microsoft Copilot",
+  "arabic_summary": "أطلقت Runway إضافة (Plugin) تدمج قدراتها على توليد الصور والفيديو مباشرة داخل Microsoft Copilot Chat وCowork، بحيث يمكن إنشاء عروض تقديمية وفيديوهات منتجات دون مغادرة بيئة العمل.",
+  "detailed_explanation": "الإضافة الجديدة تتيح للمستخدمين داخل Microsoft Copilot Chat وCowork إنشاء عناصر بصرية كاملة -من تصور فكرة إلى عمل نهائي- دون الحاجة إلى التبديل بين أدوات منفصلة، بحسب تصريح مسؤولة منتج في Microsoft.\n\nالاستخدامات المذكورة تشمل إنشاء مرئيات للعروض التقديمية، وبناء لوحات قصصية (storyboards) للحملات، وتوليد فيديوهات منتجات.",
+  "why_it_matters": "يمثل دمج أدوات توليد الفيديو داخل Cowork، وهو من أدوات عزيز المذكورة، خطوة مهمة لمن يستخدم هذه البيئة في إنتاج المحتوى المرئي.",
+  "original_text": "Introducing Runway for Microsoft Copilot.\n\nCreate visuals for your next presentation, storyboard a campaign, generate product videos and more with Runway directly in Copilot Chat and Cowork.\n\n\"Runway's plugin for Microsoft Copilot brings image and video generation into the flow of work, so teams can go from an idea to a finished asset without switching tools,\" said Chantrelle Nielsen, Principal Product Manager at Microsoft.",
+  "glossary": [
+   {
+    "term": "Plugin",
+    "ar": "إضافة"
+   },
+   {
+    "term": "storyboard",
+    "ar": "لوحة قصصية"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Runway",
+   "Microsoft Copilot",
+   "Cowork"
+  ],
+  "change_types": [
+   "New Integration"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 92,
+   "replies": 27,
+   "reposts": 14,
+   "quotes": 18,
+   "bookmarks": 14,
+   "views": 10400
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4051",
+  "serial": 4051,
+  "serial_display": "#004051",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2133487382993186905",
+  "source_native_id": "2133487382993186905",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-17T09:00:05Z",
+  "fetched_at": "2026-12-18T05:00:44Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Apify تنشر تقريرًا كاملاً عن هجوم سيبراني سابق طال بيانات عملاء",
+  "arabic_summary": "نشرت Apify تقريرًا تفصيليًا عن هجوم سيبراني تعرضت له في نوفمبر منح مهاجمين مجهولين وصولًا لبيانات بعض عملائها، يشرح ما حدث وكيفية الاستجابة والإجراءات المتخذة لتقليل تكرار الأمر.",
+  "detailed_explanation": "التقرير يكشف أن الهجوم وقع في نوفمبر ومنح المهاجمين وصولًا لبيانات بعض العملاء، وقد نشرت الشركة لاحقًا تحليلًا كاملاً لما جرى وكيفية استجابتها والخطوات المتخذة لتقليل احتمال تكرار حادثة مماثلة.\n\nبما أن Apify أداة مذكورة ضمن أدوات عزيز، فإن أي حادثة أمنية تمسّها تستحق المتابعة المباشرة لتقييم المخاطر على البيانات التي قد تمر عبر هذه المنصة في مشاريع مشابهة.",
+  "why_it_matters": "حادثة أمنية موثقة من مزود خدمة يُستخدم فعليًا، تهم كل من يعتمد على منصّته في جمع البيانات أو تشغيل الوكلاء.",
+  "original_text": "As we reported in November, Apify was hit by a cyber attack that gave unknown attackers access to some of our customers’ data. We’ve now published a full report on what happened, how we responded, and what we’re doing to reduce the chance of it happening again.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Apify"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 41,
+  "metrics": {
+   "likes": 13,
+   "replies": 2,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 1009
+  },
+  "metrics_captured_at": "2026-12-18T05:00:44Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
