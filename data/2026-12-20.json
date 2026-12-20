@@ -1,0 +1,69 @@
+[
+ {
+  "id": "c4052",
+  "serial": 4052,
+  "serial_display": "#004052",
+  "source_type": "x",
+  "source_url": "https://x.com/addyosmani/status/2134453729986560380",
+  "source_native_id": "2134453729986560380",
+  "source_name": "Addy Osmani",
+  "source_site": "x.com",
+  "author": "addyosmani",
+  "published_at": "2026-12-20T01:00:00Z",
+  "fetched_at": "2026-12-20T08:09:39Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "خدعة Stop Hook لإجبار Claude Code على إصلاح الاختبارات",
+  "arabic_summary": "يشرح Addy Osmani طريقة عملية لإعداد Claude Code بحيث يصلح تلقائيًا أي اختبارات فاشلة قبل أن يعلن إتمام المهمة، عبر إضافة Stop hook في ملف الإعدادات. الحيلة الأساسية هي أن الأداة تتجاهل أي كود خروج غير 2، ولذلك ينصح باختبار الـ hook بكسر اختبار عمدًا للتأكد من عمله.",
+  "detailed_explanation": "المنشور يقدّم نصيحة تقنية دقيقة لمستخدمي Claude Code المتقدمين: بدلًا من كتابة تعليمات في ملف CLAUDE.md التي قد يتجاهلها النموذج في الجلسات الطويلة، يمكن إضافة Stop hook في ملف .claude/settings.json يُشغّل تلقائيًا عند محاولة Claude إنهاء المهمة.\n\nالتفصيل المهم هنا هو كود الخروج: معظم أدوات الاختبار تُعيد كود خروج 1 عند الفشل، لكن Claude Code لا يعيد النموذج للعمل إلا إذا تلقى كود 2 تحديدًا. هذا يعني أن hook يبدو صحيحًا ظاهريًا قد لا يعمل فعليًا، لذلك ينصح الكاتب باختبار الإعداد عبر كسر اختبار عمدًا للتأكد من أن الحلقة تعمل كما يجب.\n\nهذه نصيحة عملية مباشرة من نوع الـ workflow hacks التي تفيد أي مطوّر يستخدم Claude Code في مشاريع برمجية حقيقية تتطلب دورات اختبار وفحص أنواع وlint متكررة.",
+  "why_it_matters": "يحل مشكلة شائعة لمستخدمي Claude Code وهي نسخ ولصق أخطاء الاختبارات يدويًا، ويقدّم طريقة موثوقة بدل الاعتماد على تعليمات CLAUDE.md التي قد تُتجاهل في الجلسات الطويلة.",
+  "original_text": "Tip: You can configure Claude to fix any failing tests it runs before it says it's done.\n\nOne little script solves this - no more copy-pasting errors. Just add a Stop hook in your repository that automatically fires whenever Claude attempts to complete. You could implement this in CLAUDE.md, but in long sessions Claude might ignore this. With a hook you don't need to worry. Just paste this into Claude Code:\n\n\"Please add a Stop hook in .claude/settings.json that runs our quick tests, types and lint checks whenever you attempt to complete. Please output errors to stderr and return an exit code of 2 when they fail. The checks should run for under a minute, not be run if no code was changed and not be run more than three times in a row. Then, please intentionally break a test and show me that the hook sends you back to fix it.\"\n\nThe exit code is tricky: most test suites return 1 upon failure. But Claude Code only sends Claude back to work when it gets a 2, otherwise it simply completes. So you might have a hook that looks correct but does nothing. That's why you should ask to intentionally break a test at the end.\n\nFor cloud sessions, you can also copy the script Lydia put in her post:",
+  "glossary": [
+   {
+    "term": "Stop hook",
+    "ar": "خطّاف إيقاف يُشغَّل عند محاولة إنهاء المهمة"
+   },
+   {
+    "term": "exit code",
+    "ar": "كود الخروج الذي يشير إلى نجاح أو فشل العملية"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 95,
+  "metrics": {
+   "likes": 732,
+   "replies": 102,
+   "reposts": 56,
+   "quotes": 15,
+   "bookmarks": 1016,
+   "views": 40745
+  },
+  "metrics_captured_at": "2026-12-20T08:09:39Z",
+  "external_links": [
+   "http://claude.dev/blog/rethinking-claude-code-best-practices"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "https://t.co/Snitu9xuYR"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
