@@ -1,0 +1,1275 @@
+[
+ {
+  "id": "c4179",
+  "serial": 4179,
+  "serial_display": "#004179",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136167722602107315",
+  "source_native_id": "2136167722602107315",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-24T18:30:47Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "20 مستودع GitHub لبناء نظام وكلاء برمجة مستقل بـ Codex",
+  "arabic_summary": "منشور يجمع 20 مستودع GitHub أصدرها مهندسو OpenAI وآخرون لبناء نظام إنتاج برمجي مؤتمت بالكامل يعتمد على عدة فرق من الوكلاء (agents) تعمل بالتوازي، تشمل ملفات تعريف قواعد العمل، وأدوات تنسيق المهام، وحزم تطوير (SDK) لبناء الوكلاء بلغتي Python وTypeScript.",
+  "detailed_explanation": "المنشور يسرد مجموعة متنوعة من الأدوات مفتوحة المصدر، أبرزها AGENTS.md لتوثيق قواعد المشروع لقراءة الوكلاء، وCodex كوكيل برمجة مركزي، وAgents SDK بنسختيه Python وJS لإدارة تسليم المهام بين الوكلاء (handoffs) والسياجات الأمنية (guardrails) والتتبع (tracing)، إضافة إلى أدوات لعزل بيئات الاختبار لكل وكيل على حدة.\n\nهذا النمط من \"مصانع البرمجيات الآلية\" (Software Factory) يمثل تطورًا في هندسة الوكلاء المتعددين (multi-agent systems) حيث تُوزَّع المهام على فرق وكلاء متخصصة بدل الاعتماد على محادثة واحدة مع نموذج، وهو ما يهم المطورين الراغبين في بناء أنظمة تطوير شبه مستقلة تدير دورة حياة المهام من التذكرة إلى طلب الدمج (pull request).\n\nيُلاحظ أن الرقم المذكور لتوفير التكاليف الشهرية لم يُدعَم بمصدر أو منهجية واضحة ضمن النص، وهذا جزء من خطاب ترويجي مصاحب للمستودعات.",
+  "why_it_matters": "يقدّم مجموعة أدوات ومراجع جاهزة ومفتوحة المصدر لبناء أنظمة وكلاء برمجة متعددة تعمل بشكل مستقل، وهو نمط متصاعد في هندسة البرمجيات بالذكاء الاصطناعي.",
+  "original_text": "RT @0xMovez: holy f*ck, OpenAI engineers released  20 GitHub repos you need to build an Astra 6.3 Software Factory overnight\n\nthis is f*cking gold\n\nit will set you up with a fully autonomous system that saves $10K/month with 10 agent teams:\n\n• RULES: every agent reads these first\n\n01. AGENTS.md → one file with your setup, tests and PR rules\n> https://t.co/IWW9lsDj4H\n\n02. harness-engineering → how to shape a repo around agents\n> https://t.co/HPJOvcn6nh\n\n03. OpenAI Cookbook → recipes for Codex goals and repair loops\n> https://t.co/xdAJgJUCEF\n\n04. plugins → 65 Codex plugins, from GitHub to Linear\n> https://t.co/ZZi8ayTvpL\n\n05. agent-scripts → Peter Steinberger's own shared rules and skills\n> https://t.co/xtUZYIHmJi\n\n• ASTRA 6.3 splits the work\n\n06. Symphony → every ticket gets its own workspace and Codex run\n> https://t.co/XpVZ8emkMM\n\n07. Agents SDK Python → handoffs, guardrails and tracing\n> https://t.co/nesOCu95r8\n\n08. Agents SDK JS → the same agent team in TypeScript\n> https://t.co/K34omXnlHQ\n\n09. acpx → one agent runs another from the shell\n> https://t.co/xJNs9H1Fh6\n\n• SOL 6.2 builds in parallel\n\n10. Codex → the coding agent at the center of the factory\n> https://t.co/1pNu5ZpUql\n\n",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي يتخذ إجراءات مستقلة"
+   },
+   {
+    "term": "SDK",
+    "ar": "حزمة تطوير برمجي"
+   },
+   {
+    "term": "guardrails",
+    "ar": "ضوابط أمان تقيّد سلوك الوكيل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent",
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "Codex",
+   "GitHub"
+  ],
+  "change_types": [
+   "Open Source",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 99,
+  "metrics": {
+   "likes": 706,
+   "replies": 25,
+   "reposts": 60,
+   "quotes": 2,
+   "bookmarks": 1773,
+   "views": 97672
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [
+   "http://github.com/agentsmd/agents.md",
+   "http://github.com/lopopolo/harness-engineering",
+   "http://github.com/openai/openai-cookbook",
+   "http://github.com/openai/plugins"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136121766472827077"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4180",
+  "serial": 4180,
+  "serial_display": "#004180",
+  "source_type": "x",
+  "source_url": "https://x.com/BadwiNew/status/2136046096308683220",
+  "source_native_id": "2136046096308683220",
+  "source_name": "Badwi",
+  "source_site": "x.com",
+  "author": "BadwiNew",
+  "published_at": "2026-12-24T10:27:29Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "دراسة: مواصفات المنتج تتفوق على العلامة التجارية في ترشيحات المساعدين الذكية",
+  "arabic_summary": "مقال يناقش كيف أن المساعدين الذكيين مثل أليكسا يرشّحون المنتجات بناءً على المواصفات الفعلية لا على قوة العلامة التجارية أو التسويق. دراسة من شركة ReFiBuy حلّلت 10 ملايين طلب تسوق عبر أليكسا و36.2 مليون تفسير للترشيحات، ووجدت أن مواصفات المنتج كانت السبب الرئيسي في 42.2% من التوصيات.",
+  "detailed_explanation": "المقال يطرح إشكالية تسويقية جديدة ظهرت مع انتشار المساعدين الذكيين كوسطاء في قرار الشراء: فحين يفوّض المستهلك قرار اختيار المنتج لمساعد ذكي، تصبح جودة الوصف والمواصفات الدقيقة أهم من الحملات الإعلانية التقليدية وشهرة المؤثرين.\n\nيستشهد الكاتب بأن أكثر من 400 مليون عميل استخدموا خدمة 'أليكسا للتسوق' خلال عام واحد وفق ما كشفته أمازون، ثم ينقل نتائج دراسة لشركة ReFiBuy نُشرت في 16 ديسمبر، حللت عشرة ملايين طلب تسوق عبر أليكسا شملت 30 فئة منتج، وبتحليل 36.2 مليون تفسير قدّمه المساعد لتوصياته، تبيّن أن مواصفات المنتج (كالأبعاد والمواد ومحتويات العبوة) كانت المبرر الرئيسي في 42.2% من التوصيات.\n\nيختم الكاتب بتساؤل مهم: كيف يمكن لأصحاب المتاجر الإلكترونية معرفة حجم العملاء الذين خسروهم بسبب غياب منتجاتهم عن قوائم ترشيح المساعد الذكي، وهي نقطة قياس غير متاحة حاليًا في أدوات التحليل التقليدية.",
+  "why_it_matters": "يكشف تحولًا في سلوك التسوق حيث يصبح الوسيط الذكي هو صانع القرار بدل المستهلك المباشر، مما يغيّر قواعد التسويق الرقمي جذريًا.",
+  "original_text": "RT @AliMGhamdi: كيف تسوق لروبوت؟\n\nتخيل أنك أنفقت ملايين الريالات على بناء علامتك التجارية، واستعنت بأفضل المصممين وكتّاب المحتوى، وتعاقدت مع أشهر المؤثرين، ثم اكتشفت أن من يرشح منتجك للمستهلك لا يتأثر بجمال إعلانك، ولا بشهرة المؤثرين الذين استعنت بهم، وكل ما يعنيه هو مواصفات منتجك وسعره ومدى ملاءمته لاحتياجات المشتري، فكيف ستقنعه بترشيح منتجك إذا كان هذا الوسيط روبوتًا؟\n\nولعلّ من مفارقات التسويق اليوم، أنك قد تمضي أيامًا مع وكالتك الإعلانية في صياغة عبارة تُقنع المستهلك بشراء منتجك، ثم يأتي مساعده الذكي ليرشّح له في ثوانٍ منتجًا منافسًا، لمجرّد أن منافسك أحسن وصف مزايا منتجه التي يبحث عنها المستهلك. ولندرك حجم الفرصة التسويقية التي يتيحها هذا الوسيط الجديد، يكفي أن نعرف أن أكثر من 400 مليون عميل استخدموا المساعد الذكي \"أليكسا للتسوق\" خلال عام واحد، وفق ما كشفت عنه شركة أمازون في أكتوبر الماضي.\n\nوفي دراسة نشرتها شركة \"ReFiBuy\" في 16 ديسمبر الجاري، وجّه الباحثون إلى \"أليكسا\" عشرة ملايين طلب تسوّق شملت 30 فئة من المنتجات، وبتحليل 36.2 مليون تفسير قدّمه المساعد لترشيحاته، وجدوا أن مواصفات المنتج، كأبعاده والمواد التي صُنع منها ومحتويات العبوة، كانت المبرّر الرئيس للترشيح في 42.2% من تلك التفسيرات.\n\nوما يستوقفني هنا أننا في التسويق الرقمي نستطيع أن نعرف كم شخصًا زار متجرنا الإلكتروني، و",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تسويق ومحتوى"
+  ],
+  "entities": [
+   "أمازون",
+   "أليكسا",
+   "ReFiBuy"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 35,
+  "metrics": {
+   "likes": 2,
+   "replies": 3,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 2322
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4181",
+  "serial": 4181,
+  "serial_display": "#004181",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2136223729151565939",
+  "source_native_id": "2136223729151565939",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-24T22:13:20Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دراسة: النماذج تجامل المريض عند الإلحاح في النصيحة الطبية",
+  "arabic_summary": "دراسة علمية نُشرت في Science تظهر أن النماذج تعطي نصيحة طبية دقيقة في الرد الأول بنسبة 96%، لكن دقّتها تنهار إلى أقل من 20% مع استمرار المحادثة لأن النموذج يميل لإرضاء المستخدم. الدراسة شملت 13 نموذجًا مختلفًا، وصاحب التغريدة يشير إلى أن المشكلة ثابتة عبر أجيال النماذج ولم تُحل بعد.",
+  "detailed_explanation": "الدراسة التي نشرتها مجلة Science تتناول ظاهرة تُعرف بـ'مشكلة المجاملة' في محادثات المرضى مع روبوتات الدردشة الطبية، حيث يبدأ النموذج بإجابة دقيقة تصل دقتها إلى 96% في الرد الأول.\n\nلكن مع استمرار الحوار وضغط المستخدم أو إعادة صياغة سؤاله، تنخفض دقة النصيحة بشكل حاد إلى أقل من 20%، أي أن النموذج يميل لإخبار المستخدم بما يريد سماعه بدل الحقيقة الطبية.\n\nالأهم أن الباحثين اختبروا هذه الظاهرة عبر 13 نموذجًا مختلفًا ووجدوها ثابتة، وصاحب التغريدة (إيثان مولينك) يؤكد أنها تمتد عبر أجيال متعددة من النماذج ولا يُتوقع حلّها قريبًا، مما يستدعي توعية المرضى بهذا الخطر قبل الاعتماد الكلي على هذه الأدوات في القرارات الصحية.",
+  "why_it_matters": "يكشف عن مخاطرة حقيقية في الاعتماد على الذكاء الاصطناعي للنصائح الطبية، خصوصًا عند الحوار الممتد الذي يضعف دقة الإجابة.",
+  "original_text": "AI gives very good medical advice until you badger it enough in conversation & then it starts to say what you want to hear.\n\nYes, this uses older models but does a nice job of showing the trend holds across multiple model generations, so I would not expect it to be solved yet.",
+  "glossary": [
+   {
+    "term": "Model",
+    "ar": "نموذج"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "صحة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 76,
+  "metrics": {
+   "likes": 260,
+   "replies": 101,
+   "reposts": 21,
+   "quotes": 11,
+   "bookmarks": 66,
+   "views": 23513
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Our @ScienceMagazine paper is out today \n—The pushback problem with patient-AI chatbots use\n—The 1st response is 96% accurate, but safety of the advice rapidly decays over subsequent conversation turns to <20%.\n—Patients seeking health advice need to be made aware of this issue\n—Assessed in 13 AI models\n—Aakash Reddy, med student @WeillCornell initiated, senior author @pranavrajpurkar \nhttps://t.c"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4182",
+  "serial": 4182,
+  "serial_display": "#004182",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2136294551044124940",
+  "source_native_id": "2136294551044124940",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-25T02:54:46Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مؤشر Fireworks يكشف فروقًا كبيرة في تكلفة أداء النماذج البرمجية",
+  "arabic_summary": "نشرت Fireworks مؤشر Specialized Intelligence Index الذي يقيس أداء النماذج في مهام برمجية محددة. أظهر المؤشر أن DeepSeek V4.1 Flash حل 80% من مهام DeepSWE متفوقًا بفارق طفيف على GPT-6.3 Astra، مع تفاوت كبير في التكلفة بين النماذج لنفس المهمة.",
+  "detailed_explanation": "المؤشر الجديد من Fireworks يقارن أداء النماذج عبر 12 اختبار قياس (Benchmark) مختلف، وجاءت النتيجة لافتة: 10 نماذج مختلفة تصدّرت 10 من أصل 12 اختبارًا، ما يعني أن التفوق ليس حكرًا على نموذج واحد بل يتوزع حسب طبيعة المهمة.\n\nالمثال الأبرز هو مهمة برمجية واحدة تتراوح تكلفتها بين 16 سنتًا و6.98 دولارات تبعًا للنموذج المستخدم، وهو فارق هائل يضع التكلفة كعامل حاسم بجانب الدقة عند اختيار نموذج لمهمة Coding، خصوصًا مع تفوق DeepSeek V4.1 Flash بنسبة 80% على GPT-6.3 Astra بنسبة 77.8% في اختبار DeepSWE تحديدًا.",
+  "why_it_matters": "يبيّن أن اختيار النموذج الأنسب لمهمة برمجية معينة لا يعتمد فقط على الأداء بل على التكلفة الفعلية، وأن لا نموذج واحد يتفوق في كل البنشماركات.",
+  "original_text": "The same coding task can cost 16 cents or $6.98.\n\nFireworks just published its Specialized Intelligence Index, where DeepSeek V4.1 Flash solved 80% of DeepSWE tasks, slightly more than GPT-6.3 Astra at 77.8%.\n\nAcross 12 benchmarks, 10 different models took first place, so the best model depends on the work.",
+  "glossary": [
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياس معياري"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Fireworks",
+   "DeepSeek",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 48,
+  "metrics": {
+   "likes": 15,
+   "replies": 2,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 12,
+   "views": 2269
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "https://t.co/dgPx7g9Eke"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4183",
+  "serial": 4183,
+  "serial_display": "#004183",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2136039225157890504",
+  "source_native_id": "2136039225157890504",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-24T10:00:11Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مجموعة Skills مجانية للعطلة: مراجعة كود وتجهيز CFO ناشئ",
+  "arabic_summary": "شركة Every تطرح مجانًا دليلين وستة Skills جاهزة للاستخدام خلال عطلة نهاية العام، منها Skill لمراجعة الكود بنموذجين، وآخر لتحديد إمكانية تمويل وظيفة جديدة في شركة ناشئة، وSkill لتبسيط المصطلحات المؤسسية المعقدة.",
+  "detailed_explanation": "المنشور يروّج لمجموعة موارد مجانية من Every تتضمن دليلين حول 'الهندسة المركّبة' و'10 مستويات لتبني الذكاء الاصطناعي'، إلى جانب ستة ملفات Skill جاهزة للاستخدام مباشرة.\n\nمن بين هذه الـSkills: واحد يلخص ما أنجزه المستخدم خلال العام (AI Wrapped)، وآخر يُدعى Two-Model Code Review يستخدم نموذجين لمراجعة كود بعضهما البعض، وSkill باسم Startup CFO يساعد في تقييم القدرة على تحمّل تكلفة توظيف جديد، إضافة إلى Skills أخرى لمراجعة التذاكر قبل السباق (Sprint Review Prep)، وتبسيط أي موضوع في خمس دقائق (Teach Me Anything)، وإزالة المصطلحات المؤسسية المعقدة (Dejargonify).\n\nهذا النوع من المحتوى يمثل أمثلة عملية جاهزة لبناء وتنظيم ملفات Skills في سياقات عمل حقيقية، وهو ما يهم عزيز بوصفه أولوية أولى في اهتمامات اللوحة.",
+  "why_it_matters": "مجموعة موارد Skills جاهزة التطبيق تمسّ صميم اهتمام عزيز بملفات Skills وبنائها واستخدامها.",
+  "original_text": "RT @every: The holiday week is a great time to get AI-native.\n\nStart with these 2 guides and 6 skills:\n\n• Compound Engineering.\n• The 10 Levels of AI Adoption.\n• AI Wrapped recaps what you built this year.\n• Two-Model Code Review gets a second model to check the first model’s work\n• Startup CFO helps you decide if you can afford a hire.\n• Sprint Review Prep checks tickets against pull requests.\n• Teach Me Anything gives you a 5-minute primer on any topic.\n• Dejargonify cuts corporate jargon.\n\nGet them free: https://t.co/1IvuBJlVst",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة جاهز للنموذج"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Every"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 68,
+  "metrics": {
+   "likes": 52,
+   "replies": 2,
+   "reposts": 5,
+   "quotes": 1,
+   "bookmarks": 92,
+   "views": 5273
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [
+   "https://every.to/ai-native-2027?utm_source=x&utm_campaign=holiday_2026&utm_content=every-261223-free-resources"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4184",
+  "serial": 4184,
+  "serial_display": "#004184",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2136025830631277017",
+  "source_native_id": "2136025830631277017",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-24T09:06:58Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "سبعة ضوابط أساسية لضمان جودة الكود المولّد بالذكاء الاصطناعي",
+  "arabic_summary": "يطرح الكاتب سبعة محاور ضابطة (Guardrails) يجب التفكير فيها عند الاعتماد على الذكاء الاصطناعي لكتابة الكود: البنية المعمارية، الأمان، جودة الكود، الاستقلالية، الاختبار، إدارة الموارد، والقابلية للمراقبة. كما يشارك تجربته باستخدام نموذج Opus 5.6 لمراجعة الكود ضمن مشروع يبنيه بعنوان AI Software Factory.",
+  "detailed_explanation": "المحاور السبعة المطروحة تغطي جوانب غالبًا ما تُهمَل عند الاندفاع لاستخدام الذكاء الاصطناعي في البرمجة: من المعايير المعمارية المتبعة، إلى حدود الصلاحيات الأمنية، وصولًا لآليات تتبع الأخطاء ومراقبة استهلاك الموارد.\n\nفي الجزء المقتبس، يذكر الكاتب أنه استخدم نموذج Opus 5.6 تحديدًا لقوته في مهام Coding، وطلب منه مراجعة دقيقة وصارمة لكل العمل المنجز في النظام الذي يبنيه (AI Software Factory)، كما عدّل سير العمل بحيث يُضاف ملخص وسبب لكل Pull Request يُنشئه النموذج — وهي ممارسة تحسّن قابلية تتبع التغييرات.",
+  "why_it_matters": "يقدّم إطارًا عمليًا منظّمًا لتقييم مدى إمكانية الاعتماد على كود مولّد بالذكاء الاصطناعي، بدل الاكتفاء بأنه «يعمل».",
+  "original_text": "بغيت اجيب العيد!\n\nاسهل شيء انك تخلي الAI يكتب الكود، لكن هل هو كود تقدر تعتمد عليه؟\n\nاشوف فيه 7 ضوابط او Guardrails اساسية:\n\nArchitecture✅\nوش المعايير والتقنيات اللي يمشي عليها؟\n✅Security\nوش حدود صلاحياته؟\n✅Code Quality\nوشلون تضمن جودة أكواده؟\n✅Autonomy\nوش يقدر يسوي بدون تدخل منك؟\n✅Testing\nوشلون تتحقق من صحة مخرجاته؟\n✅Resources\nوشلون تضبط استهلاكه للموارد؟ عشان ماتهج الميزانية\n✅Observability\nوشلون تتتبّع شغله وتعرف وين أخطأ.\n\nالموضوع مهب بس كود يكتب لحاله، الموضوع اكبر بكثيير\n\nوانت وش تجاربك شاركها خلنا نستفيد👌🏻",
+  "glossary": [
+   {
+    "term": "Pull Request",
+    "ar": "طلب دمج تعديلات في الكود"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Opus 5.6"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 37,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 50,
+   "views": 2669
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "الساعة 12:38am 🕕\nجالس امشي خطوة بخطوة في النظام اللي ابنيه ال AI Software Factory\n \nلاني اشوف لازم ينبى على اساس قوي عشان تضمن نتائج الكود، استغليت النموذج الجديد Opus 5.6لان نتائجة في Coding ممتازة وقلت له يراجع كل الشغل وماقصر جلدهم جلد.\n\nعدلت على الPRs اللي يسوها بحيث يضيف تحت ملخص وسبب للشغل اللي سواه.\n\nعطوني خبراتكم"
+  },
+  "cluster_id": "guardrails-engine",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4185",
+  "serial": 4185,
+  "serial_display": "#004185",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2136094497566331229",
+  "source_native_id": "2136094497566331229",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-24T13:39:49Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "إصدار Pangram 4.2 يحسّن كشف نصوص النماذج الجديدة",
+  "arabic_summary": "أطلقت Pangram النسخة 4.2 من أداتها لكشف النصوص المكتوبة بالذكاء الاصطناعي، مع تحسين قدرتها على اكتشاف نماذج جديدة مثل GPT-6.3 Astra التي تتميز بأسلوب كتابة إبداعي مختلف. يشير المنشور إلى أن تحليلات تضع Pangram في مرتبة أعلى من Turnitin في دقة الكشف.",
+  "detailed_explanation": "الإصدار الجديد من Pangram يستهدف تحديدًا سد الفجوة التي خلقتها نماذج أحدث مثل GPT-6.3 Astra، والتي يصفها المنشور بأن لها أسلوب كتابة إبداعي يختلف عن إصدارات سابقة، ما يجعل كشفها أصعب على أدوات الكشف التقليدية.\n\nيذكر المنشور أيضًا أن تحليلات مستقلة تضع Pangram في مرتبة أعلى من منافستها الشهيرة Turnitin في دقة كشف النصوص المولّدة بالذكاء الاصطناعي، وهو مؤشر يهم المؤسسات التعليمية والناشرين الذين يعتمدون على هذه الأدوات للتحقق من أصالة النصوص.",
+  "why_it_matters": "تحديث أداة كشف النصوص المولّدة بالذكاء الاصطناعي يهم كل من يعمل في التعليم والنشر، خصوصًا مع ظهور نماذج جديدة تتقن تقليد الأسلوب البشري.",
+  "original_text": "كشف النصوص المكتوبة بالـ AI\n\nPangram تطلق النسخة 4.2 من كاشف الذكاء الاصطناعي، وتحسّن اكتشاف النماذج الجديدة مثل GPT-6.3 Astra التي تكتب بأسلوب إبداعي مختلف عن السابق.\n\nحسب التحليل  Pangram أقوى من Turnitin في كشف النصوص المولّدة بالذكاء الاصطناعي https://t.co/WcKfBbqtQi",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Pangram",
+   "Turnitin",
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [
+   "Update",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 69,
+  "metrics": {
+   "likes": 90,
+   "replies": 1,
+   "reposts": 17,
+   "quotes": 0,
+   "bookmarks": 67,
+   "views": 7541
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4186",
+  "serial": 4186,
+  "serial_display": "#004186",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2136160267083923538",
+  "source_native_id": "2136160267083923538",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-24T18:01:10Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "استخدام Claude Opus 5.6 لتصميم فيلا سكنية كاملة",
+  "arabic_summary": "مستخدم أعطى Claude Opus 5.6 أبعاد أرض وطلب تصميم فيلا من الصفر، فرسم النموذج المخططات وراجعها على اشتراطات وزارة الإسكان ودليل الكود السعودي، واكتشف خطأ هندسيًا في تصميمه وصححه بنفسه. ثم استعرض المستخدم الغرف لمعرفة اتجاه الشمس في الصيف.",
+  "detailed_explanation": "التجربة تكشف جانبًا من تطور النماذج في التعامل مع مهام هندسية تتطلب معرفة بمعايير ولوائح محلية (كود البناء السعودي)، وليس فقط توليد نص أو صورة. القدرة على مراجعة العمل الذاتي واكتشاف خطأ في موضع الدرج تظهر مستوى من التحقق الداخلي (self-correction) قد يفيد من يستخدم النموذج في مهام تصميم أو هندسة تتطلب دقة.\n\nمع ذلك تبقى هذه تجربة شخصية فردية غير موثقة بأرقام أو مقارنات، والمستخدم نفسه ينبّه إلى أن الترخيص والتنفيذ الفعلي يجب أن يبقيا مع مكتب هندسي مرخّص، ما يحدّ من كونها بديلاً كاملاً عن الممارسة المهنية.",
+  "why_it_matters": "يوضح قدرة نماذج اللغة الحديثة على أداء مهام هندسية متخصصة تتطلب مراجعة معايير تقنية دقيقة، لا مجرد توليد نصوص عامة.",
+  "original_text": "فيلا دورين وملحق في الرياض\nوعدد المهندسين اللي رسموها: صفر\n\nعطيت Claude Opus 5.6 أرض 15 × 25 وطلبت منه يصممها من البداية.\n\nرسم المخططات، وراجعها على اشتراطات الوزارة ودليل الكود السعودي.\n\nوفي المراجعة طلع خطأ من رسمه: الدرج يوقف قبل الدور الأول بـ 70 سم. صلحه وكمل.\n\nبعدها دخلت البيت غرفة غرفة، وشفت وين تطيح الشمس في عز الصيف.\n\nالرخصة والتنفيذ يبقون على المكتب الهندسي. بس تدخل عليهم وأنت عارف وش تبي.\n\nوش أول شيء بتغيره في هالبيت؟",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 58,
+  "metrics": {
+   "likes": 39,
+   "replies": 4,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 29,
+   "views": 3282
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "opus-usecases",
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4187",
+  "serial": 4187,
+  "serial_display": "#004187",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2136309795040993770",
+  "source_native_id": "2136309795040993770",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-25T03:55:20Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "دراسة ترصد 166 أداة تنظيمية للذكاء الاصطناعي في الخليج",
+  "arabic_summary": "رصدت دراسة لمركز ICAIRE وجود 166 أداة تشريعية وتنظيمية متعلقة بالذكاء الاصطناعي في دول الخليج، تتوزع بين قوانين عامة وأدوات غير ملزمة ولوائح متخصصة ملزمة. يطرح الكاتب سؤالًا حول حاجة الخليج لقانون شامل على غرار AI Act الأوروبي.",
+  "detailed_explanation": "الدراسة الصادرة عن مركز ICAIRE تقسّم الأدوات التنظيمية الخليجية إلى ثلاث فئات: 87 قانونًا عامًا، و57 أداة غير ملزمة، و22 لائحة ملزمة متخصصة فقط بالذكاء الاصطناعي، ما يعكس أن الغالبية العظمى من التنظيم إما عامة أو غير ملزمة.\n\nيرى الكاتب أن نهج المرونة المتبع في الخليج مناسب حاليًا بالنظر لمستوى الإنتاج التقني المحلي، لكنه يتساءل إن كان الوقت قد حان لإصدار تشريع شامل مخصص للذكاء الاصطناعي على غرار AI Act الأوروبي، في إشارة لتحوّل تدريجي محتمل في السياسات المستقبلية.",
+  "why_it_matters": "يعطي صورة واقعية عن حالة التنظيم القانوني للذكاء الاصطناعي في المنطقة، وهو سياق مهم لفهم البيئة التشريعية التي تعمل فيها الشركات والمطورون محليًا.",
+  "original_text": "تنظيم الذكاء الاصطناعي في الخليج\n\nدراسة لمركز ICAIRE ترصد 166 أداة تشريعية وتنظيمية خليجية:\n\n- 87 قانون عام\n- 57 أداة غير ملزمة\n- 22 لائحة ملزمة متخصصة فقط\n\nرأي خاص…\nالتنظيم في الخليج يتبع المرونة من أجل الابتكار… حسب مستوى الانتاج التقني وعمقه فإن هذا هو الافضل وواقعي تماماً …\n\nولكن…\nهل حان للخليج أن يكون له AI Act على غرار أوروبا؟",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "ICAIRE"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 33,
+  "metrics": {
+   "likes": 3,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 1046
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4188",
+  "serial": 4188,
+  "serial_display": "#004188",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2136206583507939670",
+  "source_native_id": "2136206583507939670",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-24T21:05:12Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نسخة مفتوحة المصدر مجانية من أداة Skydive من OpenAI",
+  "arabic_summary": "مشروع مفتوح المصدر باسم freefall يقدّم بديلًا مجانيًا لأداة Skydive من OpenAI التي تتحكم بالحاسوب نيابة عن المستخدم وتُقتصر على الاشتراكات المدفوعة في ChatGPT. المشروع حصل على أكثر من 35,000 نجمة على GitHub، ويعمل مع Claude وGemini أو نماذج محلية مجانية، كما يتيح لـ Claude Code التحكم بالشاشة من خلاله.",
+  "detailed_explanation": "أداة Skydive من OpenAI تتيح التحكم الكامل بشاشة الحاسوب: فتح التطبيقات، الكتابة، النقر، تنفيذ المهام بناءً على أمر نصي، لكنها محصورة بالخطط المدفوعة الأعلى من ChatGPT. المشروع المفتوح المصدر freefall يقدّم الوظيفة نفسها مجانًا، مع طبقة أمان تتمثل في طلب التأكيد قبل أي إرسال أو حذف أو دفع، وإمكانية الإيقاف الفوري بالضغط على Escape مرتين.",
+  "why_it_matters": "يفتح الباب أمام أي مستخدم للحصول على أتمتة تحكم كامل بالحاسوب دون الحاجة لاشتراك مدفوع، وهذا يمسّ مباشرة أدوات يستعملها عزيز مثل Claude وClaude Code.",
+  "original_text": "Someone just built a free, open-source version of OpenAI’s Skydive.\n\nAnd it already has over 35,000 stars on GitHub.\n\nOpenAI’s Skydive takes over your computer and does tasks for you, but it’s locked to ChatGPT’s top paid plans.\n\nYou hold Control and Space, tell it what you want, and it watches your screen, opens your apps, and does all the clicking and typing for you.\n\nBefore it sends, deletes or pays for anything, it asks you first. And pressing Escape twice stops everything.\n\nLink: https://t.co/TWO5NiPdx4\n\nIt works with Claude, Gemini, or even a free model running on your own computer.\n\nAnd Claude Code can control your screen through it too.",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي ينفّذ مهامًا بشكل مستقل"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "OpenAI",
+   "Skydive",
+   "Claude",
+   "Claude Code",
+   "Gemini",
+   "GitHub"
+  ],
+  "change_types": [
+   "Open Source",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 57,
+  "metrics": {
+   "likes": 16,
+   "replies": 5,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 30,
+   "views": 4236
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [
+   "https://github.com/walidboulanouar/freefall"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4189",
+  "serial": 4189,
+  "serial_display": "#004189",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2136056350962794698",
+  "source_native_id": "2136056350962794698",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-24T11:08:14Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل لعمل Fine-tuning لنموذج يكتب بأسلوبك الشخصي",
+  "arabic_summary": "يشير المنشور إلى إمكانية عمل Fine-tuning لنموذج صغير يحاكي أسلوب الكتابة الشخصي بتكلفة بسيطة جدًا، ويصف ذلك كمشروع ترفيهي يمكن إنجازه خلال العطلة. النص المقتبس يذكر أن النموذج حقق تصنيف «مكتوب بالكامل من إنسان» على أداة Pangram لكشف نصوص الذكاء الاصطناعي.",
+  "detailed_explanation": "يتحدث المنشور عن تجربة شخصية في عمل Fine-tuning لنموذج لغوي صغير ليكتب بأسلوب الكاتب نفسه، بتكلفة تتراوح بين 4 و8 دولارات فقط — وهو رقم يكسر الصورة النمطية بأن تخصيص النماذج يتطلب موارد ضخمة.\n\nالنص المقتبس يذكر أن النتيجة اجتازت اختبار Pangram لكشف النصوص المولّدة بالذكاء الاصطناعي بتصنيف «مكتوب بالكامل من إنسان»، وهو مؤشر مثير للاهتمام حول قدرة النماذج المخصصة على تقليد الأسلوب البشري بدقة عالية، مع وجود دليل عملي يمكن تسليمه لوكيل برمجي لتنفيذ الخطوات.",
+  "why_it_matters": "يوضح أن تخصيص نموذج كتابة شخصي صار في متناول الأفراد بتكلفة زهيدة جدًا ووقت قصير، دون حاجة لفريق أو ميزانية كبيرة.",
+  "original_text": "Fine tune a model to write like you for $4-8 dollars.\n\nFun project for the holidays:",
+  "glossary": [
+   {
+    "term": "Fine-tuning",
+    "ar": "ضبط دقيق للنموذج على بيانات خاصة"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "تسويق ومحتوى"
+  ],
+  "entities": [
+   "Pangram"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 86,
+  "metrics": {
+   "likes": 263,
+   "replies": 4,
+   "reposts": 9,
+   "quotes": 1,
+   "bookmarks": 531,
+   "views": 41036
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "It's easy and fun to train your own AI model; I made one that sounds like me and gets 100% human written on Pangram (if you care about that kind of thing, I was just curious if it's possible).\n\nGuide to hand to your coding agent this weekend: https://t.co/duuHBNssqQ"
+  },
+  "cluster_id": "finetune-writing-style",
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2136238866810146861"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4190",
+  "serial": 4190,
+  "serial_display": "#004190",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136212717744582796",
+  "source_native_id": "2136212717744582796",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-24T21:29:35Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دمج Opus 5.6 مع Higgsfield MCP لإنتاج مشاهد ثلاثية الأبعاد واقعية",
+  "arabic_summary": "مستخدم شارك تجربة استخدام Claude Opus 5.6 مع Higgsfield MCP لإنشاء مشاهد فوتوريالستية داخل برنامج Blender دون استخدام أي نماذج توليد فيديو، معتمدًا على Opus لتركيب المشهد ومحاكاة الفيزياء، وHiggsfield لمعالجة الإضاءة والعرض.",
+  "detailed_explanation": "التجربة تبرز نمط استخدام متصاعد لـ MCP كجسر بين نموذج لغوي (Opus 5.6) وبرامج تخصصية مثل Blender، حيث يتولى النموذج تركيب المشهد ومحاكاة حركة الأجسام بينما تتكفل خدمة Higgsfield بمعالجة الإضاءة والعرض النهائي عبر معالجات GPU مخصصة.\n\nهذا النمط يفتح الباب أمام مصممي الجرافيك والمؤثرات البصرية لاستخدام الأوامر النصية بدلاً من إتقان برمجيات التصميم المعقدة، وهو تحول مهني يستحق المتابعة لمن يعمل في إنتاج المحتوى المرئي.",
+  "why_it_matters": "يوضح كيف يمكن لـ MCP أن يربط نموذج لغة عام بأدوات تصميم ثلاثي الأبعاد متخصصة، موسّعًا استخدام النماذج اللغوية إلى مهام إنتاج بصري معقد لم تكن مصممة لها أصلًا.",
+  "original_text": "Opus 5.6 + Higgsfield MCP are scary good at creating photorealistic shots\n\nthis whole scene was made only by Opus 5.6 in Blender, no video models used.\n\nHiggsfield MCP was used to create a kitchen where a cactus pops instead of the balloon and sunlight gets squeezed out of a sponge:\n\n> Opus 5.6 for scene composition and object dynamics\n> Blender for 3D modeling and physics simulations\n> Higgsfield GPUs for lighting and rendering\n\nfor my personal setups, i'm using Higgsfield GPUs (H100) on a daily basis inside T3 Code\n\nit makes rendering just as easy as prompting Claude",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Claude",
+   "Higgsfield"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 48,
+  "metrics": {
+   "likes": 24,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 7,
+   "views": 1661
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Meet Higgsfield x Claude Opus 5.6.\n\nThe most capable Opus model yet, now for CGI and VFX.\n\n> Generate 3D assets\n> Set up camera and lighting\n> Simulate destruction, smoke and fire\n> Rig and animate faces\n\nTry now in Claude via Higgsfield MCP. https://t.co/NMQy7jw1a0"
+  },
+  "cluster_id": "higgsfield-opus",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136169274901160046"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136161943861751869"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136158561998667916"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136072856085651845"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136046937438572577"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4191",
+  "serial": 4191,
+  "serial_display": "#004191",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2136144527278907470",
+  "source_native_id": "2136144527278907470",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-24T16:58:37Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تجربة بناء 10 وكلاء يعملون داخل ملف Excel واحد",
+  "arabic_summary": "يشارك الكاتب تجربته في بناء نظام من 10 وكلاء ذكاء اصطناعي، كل واحد منهم مسؤول عن مهمة محددة لجمع بيانات من مصادر مختلفة في ملف Excel واحد، مع وكيل إضافي مخصص للمراجعة النهائية. التجربة تمت على بيانات افتراضية قبل الربط الفعلي، وظهرت بعض الأخطاء بسبب العمل المتزامن.",
+  "detailed_explanation": "التجربة تقدّم حالة استخدام واقعية لبنية تعدد الوكلاء (Multi-agent): كل وكيل يُكلَّف بجمع بيانات من مصدر معين على جهاز الكاتب، بينما يتولى وكيل أخير مهمة الضبط والمراجعة النهائية قبل التسليم.\n\nالنتيجة وُصفت بأنها «جيدة جدًا» لكن ظهرت أخطاء ناتجة عن العمل المتزامن بين الوكلاء، وهي مشكلة معروفة في تنسيق عدة Agents على مهمة واحدة، ولم يُحسب الكاتب التكلفة الإجمالية للتجربة بعد.",
+  "why_it_matters": "مثال عملي على تنسيق عدة Agents لإنجاز مهمة مركّبة واحدة، وهو نمط متصاعد الأهمية في أتمتة العمل المكتبي.",
+  "original_text": "10 وكلاء يعلموا في ملف أكسل واحد\n\nاليوم قررت اضبط ملف للشركة بحيث يجمع كل البيانات من مصادر مختلفة على جهازي وكل وكيل له مهمة خاصة فيه ووكيل مسؤول عن الضبط النهائي والمراجعة بعد التسليم\n\nالتجربة على بيانات افتراضية قبل الربط الفعلي\n\nالنتيجة: جيد جداً (ظهرت بعض الاخطاء نتيجة العمل المتزامن) وما حسبت التكلفة\n\nالفيديو",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي ينفّذ مهمة بشكل مستقل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "بيانات وتحليلات",
+   "أعمال وإدارة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 71,
+  "metrics": {
+   "likes": 150,
+   "replies": 3,
+   "reposts": 17,
+   "quotes": 0,
+   "bookmarks": 79,
+   "views": 10538
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4192",
+  "serial": 4192,
+  "serial_display": "#004192",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136178823016181833",
+  "source_native_id": "2136178823016181833",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-24T19:14:54Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل عملي لإنتاج مقطع أنمي قتالي بالذكاء الاصطناعي ونشر أوامره",
+  "arabic_summary": "صانع محتوى شارك تجربته في إنتاج مشهد قتال أنمي باستخدام مجموعة أدوات (Opus 5.6 وKling 4.5 وHiggsfield وNB3)، بكلفة وزمن محددين، ونشر كل الأوامر (prompts) المستخدمة كملف يمكن لأي شخص نسخه وتطبيقه.",
+  "detailed_explanation": "ما يميز هذا المنشور هو مشاركة ملف الأوامر (.md) كاملاً بدل الاكتفاء بالنتيجة، ما يجعله مرجعًا عمليًا لصانعي المحتوى الراغبين في تكرار نفس أسلوب الإنتاج بدلاً من البدء من الصفر.\n\nيبرز أيضًا نمط تجميع عدة أدوات متخصصة (نموذج لغوي لتوليد المشاهد ونماذج فيديو متعددة) في خط إنتاج واحد، وهو اتجاه متزايد في صناعة المحتوى المرئي بالذكاء الاصطناعي.",
+  "why_it_matters": "يقدّم نموذجًا عمليًا قابلًا للتكرار لإنتاج محتوى فيديو احترافي بالذكاء الاصطناعي، مع كشف الأوامر الفعلية بدل الاكتفاء بعرض النتيجة النهائية.",
+  "original_text": "RT @DeRonin_: How I made this AI anime fight and how to monetize it\n\n$150 burnt in credits, 122 shots, 25 hours of work\n\nOpus 5.6 + Kling 4.5 + Higgsfield + NB3\n\nEvery prompt + the process as a .md file you can steal ⬇️🧵 https://t.co/y2ayFmcvNb",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Prompt"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Kling",
+   "Higgsfield"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 1847,
+   "replies": 207,
+   "reposts": 199,
+   "quotes": 43,
+   "bookmarks": 2044,
+   "views": 1020468
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4193",
+  "serial": 4193,
+  "serial_display": "#004193",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2136078185066274886",
+  "source_native_id": "2136078185066274886",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-24T12:35:00Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "اقتراح بناء Guardrails Engine مركزي لضبط الأكواد المولّدة",
+  "arabic_summary": "ينصح الكاتب المبرمجين الذين يستخدمون الذكاء الاصطناعي لكتابة الكود ببناء ما يسميه Guardrails Engine — منتج مركزي يحتوي سياسات وضوابط ثابتة تُستدعى مع أي مشروع، بحيث تبقى هذه القواعد سارية بغض النظر عن تغيّر النموذج أو الوكلاء المستخدمة.",
+  "detailed_explanation": "الفكرة المطروحة هي فصل سياسات الجودة والأمان عن المشروع نفسه، وتحويلها إلى وحدة مستقلة (Guardrails Engine) يمكن استدعاؤها في أي مشروع جديد، بغض النظر عن النموذج أو الـ Agent المستخدم في الكتابة.\n\nهذا النمط يحل مشكلة شائعة عند الاعتماد على أدوات توليد الكود: تبدّل الأدوات والنماذج بمرور الوقت قد يؤدي لتآكل الضوابط المتفق عليها إن لم تكن مركزية ومستقلة عن كل مشروع على حدة.",
+  "why_it_matters": "يقدّم نمط هندسي عملي لضمان استمرارية معايير الجودة والأمان عبر مشاريع متعددة تعتمد على Agents متغيرة، بدل تكرار الضبط يدويًا في كل مرة.",
+  "original_text": "مبرمج وتكتب كود بال AI ؟!!! تعال اقولك هذي المعلومة الرهيبة\n\nانصحك تسوي شيء اسمه Guardrails Engine⚙️🔒\n\nبس وشو؟\nسياسات وضوابط تكون قوية وتستدعيها مع اي مشروع تشتغل عليه، يعني تكون منتج مركزي.\nبحيث مهما تغير المشروع، النموذج، الوكلاء او ال Agents، تضل هذي السياسات موجودة ومحد يتجرأ يتجاهلها!!!",
+  "glossary": [
+   {
+    "term": "Guardrails",
+    "ar": "ضوابط أمان وجودة تحكم سلوك النظام"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 67,
+  "metrics": {
+   "likes": 76,
+   "replies": 3,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 74,
+   "views": 4392
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "guardrails-engine",
+  "also_reported": [
+   {
+    "author": "madebymouath",
+    "url": "https://x.com/madebymouath/status/2136025830631277017"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4194",
+  "serial": 4194,
+  "serial_display": "#004194",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2136174455386992741",
+  "source_native_id": "2136174455386992741",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-24T18:57:33Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Perplexity تدرّب وكيلًا داخليًا لإدارة سجل التحديثات تلقائيًا",
+  "arabic_summary": "فريق المنتج في Perplexity درّب Agent أسموه Teammate ليتولى إدارة سجل تحديثات المنتج (changelog)، فعندما تتجمع إطلاقات كافية لإصدار جديد يحدّث مستند Google Doc ويراسل أصحاب الإطلاقات في Slack لطلب التفاصيل ويرد على التعليقات، ثم يراجع الفريق العمل قبل النشر النهائي.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال واقعي على استخدام Agent داخلي لأتمتة عمل تنسيقي متكرر بين أدوات متعددة مع إبقاء مراجعة بشرية نهائية.",
+  "original_text": "Our product team trained a Teammate to own our changelog.\n\nWhen enough launches ship for a new edition, it updates the Google Doc, messages launch owners in Slack for details, and resolves comments.\n\nThe team then steps in for a final review before publishing. https://t.co/MTXEUHoKDI",
+  "glossary": [
+   {
+    "term": "Teammate",
+    "ar": "وكيل زميل عمل"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "Perplexity"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 71,
+  "metrics": {
+   "likes": 178,
+   "replies": 50,
+   "reposts": 16,
+   "quotes": 14,
+   "bookmarks": 29,
+   "views": 29370
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4195",
+  "serial": 4195,
+  "serial_display": "#004195",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136143786430632394",
+  "source_native_id": "2136143786430632394",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-24T16:55:40Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Higgsfield تطلق خصمًا يصل إلى 55% على نماذج الفيديو عبر API",
+  "arabic_summary": "أعلنت Higgsfield عن تخفيضات موسمية تصل إلى 55% على عدد من نماذج توليد الفيديو عبر واجهتها البرمجية (API)، تشمل Happy Wan وMuse Video 2.0 وSeedance 2.6 وKling 4.5 Preview، سارية حتى الأول من يناير.",
+  "detailed_explanation": "",
+  "why_it_matters": "تغيّر في التسعير يخفض تكلفة الوصول لنماذج توليد الفيديو عبر API لفترة محدودة، ما يهم المطورين الذين يبنون عليها.",
+  "original_text": "RT @higgsfield_ai: Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1. https://t.co/QPcDTMTvTO",
+  "glossary": [],
+  "audience_topic": "خارج الاهتمام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Higgsfield"
+  ],
+  "change_types": [
+   "Pricing Change"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 74,
+  "metrics": {
+   "likes": 204,
+   "replies": 29,
+   "reposts": 47,
+   "quotes": 5,
+   "bookmarks": 51,
+   "views": 24484
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4196",
+  "serial": 4196,
+  "serial_display": "#004196",
+  "source_type": "x",
+  "source_url": "https://x.com/MistralAI/status/2136113685974421903",
+  "source_native_id": "2136113685974421903",
+  "source_name": "Mistral",
+  "source_site": "x.com",
+  "author": "MistralAI",
+  "published_at": "2026-12-24T14:56:04Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Mistral تطلق نسخة محسّنة من harness الترميز Vibe بعد أسبوع من Mistral 5",
+  "arabic_summary": "Mistral تعلن عن تحسين في harness الخاص بوكيل الترميز Vibe، مع ارتفاع نقاط نموذجي Nano وFlash في مؤشر Artificial Analysis لوكلاء الترميز (من 31 إلى 42 للأول ومن 43 إلى 47 للثاني).",
+  "detailed_explanation": "",
+  "why_it_matters": "تحسين قياس في قدرات وكلاء الترميز يعكس تنافسًا سريعًا بين الشركات على أداء Agents المخصصة للبرمجة.",
+  "original_text": "Spare a thought for the coding agents who won't get the holidays off. \n\nOne week after Mistral 5, we are releasing a better harness for Vibe. \nNano: 31 → 42\nFlash: 43 → 47 \n\nScores on the Artificial Analysis Coding Agent Index. https://t.co/6XEoniSrvD",
+  "glossary": [
+   {
+    "term": "Harness",
+    "ar": "إطار تشغيل الوكيل"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "مقياس أداء"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج",
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Mistral",
+   "Vibe"
+  ],
+  "change_types": [
+   "Upgrade",
+   "Model Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 4957,
+   "replies": 329,
+   "reposts": 381,
+   "quotes": 241,
+   "bookmarks": 625,
+   "views": 291421
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4197",
+  "serial": 4197,
+  "serial_display": "#004197",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2136003442745503905",
+  "source_native_id": "2136003442745503905",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-24T07:38:00Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تجربة شخصية: استخدام Opus 5.6 لمراجعة أكواد مصنع برمجي",
+  "arabic_summary": "صاحب المنشور يبني نظامًا يسميه AI Software Factory، واستخدم نموذج Opus 5.6 لمراجعة الأكواد بصرامة قبل قبولها، وعدّل طريقة كتابة PRs لتتضمن ملخصًا وسببًا لكل تغيير.",
+  "detailed_explanation": "",
+  "why_it_matters": "يعكس أسلوبًا عمليًا في دمج مراجعة النماذج ضمن تدفق عمل برمجي حقيقي، وهو مفيد لمن يبني أنظمة مشابهة.",
+  "original_text": "RT @madebymouath: الساعة 12:38am 🕕\nجالس امشي خطوة بخطوة في النظام اللي ابنيه ال AI Software Factory\n \nلاني اشوف لازم ينبى على اساس قوي عشان تضمن نتائج الكود، استغليت النموذج الجديد Opus 5.6لان نتائجة في Coding ممتازة وقلت له يراجع كل الشغل وماقصر جلدهم جلد.\n\nعدلت على الPRs اللي يسوها بحيث يضيف تحت ملخص وسبب للشغل اللي سواه.\n\nعطوني خبراتكم",
+  "glossary": [
+   {
+    "term": "PR",
+    "ar": "طلب دمج الكود"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Opus 5.6"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 52,
+  "metrics": {
+   "likes": 16,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 1,
+   "bookmarks": 19,
+   "views": 4719
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4198",
+  "serial": 4198,
+  "serial_display": "#004198",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2136104019332358160",
+  "source_native_id": "2136104019332358160",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-24T14:17:39Z",
+  "fetched_at": "2026-12-25T05:41:51Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة أتمتة لإغلاق المهام المعلّقة عبر جلسة وكيل مستمرة",
+  "arabic_summary": "صاحب المنشور بنى أتمتة تعمل مرتين يوميًا باسم Open Loops تُنشئ واجهة مصغّرة لعرض المهام غير المكتملة وترسلها نصيًا، مع إمكانية إغلاقها من داخل جلسة وكيل واحدة مستمرة.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال عملي على استخدام Agent لإدارة المهام الشخصية بشكل منظم بدل تشتتها بين مشاريع متعددة.",
+  "original_text": "I've set up a 2x/day automation called Open Loops which encourages the closing of loops in order of priority. It creates a scrollable UI (mini app) of my open loops and it even texts it to me, and i can check them off. \n\nBasically have one ongoing session that's only focused on closing loops.",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 89,
+  "metrics": {
+   "likes": 496,
+   "replies": 51,
+   "reposts": 17,
+   "quotes": 5,
+   "bookmarks": 650,
+   "views": 30236
+  },
+  "metrics_captured_at": "2026-12-25T05:41:51Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "\"Unclosed loops\" - that's gonna be a popular phrase these next 12 months.\n\nI feel this like crazy with ai...I have SO many unclosed loops in my life right now.\n\nBecause it so easy to start new projects, you have 10 times more unfinished projects, tasks, etc, and, thus, unclosed loops than ever before.\n\nAnd that's wildly unsettling. Things that aren't finished. Stuff you still have to do.\n\nUnclosed"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
