@@ -1,0 +1,1072 @@
+[
+ {
+  "id": "c4218",
+  "serial": 4218,
+  "serial_display": "#004218",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2136979889773289561",
+  "source_native_id": "2136979889773289561",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-27T00:18:03Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Code Mode من Cloudflare يقلّص استهلاك توكنز MCP بنسبة 99.9%",
+  "arabic_summary": "أتاحت Cloudflare لوكلاء الذكاء الاصطناعي الوصول إلى أكثر من 2500 نقطة اتصال API باستخدام أداتين فقط بدل تحميل كل تعريفات الأدوات، عبر تقنية Code Mode التي تجعل الوكيل يبحث عن الأداة وينفذها برمجيًا عند الحاجة فقط. النتيجة انخفاض استهلاك التوكنز من 1.17 مليون إلى نحو 1000 توكن فقط.",
+  "detailed_explanation": "المشكلة التي يعالجها هذا الخبر معروفة لمن يبني وكلاء يعتمدون على MCP: كل أداة مُعرَّفة ضمن الخادم تستهلك جزءًا من الـ Context Window للنموذج، فإذا ضمّ الوكيل عشرات الأدوات فإن مجرد تحميل تعريفاتها يستنزف مساحة كبيرة من النافذة السياقية قبل حتى بدء التنفيذ الفعلي.\n\nحل Cloudflare المسمّى Code Mode يقلب الفكرة: بدل تحميل كل تعريفات الأدوات مسبقًا، يبحث الوكيل عن الأداة المطلوبة وينفذها برمجيًا عند الحاجة فقط باستخدام أداتين أساسيتين، ما يقلّص استهلاك التوكنز من 1.17 مليون إلى حوالي ألف توكن فقط، أي انخفاض بنسبة 99.9%.\n\nالخلاصة التي يطرحها الكاتب أن MCP كبروتوكول لم ينتهِ، لكن أسلوب تحميل كل الأدوات دفعة واحدة في سياق الوكيل أصبح تصميمًا يصعب تبريره اقتصاديًا، وهذا يمسّ مباشرة كل من يصمم أنظمة وكلاء تعتمد على عدد كبير من الأدوات عبر MCP.",
+  "why_it_matters": "يمسّ جوهر تصميم بنية MCP نفسها، إذ يقترح بديلاً أكفأ من حيث استهلاك الـ Context Window لأي وكيل يتعامل مع عدد كبير من الأدوات.",
+  "original_text": "من 1.17 مليون توكن إلى 1,000 فقط!\n\nCloudflare أتاحت لوكلاء الذكاء الاصطناعي الوصول إلى أكثر من 2,500 نقطة اتصال API باستخدام أداتين أساسيتين فقط.\n\nانخفاض بنسبة 99.9% في استهلاك توكنز تعريف الأدوات.\n\nالسر في Code Mode: الوكيل يبحث عن الأداة عند الحاجة وينفذها برمجيًا.\n\nـMCP  لم يمت لكن تحميل جميع الأدوات  أصبح تصميم يصعب تبريره.",
+  "glossary": [
+   {
+    "term": "Code Mode",
+    "ar": "أسلوب تنفيذ الأدوات برمجيًا عند الحاجة بدل تحميل تعريفاتها مسبقًا"
+   },
+   {
+    "term": "Context Window",
+    "ar": "النافذة السياقية التي يعالجها النموذج دفعة واحدة"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Cloudflare",
+   "MCP"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 52,
+  "metrics": {
+   "likes": 20,
+   "replies": 2,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 15,
+   "views": 1145
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "MCP is cooked.\n\nCloudflare says its Code Mode does the same job on about 1,000 tokens instead of 1.17 million.\n\nIf you're still stuffing 50 MCP tools into your agent's context, you're burning money for nothing.\n\nChange my mind. https://t.co/2ILPsmcW9j"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4219",
+  "serial": 4219,
+  "serial_display": "#004219",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136892349896667219",
+  "source_native_id": "2136892349896667219",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-26T18:30:12Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Anthropic تنشر 20 مستودعًا على GitHub لبناء مجموعات Agent",
+  "arabic_summary": "أصدرت فرق هندسية في Anthropic عشرين مستودعًا مفتوحًا على GitHub تضم ملفات Skills وplugins وSDKs وأمثلة Agent جاهزة، بهدف تمكين بناء مجموعات وكلاء مستقلة تعمل بالتوازي باستخدام Opus 5.6 وSonnet 5.6.",
+  "detailed_explanation": "يسرد المنشور عشرين مستودعًا صادرة عن مهندسي Anthropic، مقسّمة إلى فئات: ملفات قواعد تحمّلها الوكلاء أولًا مثل مستودع skills وclaude-plugins-official الذي يضم أوامر ووكلاء وhooks وMCP، ومستودع knowledge-work-plugins للبحث والعمليات، وclaude-cookbooks لأنماط orchestrator-worker.\n\nكما تضم القائمة claude-code بوصفه الوكيل الأساسي، وAgent SDK بنسختيه Python وTypeScript، إضافة إلى أمثلة عملية ونماذج بدء سريعة (quickstarts) يمكن نشرها مباشرة.\n\nهذا الإصدار يهمّ بشكل مباشر من يبني ملفات Skills أو ينظّم مجموعات Agent متعددة تعمل بالتوازي، لأنه يجمع في مكان واحد موارد البناء الأساسية التي تغطي من تعريف المهارات إلى تركيب الوكلاء وربطهم بـ MCP.",
+  "why_it_matters": "مجموعة موارد رسمية من Anthropic تغطي بناء Skills وplugins وMCP وAgent SDKs في مكان واحد، وهي مرجع عملي مباشر لكل من يبني أنظمة وكلاء بـ Claude.",
+  "original_text": "RT @0xMovez: holy f*ck, Anthropic engineers released 20-GitHub repos you need to build Agent Ensembles with Opus 5.6\n\nthis is f*cking gold\n\nit will set you up with a fully autonomous orchestra that saves $100K/month with 10k+ agent ensembles:\n\n• RULES: every agent loads these first\n\n01. skills → skill files your agents load only when needed\n> https://t.co/2e7qa5ASLC\n\n02. claude-plugins-official → commands, agents, hooks and MCP\n> https://t.co/uM1vxWchog\n\n03. knowledge-work-plugins → plugins for research and ops agents\n> https://t.co/wC0RqiwGAE\n\n04. claude-cookbooks → orchestrator-worker patterns to copy\n> https://t.co/uJT3pre2Rh\n\n• OPUS 5.6 leads the ensemble\n\n05. claude-code → the agent every seat runs on\n> https://t.co/y25jQw96gs\n\n06. cwc-long-running-agents → a second model checks if it's really done\n> https://t.co/EUrewwEGdW\n\n07. single-agent-loop-kit → shows which subagents you don't need\n> https://t.co/vVO94xn2Oe\n\n08. launch-your-agent → from idea to a live Managed Agent\n> https://t.co/jAzfm9BTEI\n\n• SONNET 5.6 builds in parallel\n\n09. Agent SDK Python → the Claude Code loop as a library\n> https://t.co/j1yv8wYHR4\n\n10. Agent SDK TypeScript → the same loop for Node\n> https://t.co",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة يزوّد النموذج بتعليمات وأدوات متخصصة"
+   },
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   },
+   {
+    "term": "Agent SDK",
+    "ar": "حزمة أدوات برمجية لبناء الوكلاء"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill",
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Anthropic",
+   "Claude Opus 5.6",
+   "Claude Sonnet 5.6",
+   "Claude Code"
+  ],
+  "change_types": [
+   "Open Source",
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 81,
+  "metrics": {
+   "likes": 165,
+   "replies": 16,
+   "reposts": 25,
+   "quotes": 0,
+   "bookmarks": 321,
+   "views": 22017
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [
+   "http://github.com/anthropics/skills",
+   "http://github.com/anthropics/claude-plugins-official",
+   "http://github.com/anthropics/knowledge-work-plugins",
+   "http://github.com/anthropics/claude-cookbooks"
+  ],
+  "quoted": null,
+  "cluster_id": "anthropic-repos-release",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136874907627585812"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4220",
+  "serial": 4220,
+  "serial_display": "#004220",
+  "source_type": "x",
+  "source_url": "https://x.com/Abdulaziz_Hmadi/status/2136873545581928504",
+  "source_native_id": "2136873545581928504",
+  "source_name": "عبدالعزيز الحمادي",
+  "source_site": "x.com",
+  "author": "Abdulaziz_Hmadi",
+  "published_at": "2026-12-26T17:15:29Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "أدوات معالجة ملفات محلية في المتصفح تحمي الخصوصية",
+  "arabic_summary": "رصد الكاتب موقعين — BentoPDF وTabTasker — يعالجان الملفات (PDF، صور، صوت) مباشرة داخل المتصفح باستخدام JavaScript وWebAssembly دون رفعها لخوادم الشركة. يقدّم TabTasker أيضًا تلخيص نصوص بالذكاء الاصطناعي محليًا. حذّر الكاتب من أن المعالجة المحلية لا تعني أمانًا تامًا لاحتمال اختراق الموقع نفسه.",
+  "detailed_explanation": "الفكرة المحورية في المنشور هي أن بعض الأدوات الحديثة أصبحت تنفّذ عمليات معالجة الملفات بالكامل داخل متصفح المستخدم، دون إرسال أي بيانات لخوادم بعيدة، وذلك بالاستفادة من تقنيات مثل WebAssembly التي تتيح تشغيل كود قريب من الأداء الأصلي داخل المتصفح.\n\nمن بين الأدوات المذكورة TabTasker الذي يضم ميزة تلخيص نصوص بالذكاء الاصطناعي تعمل محليًا، وهو ما يميزها عن أدوات الذكاء الاصطناعي السحابية التقليدية التي ترسل البيانات لمعالجتها خارجيًا.\n\nمع ذلك نبّه الكاتب إلى أن العمل محليًا لا يعني حماية مطلقة، فالثغرات الأمنية في الموقع نفسه أو في مكتباته البرمجية تبقى واردة، وهي نقطة مهمة لمن يتعامل مع ملفات حساسة.",
+  "why_it_matters": "يهمّ من يبحث عن أدوات إنتاجية تحافظ على خصوصية الملفات دون الاعتماد على خوادم خارجية.",
+  "original_text": "RT @Abdulaziz_Hmadi: انتشرت بعض المواقع الي توفر خدمات لتعديل ومعالجة ملفاتك مباشرة على جهازك، بدون ما تحتاج ترفعها على خوادم الشركة، للحفاظ على خصوصيتك وعدم مشاركة بياناتك مع أحد.\n\nتحققت بنفسي من آلية عمل بعضها، وأجريت عدة تجارب على معالجة ملفات PDF، وفعلاً ما رصدت خلالها رفع المستندات خارج جهازي!\n\nلذلك هذي من أفضل خدمتين في هذا المجال:\n\n* BentoPDF\nيقدم أكثر من 100 أداة مجانية، تشمل دمج ملفات PDF وتقسيمها وضغطها وتحريرها، وتحويل الملفات من وإلى PDF، وإضافة التوقيعات وكلمات المرور، واستخراج النصوص والصور، وغيرها.\nhttps://t.co/HYfr2AJhE5\n\n* TabTasker\nيقدم 73 أداة مجانية، تشمل تعديل الصور وإزالة خلفياتها، وتحويل الملفات، وتحرير المقاطع الصوتية وتفريغها إلى نصوص، واستخراج النصوص من الصور، وتلخيص النصوص بالذكاء الاصطناعي محلياً.\nhttps://t.co/qm1ZvmSxb0\n\nومع ذلك، أنصحك بتجنّب استخدام هذه المواقع لمعالجة ملفاتك الحساسة؛ لأن المعالجة المحلية لا تعني الأمان التام، فقد يتعرض الموقع أو إحدى مكتباته البرمجية للاختراق في أي وقت.\n\nكيف تعمل هذه الخدمات بدون تحتاج ترفع ملفاتك على خوادم الشركة؟\nتعمل من خلال تفعيل أدوات داخل متصفحك، باستخدام تقنيات مثل JavaScript وWebAssembly، وتستخدم معالج جهازك وذاكرته لتنفيذ العمليات على ملفاتك مباشرة، بدلاً من إرسالها إلى خوادم الشركة لمعالجتها.",
+  "glossary": [
+   {
+    "term": "WebAssembly",
+    "ar": "تقنية تشغّل كودًا قريبًا من أداء الآلة داخل المتصفح"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "BentoPDF",
+   "TabTasker"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 1866,
+   "replies": 43,
+   "reposts": 257,
+   "quotes": 0,
+   "bookmarks": 1201,
+   "views": 115872
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [
+   "https://bentopdf.com",
+   "https://tabtasker.com"
+  ],
+  "quoted": null,
+  "cluster_id": "bentopdf-tabtasker",
+  "also_reported": [
+   {
+    "author": "Abdulaziz_Hmadi",
+    "url": "https://x.com/Abdulaziz_Hmadi/status/2136800885791416710"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4221",
+  "serial": 4221,
+  "serial_display": "#004221",
+  "source_type": "x",
+  "source_url": "https://x.com/Wa7d_ai/status/2136831906402476259",
+  "source_native_id": "2136831906402476259",
+  "source_name": "مجتمع واحد",
+  "source_site": "x.com",
+  "author": "Wa7d_ai",
+  "published_at": "2026-12-26T14:30:01Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "قالب لكتابة أوامر دقيقة قبل تفويض الوكلاء بالمهام",
+  "arabic_summary": "منشور يقدّم قالبًا لصياغة الطلب الموجّه لوكيل الذكاء الاصطناعي بحيث يحدد النتيجة المطلوبة، والصلاحيات المسموحة، وما يجب أن يتوقف عنده الوكيل ليسأل، ومتى تُعتبر المهمة منتهية. يوضح أن الوكيل ينفذ حرفيًا ما طُلب منه، وبدون تحديد واضح قد يتصرف بشكل غير متوقع مثل حذف بيانات.",
+  "detailed_explanation": "الفكرة المحورية هي أن وكلاء الذكاء الاصطناعي، مثل تلك المستخدمة في إدارة البريد أو المهام، لا تفهم النية الضمنية وراء الطلب، بل تنفذ الكلمات حرفيًا. هذا يعني أن طلبًا عامًا مثل \"رتّب الإيميلات\" قد يُفسَّر بطرق غير متوقعة، بما في ذلك حذف رسائل يراها الوكيل غير مهمة.\n\nالحل المقترح هو صياغة طلب كامل يحدد أربعة عناصر: النتيجة المرجوة بوضوح، الصلاحيات الممنوحة للوكيل، الإجراءات التي يجب أن يتوقف عندها ويطلب تأكيدًا بدلاً من تنفيذها تلقائيًا، ومعايير اعتبار المهمة مكتملة.\n\nالمنشور يذكر أدوات مثل Dots وClaude Duet وCodex كأمثلة لتجربة القالب عليها، مع التأكيد على ضرورة مراجعة عمل الوكيل قبل اعتماده، وهو تذكير بأن الثقة الكاملة في الوكلاء دون إشراف بشري لا تزال خطوة سابقة لأوانها.",
+  "why_it_matters": "يعالج مشكلة شائعة في استخدام الوكلاء وهي غموض التعليمات، ويقدم طريقة عملية لتقليل المخاطر عند تفويضها بمهام حساسة.",
+  "original_text": "تخيّل تقول لوكيلك \"رتّب لي الإيميلات\"، وتصحى على إيميلات انحذفت؟ 😳\n\nالوكيل يشتغل على اللي قلته له بس. وإذا ما حددت له حدوده، يتصرف على كيفه.\n\nالطلب الكامل يحدد:\n🔹 النتيجة اللي تبيها\n🔹 وش مسموح له\n🔹 وش ما يسوي قبل ما يسألك\n🔹 متى يعتبر المهمة خلصت\n\nالقالب جاهز في الصورة، انسخه وجرّبه مع Dots أو Claude Duet أو Codex.\n\nوراجع شغله قبل ما تعتمده.\n\nوش المهمة اللي بتسلمها له أول؟",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   },
+   {
+    "term": "Prompt",
+    "ar": "طلب/تعليمة"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent",
+   "Prompt"
+  ],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Codex"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 0,
+  "metrics": {
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 547
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4222",
+  "serial": 4222,
+  "serial_display": "#004222",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2136772144856174971",
+  "source_native_id": "2136772144856174971",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-26T10:32:33Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "خط تجريبي يفحص صحة ما تكتبه بلا اتصال إنترنت",
+  "arabic_summary": "خط بعنوان Veritas Sans يحتوي نموذج ذكاء اصطناعي كامل داخل ملف خط لا يتجاوز حجمه 5 ميغابايت، يُظهر أثناء الكتابة إشارات لونية تدل على احتمال صحة الجملة أو عدم التأكد منها أو احتمال كونها خاطئة، دون الحاجة لأي اتصال بالإنترنت أو استدعاء API.",
+  "detailed_explanation": "المشروع يقدّم فكرة غير معتادة: دمج نموذج ذكاء اصطناعي كامل يعمل على التحقق من الحقائق داخل ملف خط (font file) لا يتجاوز حجمه 5 ميغابايت. أثناء كتابة المستخدم، يحلل النظام الجملة فورًا ويعرض مؤشرًا لونيًا: أخضر لاحتمال الصحة، رمادي لعدم اليقين، وأحمر لاحتمال الخطأ.\n\nما يميز هذا المشروع هو أنه لا يعتمد على جافاسكربت أو استدعاءات API أو اتصال بالإنترنت، أي أن كل عملية الاستدلال تتم محليًا داخل الخط نفسه، وهو ما يعكس تجربة في ضغط النماذج لتعمل في بيئات محدودة الموارد.\n\nرغم كونه تجريبيًا وبسيطًا نسبيًا، فإن الفكرة تمثل نموذجًا مصغرًا لتوجه أوسع نحو تشغيل الذكاء الاصطناعي على الجهاز مباشرة (on-device) بعيدًا عن الاعتماد على الخوادم السحابية.",
+  "why_it_matters": "يوضح اتجاهًا تقنيًا طريفًا في تضمين نماذج صغيرة داخل ملفات غير تقليدية مثل الخطوط، وهو مثال على تشغيل الاستدلال محليًا دون خوادم.",
+  "original_text": "This is crazy. A font that fact-checks you as you type, even if you have no internet connection.",
+  "glossary": [
+   {
+    "term": "API",
+    "ar": "واجهة برمجة تطبيقات"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Veritas Sans"
+  ],
+  "change_types": [
+   "New Release",
+   "Research Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 47,
+  "metrics": {
+   "likes": 12,
+   "replies": 0,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 9,
+   "views": 1261
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Introducing Veritas Sans, an experimental font that fact-checks as you type.\n\n🟢 Likely true\n⚫ Uncertain\n🔴 Likely false\n\nThe entire AI model lives inside a <5 MB font file. No JavaScript, no API calls, no internet required.\n\nhttps://t.co/IsvUuMjSZy https://t.co/cPhqx9nfFN"
+  },
+  "cluster_id": "veritas-sans-font",
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2136955240662573467"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4223",
+  "serial": 4223,
+  "serial_display": "#004223",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2136927535631900793",
+  "source_native_id": "2136927535631900793",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-26T20:50:01Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "برنامج GitHub لمكافآت الأمن يسجل أكثر من 4100 بلاغ في عام",
+  "arabic_summary": "أعلن GitHub أن برنامج مكافآت اكتشاف الثغرات الأمنية بلغ عامه الثاني عشر، مع استقبال أكثر من 4100 بلاغ خلال 2026 أي أكثر من ضعف عام 2025، مدفوعًا جزئيًا بأبحاث مدعومة بالذكاء الاصطناعي. صُرفت مكافآت بقيمة 967,280 دولارًا، وأُعيد هيكلة البرنامج مع تركيز أكبر على الباحثين المميزين.",
+  "detailed_explanation": "هذا الخبر يتعلق مباشرة بأمن منصة GitHub، إحدى الأدوات المدرجة في قائمة أدوات عزيز، إذ يكشف عن تضاعف عدد البلاغات الأمنية في عام واحد، مع إشارة صريحة إلى أن جزءًا من هذا النمو يعود لاستخدام أدوات الذكاء الاصطناعي في أبحاث الأمن، أي أن الذكاء الاصطناعي بات يُسرّع اكتشاف الثغرات في البنية التحتية البرمجية.\n\nكما أعاد GitHub هيكلة برنامج المكافآت مع تركيز متجدد على كبار الباحثين الأمنيين، وهو تحديث تنظيمي يهم أي مطوّر يعتمد على المنصة يوميًا، إذ يعكس مستوى الجدية في حماية البنية التحتية التي يستخدمها.",
+  "why_it_matters": "يمسّ أمن GitHub الذي يستعمله عزيز مباشرة، ويُظهر كيف يغيّر الذكاء الاصطناعي حجم أبحاث الأمن السيبراني وطرق اكتشاف الثغرات.",
+  "original_text": "The GitHub Security Bug Bounty program turns 12, and 2026 was one of its busiest years.\n\nResearchers sent in more than 4,100 submissions, more than double all of 2025, driven in part by AI-assisted research. We awarded $967,280 in bounties.\n\nOur advice to researchers is to use whatever tools help, then validate your findings and show real impact. We also restructured the program with a renewed focus on VIP researchers.\n\nGet the full year in review and find out what changed for researchers. 🔍\nhttps://t.co/2ap3VjnlXa",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 331,
+   "replies": 30,
+   "reposts": 33,
+   "quotes": 13,
+   "bookmarks": 87,
+   "views": 50828
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [
+   "https://github.blog/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4224",
+  "serial": 4224,
+  "serial_display": "#004224",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2136940073283178955",
+  "source_native_id": "2136940073283178955",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-26T21:39:50Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إصدار مفتوح المصدر لاستنساخ الصوت وتوليد الكلام الطبيعي",
+  "arabic_summary": "أداة مفتوحة المصدر ومجانية تتيح استنساخ الأصوات وتصميم أصوات جديدة وتحويل النص إلى كلام طبيعي بعيدًا عن الطابع الآلي المعتاد، مع التركيز على نقل المشاعر وأسلوب الكلام، وإتاحة النموذج للمطورين لبناء مشاريعهم الخاصة.",
+  "detailed_explanation": "المنشور يعلن عن إصدار أداة مفتوحة المصدر لاستنساخ الصوت (voice cloning) وتصميم الأصوات وتوليد كلام واقعي من نص مكتوب، وهي مجانية بالكامل. يمكن للمستخدم استنساخ صوت من عيّنة صوتية موجودة، أو إنشاء صوت جديد تمامًا عبر وصف الطريقة المرغوبة لصوته.\n\nما يميز الأداة بحسب الوصف هو تركيزها على نقل المشاعر وأسلوب الكلام، بحيث يبدو الصوت الناتج أكثر تعبيرًا من الأصوات الآلية التقليدية. وبما أنها مفتوحة المصدر، فإن المطورين يمكنهم الوصول إلى النموذج نفسه لتجربة تعديلات وبناء مشاريع صوتية خاصة بهم.\n\nلم يُذكر اسم الأداة أو الشركة المصدرة في النص، لذا تبقى التفاصيل الدقيقة حول الجهة والنموذج غير محددة في المنشور نفسه.",
+  "why_it_matters": "إتاحة أداة استنساخ صوت متقدمة مجانًا ومفتوحة المصدر يوسّع إمكانيات من يعمل في الصوت والمحتوى دون تكلفة اشتراكات.",
+  "original_text": "Someone just open-sourced AI voice cloning, voice design, and realistic speech generation.\n\nIt’s completely free and it lets you turn text into natural-sounding speech without the usual robotic voice.\n\nYou can clone a voice from an audio sample or create a completely new voice by describing how you want it to sound.\n\nIt even focuses on capturing emotion and speaking style, so your generated audio sounds more expressive.\n\nAnd because it’s open source, developers get access to the model to run experiments and build their own voice AI projects.",
+  "glossary": [
+   {
+    "term": "Open Source",
+    "ar": "مفتوح المصدر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 46,
+   "replies": 6,
+   "reposts": 5,
+   "quotes": 2,
+   "bookmarks": 69,
+   "views": 6133
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "voice-cloning-opensource",
+  "also_reported": [
+   {
+    "author": "dr_cintas",
+    "url": "https://x.com/dr_cintas/status/2136972651155607867"
+   },
+   {
+    "author": "dr_cintas",
+    "url": "https://x.com/dr_cintas/status/2136972612584800634"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4225",
+  "serial": 4225,
+  "serial_display": "#004225",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2136708287571890475",
+  "source_native_id": "2136708287571890475",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-26T06:18:48Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "اليابان تقترح مبادئ لمسؤولية أخطاء وكلاء الشراء",
+  "arabic_summary": "يطرح المنتدى الياباني للذكاء الاصطناعي الشخصي سؤالًا حول من يتحمّل الخسائر إذا أخطأ وكيل ذكاء اصطناعي في عملية شراء نيابة عن المستخدم. يقترح التقرير ثلاثة مبادئ: توزيع المسؤولية بين مزوّد الوكيل والبائع، وحماية المستخدم بتوثيق التفويض والمعاملات، وضمان الشفافية ومنع خداع الوكلاء.",
+  "detailed_explanation": "يستند الاقتراح إلى تقرير «الذكاء الاصطناعي الشخصي 2026» الصادر عن المنتدى الياباني، ويتناول فجوة تنظيمية حقيقية: عندما يتصرف Agent نيابة عن مستخدم في عمليات شراء أو معاملات مالية، لا توجد حاليًا أطر واضحة لتحديد المسؤول عن الأخطاء.\n\nالمبادئ الثلاثة المقترحة — توزيع المسؤولية، وحماية المستخدم بتوثيق التفويض، وضمان الشفافية ومنع الخداع — تمثل محاولة مبكرة لوضع إطار حوكمة لهذا النوع من الوكلاء المستقلين، وقد تؤثر على كيفية تصميم Agents التجارية مستقبلًا.",
+  "why_it_matters": "يفتح نقاشًا تنظيميًا مبكرًا حول مسؤولية الوكلاء الأذكياء عند اتخاذ قرارات مالية نيابة عن البشر، وهو سؤال سيواجهه كل من يبني أو يستخدم Agent يتصرّف بشكل مستقل.",
+  "original_text": "🇯🇵 من يتحمل الخسائر إذا أجرى وكيل الذكاء الاصطناعي عملية شراء خاطئة نيابة عنك؟\n\nيقترح المنتدى الياباني للذكاء الاصطناعي الشخصي ثلاثة مبادئ:\n\n▪️ توزيع المسؤولية بين مزوّد الوكيل والبائع.\n▪️ حماية المستخدم وتوثيق التفويض والمعاملات.\n▪️ ضمان الشفافية والخصوصية ومنع خداع الوكلاء الأذكياء.\n\nالمصدر: تقرير الذكاء الاصطناعي الشخصي 2026 (اليابان 🇯🇵)\n\n#الذكاء_الاصطناعي",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "المنتدى الياباني للذكاء الاصطناعي الشخصي"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 7,
+   "replies": 1,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 2173
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "jp-personal-ai-2026",
+  "also_reported": [
+   {
+    "author": "smalkalbani",
+    "url": "https://x.com/smalkalbani/status/2136705784524447825"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4226",
+  "serial": 4226,
+  "serial_display": "#004226",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2136860851478970695",
+  "source_native_id": "2136860851478970695",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-26T16:25:02Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "AI-DLC: إعادة تصميم دورة تطوير البرمجيات حول الذكاء الاصطناعي",
+  "arabic_summary": "يطرح الكاتب مفهوم AI-Driven Development Lifecycle كبديل لمجرد إضافة الذكاء الاصطناعي كخطوة فوق منهجية عمل قديمة. الفكرة أن يُعاد تصميم دورة تطوير البرمجيات بالكامل بحيث يكون الذكاء الاصطناعي جزءًا أساسيًا منها لا أداة إضافية.",
+  "detailed_explanation": "يشرح المنشور فكرة أن كثيرًا من الفرق تتعامل مع الذكاء الاصطناعي كطبقة إضافية فوق نفس العمليات التي كانت موجودة من قبل، فتزيد العبء بدل أن تخففه. الحل المقترح هو مفهوم AI-DLC، أي إعادة تصميم دورة حياة تطوير البرمجيات بحيث يكون الذكاء الاصطناعي عنصرًا أساسيًا في كل مرحلة، لا مجرد أداة يستخدمها المطور بشكل منفصل.\n\nالمنشور رأي عملي مبني على ملاحظة ميدانية لا بحث رسمي، لكنه يلامس مشكلة حقيقية يواجهها كثير من مدراء الفرق التقنية عند محاولة قياس أثر الذكاء الاصطناعي على الإنتاجية.",
+  "why_it_matters": "يوضّح سببًا شائعًا لفشل تبنّي الذكاء الاصطناعي في فرق العمل: الاكتفاء بإضافته فوق عمليات قديمة بدل إعادة هيكلتها، وهذا يمسّ مباشرة أي شخص يحاول دمج أدوات AI في سير عمل برمجي.",
+  "original_text": "أضفت الـ AI في الإجراءات حقتك، وكمدير فريق حسّيت إنك Enabler للذكاء الاصطناعي، وانتظرت النتائج السريعة اللي الكل يتكلم عنها 😎\n\nفجأة صار الـ AI عبء على الفريق وزيادة مالها داعي!\n\nمشكلتك بسيطة، وتعال أقول لك وش الحل 👌🏻\n\nعشان تستفيد من الذكاء الاصطناعي، لازم تغيّر منهجية العمل عندك، مو بس تضيف إجراء اسمه AI وتتوقع إنه يضبط كل شيء.\n\nوهنا يجي مفهوم ✅\nAI-Driven Development Lifecycle (AI-DLC).\nالفكرة إنك تعيد تصميم دورة تطوير البرمجيات بحيث يكون الذكاء الاصطناعي جزءًا أساسيًا منها، مو مجرد أداة إضافية يستخدمها المطور.\n\nلا تحاول تضيف الذكاء الاصطناعي مع منهجية عمل صُممت قبل وجوده، لازم تعيد تصميمها عشان تستفيد من قدراته.",
+  "glossary": [
+   {
+    "term": "AI-DLC",
+    "ar": "دورة تطوير مدفوعة بالذكاء الاصطناعي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة",
+   "أعمال وإدارة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 51,
+  "metrics": {
+   "likes": 30,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 12,
+   "views": 1611
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4227",
+  "serial": 4227,
+  "serial_display": "#004227",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2136952343635894503",
+  "source_native_id": "2136952343635894503",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-26T22:28:36Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج GPT-6.3 Astra ينتج فيلمًا قصيرًا بمحرك رسوميات مخصص",
+  "arabic_summary": "عرض مستخدم فيلمًا قصيرًا مدته 20 ثانية بعنوان «2 AM» أنتجه نموذج GPT-6.3 Astra، حيث كتب النموذج محرك رسوميات بلغة C++/Metal وحاكى تفاصيل دقيقة كالمطر على الزجاج قبل أول لقطة.",
+  "detailed_explanation": "يبرز هذا العرض قفزة في قدرات النماذج التوليدية حين تتجاوز توليد الصور أو الفيديو المباشر إلى كتابة كود برمجي فعلي (محرك رسوميات بلغة C++ باستخدام Metal) لإنتاج مشهد سينمائي، ما يعني دمج قدرات البرمجة والتوليد البصري في عملية واحدة.\n\nالتفاصيل الدقيقة المذكورة، مثل محاكاة ست ثوانٍ من المطر قبل أول لقطة لضمان رطوبة الزجاج، تعكس مستوى تحكمًا دقيقًا بالنتيجة النهائية ضمن Prompt واحد، وهو ما يهم المهتمين بتطور أدوات التوليد البصري والإنتاج الإبداعي بالذكاء الاصطناعي.",
+  "why_it_matters": "يُظهر قدرة النماذج الحديثة على كتابة كود رسوميات معقّد وتوليف مشاهد سينمائية دقيقة التفاصيل من Prompt واحد.",
+  "original_text": "RT @haydenbleasel: GPT-6.3 Astra presents “2 AM”.\n\nIt wrote a C++/Metal renderer for this 20-second film, then simulated six seconds of rain before the first frame just to get the windshield wet.\n\nThe neon sign is on the whole time. You get one wipe to read it.\n\nPrompt below 👇 https://t.co/NUbs5R1w9p",
+  "glossary": [],
+  "audience_topic": "نموذج",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "GPT-6.3 Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 401,
+   "replies": 20,
+   "reposts": 26,
+   "quotes": 7,
+   "bookmarks": 210,
+   "views": 28265
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4228",
+  "serial": 4228,
+  "serial_display": "#004228",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136989636878557321",
+  "source_native_id": "2136989636878557321",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-27T00:56:47Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل: إنتاج أنمي آلي بالكامل عبر Claude وHiggsfield MCP",
+  "arabic_summary": "شرح خطوات لبناء خط إنتاج أنمي مؤتمت بالكامل، يربط Claude Opus بأداة Higgsfield Anime Studio عبر MCP، بحيث يخطط الوكيل كل لقطة وينتج الشخصيات والمشاهد ويزامن المؤثرات الصوتية تلقائيًا.",
+  "detailed_explanation": "يشرح المنشور تسلسلًا عمليًا: ربط Claude بـ Higgsfield Anime Studio عبر بروتوكول MCP، ثم جعل Opus يخطط كل لقطة وينشئ مراجع الشخصيات، مع الحفاظ على اتساق الأسلوب الفني عبر استخدام الإطارات السابقة كمرجع.\n\nالخطوة الأخيرة تدمج المشاهد في حلقة كاملة وتزامن المؤثرات الصوتية عبر أمر مخصّص. هذا النمط يهمّ من يبني خطوط عمل Agent تربط نماذج اللغة بأدوات إنتاج وسائط عبر MCP، إذ يبيّن كيف يتحول نموذج محادثة إلى منسّق لعملية إنتاج متعددة المراحل.",
+  "why_it_matters": "يوضّح نمطًا عمليًا لاستخدام MCP لربط نموذج محادثة بأداة إنتاج فيديو متخصصة، ما يفتح الباب أمام أتمتة إنتاج محتوى مرئي معقّد بخطوات قليلة.",
+  "original_text": "RT @axultan: how to build an autonomous anime production pipeline with Claude Opus 5.6 and Higgsfield Anime Studio\n\n1. connect Claude to Anime Studio via Higgsfield MCP and describe your idea\n2. ask Opus to plan each shot and create character references\n3. use previously generated frames to keep characters and art style consistent\n4. let Claude stitch the scenes together into a complete episode\n5. run /sfx to sync sound effects from Epidemic Sound\n\npro tip: specify action and reaction timing together to avoid unnatural pauses",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "MCP",
+   "Agent"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Opus",
+   "Higgsfield Anime Studio",
+   "Epidemic Sound"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 79,
+  "metrics": {
+   "likes": 176,
+   "replies": 6,
+   "reposts": 141,
+   "quotes": 0,
+   "bookmarks": 49,
+   "views": 11523
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "anime-pipeline-higgsfield",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136976286232760794"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136973688880918888"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136940517481173006"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136932507853668490"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4229",
+  "serial": 4229,
+  "serial_display": "#004229",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2136948149029937464",
+  "source_native_id": "2136948149029937464",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-26T22:11:55Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "بناء Skill يحوّل أي لقطة إلى مشهد كروم ثلاثي الأبعاد",
+  "arabic_summary": "نشر مستخدم Skill مبني بدمج Astra 6.3 وBlender وPython يحوّل أي لقطة إلى مشهد جمالي بلمسة كروم معدني ثلاثي الأبعاد، مع رابط الكود ومثال للاستخدام عبر ChatGPT أو Codex.",
+  "detailed_explanation": "صاحب المنشور بنى Skill يجمع بين نموذج Astra 6.3 ومحرك Blender ولغة Python، بحيث يحوّل أي لقطة واردة إلى مشهد ثلاثي الأبعاد بمظهر كروم فاخر، ونشر رابط الكود على GitHub مع توجيه لإرساله إلى ChatGPT أو Codex لتشغيله.\n\nهذا مثال مباشر على صناعة Skill قابل لإعادة الاستخدام يربط نموذج توليد الصور بخط أدوات برمجية متخصّص، وهو ما يمسّ جوهر ملفات Skills: بناؤها وتركيبها من مكوّنات متعددة.",
+  "why_it_matters": "مثال عملي على بناء Skill مخصّص يدمج نموذج توليد صور مع أدوات برمجة ثلاثية الأبعاد، وهو نمط يهمّ مباشرة من يطوّر ملفات Skills.",
+  "original_text": "RT @0xMovez: Astra 6.3 Chrome aesthetic\n\ni built an Astra 6.3 + Blender  + Python /skill that turns any shot into an aesthetic 3D Chrome scenes\n\n> send to ChatGPT / Codex: https://t.co/HZS65aMWvK \n\nluxury chrome showreel below ↓ https://t.co/APbReqKAkY",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة يزوّد النموذج بتعليمات وأدوات متخصصة"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "جرافيك وصور",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "تصميم وواجهات",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Astra 6.3",
+   "Blender",
+   "Python",
+   "ChatGPT",
+   "Codex"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 56,
+  "metrics": {
+   "likes": 34,
+   "replies": 12,
+   "reposts": 3,
+   "quotes": 0,
+   "bookmarks": 19,
+   "views": 2359
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [
+   "https://github.com/0xCodez/Astra-3D-chrome"
+  ],
+  "quoted": null,
+  "cluster_id": "astra-chrome-skill",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2136919328339481070"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4230",
+  "serial": 4230,
+  "serial_display": "#004230",
+  "source_type": "x",
+  "source_url": "https://x.com/AmirMushich/status/2136932909579923839",
+  "source_native_id": "2136932909579923839",
+  "source_name": "AmirMušić",
+  "source_site": "x.com",
+  "author": "AmirMushich",
+  "published_at": "2026-12-26T21:11:22Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة: بناء لعبة تصويب ثلاثية الأبعاد بستة أوامر عبر Codex",
+  "arabic_summary": "نشر مستخدم تجربة تحويل صورة طاولة إلى مرحلة لعبة تصويب تكتيكية، باستخدام نموذج GPT Astra 6.3 داخل Codex وبستة أوامر فقط، مبنية بمحرك Three.js مخصّص.",
+  "detailed_explanation": "صاحب المنشور بنى لعبة تصويب ثلاثية الأبعاد تعمل على آيفون انطلاقًا من صورة طاولة حقيقية، معتمدًا على نموذج يُشار له باسم GPT Astra 6.3 داخل بيئة Codex، وباستخدام ست أوامر نصية فقط.\n\nاستُخدم محرك Three.js مع محرك مخصّص لبناء اللعبة، ما يدلّ على أن الأدوات الحديثة أصبحت قادرة على تسريع نماذج أولية كاملة من فكرة بصرية إلى تجربة تفاعلية تعمل على الهاتف، وهو نمط عمل يهمّ من يبني تطبيقات أو ألعابًا سريعة بالاعتماد على Codex.",
+  "why_it_matters": "تُظهر التجربة مدى سرعة تحويل أفكار بصرية بسيطة إلى تطبيقات تفاعلية كاملة عبر الدمج بين نموذج توليد وأداة برمجة مثل Codex.",
+  "original_text": "Turned my table into a tactical shooter game level\n\nShoot on iPhone, built with GPT Astra 6.3 in Codex in 6 prompts. Three.js, custom engine\nInspired by @mr_igor_sanz https://t.co/MUbJwmumjK",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Codex",
+   "GPT Astra 6.3",
+   "Three.js"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 410,
+   "replies": 41,
+   "reposts": 29,
+   "quotes": 7,
+   "bookmarks": 209,
+   "views": 23528
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "AmirMushich",
+    "url": "https://x.com/AmirMushich/status/2136838773061144730"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4231",
+  "serial": 4231,
+  "serial_display": "#004231",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2136975538455531859",
+  "source_native_id": "2136975538455531859",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-27T00:00:46Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "استخدام أداة AI لإعادة بناء مشهد معركة ووترلو التاريخية",
+  "arabic_summary": "استخدم الكاتب أداة باسم Astra لإعادة بناء زاوية رؤية نابليون قبل معركة ووترلو، لمعرفة ما إذا كان قد رأى القوات البروسية قادمة قبل هزيمته. خلصت المحاكاة إلى أنه لم يستطع رؤيتهم قبل الهجوم مباشرة لكنه ربما رصدهم في وقت أبكر.",
+  "detailed_explanation": "يوضح المنشور استخدامًا تطبيقيًا للذكاء الاصطناعي خارج المجالات التقنية المعتادة، إذ استُخدمت أداة لإعادة بناء مشهد جغرافي وزاوية رؤية تاريخية بدقة تسمح بمناقشة سؤال بحثي كان محل خلاف بين المؤرخين حول معركة ووترلو.\n\nهذا النوع من التطبيقات يعكس اتجاهًا أوسع في استخدام نماذج الذكاء الاصطناعي كأدوات محاكاة ودعم بحثي في العلوم الإنسانية، وليس فقط في البرمجة أو الأعمال.",
+  "why_it_matters": "مثال على استخدام أدوات الذكاء الاصطناعي لمحاكاة بيئات تاريخية والإجابة عن أسئلة بحثية متنازع عليها بين المؤرخين.",
+  "original_text": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree.\n\nI had Astra rebuild his view. Napoleon couldn’t see them before the attack, but might have spotted them earlier. https://t.co/znvz5zQNMe https://t.co/8jCZ1WWHTa",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 71,
+  "metrics": {
+   "likes": 175,
+   "replies": 68,
+   "reposts": 10,
+   "quotes": 8,
+   "bookmarks": 45,
+   "views": 19143
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [
+   "https://waterloo-sightlines.netlify.app/"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4232",
+  "serial": 4232,
+  "serial_display": "#004232",
+  "source_type": "x",
+  "source_url": "https://x.com/madebymouath/status/2136791782612758784",
+  "source_native_id": "2136791782612758784",
+  "source_name": "معاذ | في بحر ai 🌊",
+  "source_site": "x.com",
+  "author": "madebymouath",
+  "published_at": "2026-12-26T11:50:35Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "سؤال عن تبنّي الشركات السعودية لخوادم MCP محليًا",
+  "arabic_summary": "يلاحظ الكاتب أن كثيرًا من الشركات العالمية أصبحت تضيف خوادم MCP لربط منتجاتها بنماذج الذكاء الاصطناعي، ويتساءل عمّن فعل ذلك محليًا في التطبيقات والمواقع المستخدمة يوميًا.",
+  "detailed_explanation": "المنشور رأي قصير لكنه يرصد اتجاهًا تقنيًا مهمًا: تبنّي الشركات الكبرى لبروتوكول MCP كوسيلة قياسية لربط منتجاتها بنماذج الذكاء الاصطناعي، بحيث تصبح التطبيقات والمواقع قابلة للتفاعل المباشر مع Agents.\n\nالسؤال المطروح — من فعل هذا محليًا — يشير إلى أن تبنّي هذه البنية لا يزال محدودًا في المنتجات العربية اليومية، وهو ملاحظة تهمّ أي مطوّر أو شركة تفكر في إضافة دعم MCP لمنتجها.",
+  "why_it_matters": "يلفت الانتباه إلى فجوة بين التوجه العالمي نحو دعم MCP في المنتجات الرقمية والواقع المحلي، وهو سؤال مباشر لكل من يبني تكاملات بين أدواته ونماذج الذكاء الاصطناعي.",
+  "original_text": "كثير من الشركات العالمية اضافة MCPs للربط مع نماذج الذكاء الاصطناعي والتوجه واضح في هذا المجال.\n\nبس محلياً، مين عمل هذا الشيء خصوصا للمنتجات (التطبيقات/المواقع) اللي نستخدمها بشكل يومي ؟ https://t.co/dpikMPsmnq",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات (Model Context Protocol)"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 62,
+  "metrics": {
+   "likes": 43,
+   "replies": 11,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 54,
+   "views": 5311
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4233",
+  "serial": 4233,
+  "serial_display": "#004233",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2136738300295811140",
+  "source_native_id": "2136738300295811140",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-26T08:18:04Z",
+  "fetched_at": "2026-12-27T05:27:20Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "حل مشكلة استدعاء Claude Code لنموذج عبر اشتراك Codex",
+  "arabic_summary": "إذا لم يستطع Claude Code استدعاء نموذج معيّن عبر اشتراك Codex واقتصر فقط على استدعاء نموذج آخر، فإن تحديث واجهة سطر الأوامر (CLI) الخاصة بـ Codex قد يحل المشكلة بالكامل.",
+  "detailed_explanation": "يشير المنشور إلى مشكلة تقنية محددة يواجهها بعض مستخدمي Claude Code عند محاولة استدعاء نموذج معين باستخدام اشتراك Codex الخاص بهم، حيث يقتصر الاستدعاء على نموذج واحد فقط بدلًا من النموذج المطلوب.\n\nالحل المقترح بسيط وعملي: تحديث أداة سطر الأوامر (CLI) الخاصة بـ Codex، وهو ما قد يحل المشكلة بشكل كامل حسب تجربة الكاتب. هذا النوع من الملاحظات مفيد لمن يستخدم كلا الأداتين معًا ويواجه تعارضات تقنية بينهما.",
+  "why_it_matters": "حل عملي سريع لمستخدمي Claude Code وCodex معًا يواجهون قيودًا في استدعاء النماذج بين الأداتين.",
+  "original_text": "if Claude Code hasn't been able to call gpt-6.2-sol using your codex subscription (i.e. Claude Code can call gpt-6 only)\n\ntry updating your codex CLI, that might fix it completely",
+  "glossary": [
+   {
+    "term": "CLI",
+    "ar": "واجهة سطر الأوامر"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code",
+   "Codex"
+  ],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 28,
+  "metrics": {
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 989
+  },
+  "metrics_captured_at": "2026-12-27T05:27:20Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "claude-code-codex-call",
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2136920293323264060"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
