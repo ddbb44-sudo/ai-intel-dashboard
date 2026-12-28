@@ -1,0 +1,993 @@
+[
+ {
+  "id": "c4234",
+  "serial": 4234,
+  "serial_display": "#004234",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2137316939168952639",
+  "source_native_id": "2137316939168952639",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-27T22:37:22Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "ملخص أسبوعي: إصدارات نماذج وأدوات مفتوحة المصدر متعددة",
+  "arabic_summary": "ملخص سريع لأبرز إصدارات الأسبوع في الذكاء الاصطناعي: نموذج صوتي مفتوح من Zyphra، عميل تحكم بالحاسوب من NVIDIA، Skill مفتوح المصدر لتحويل Claude Code أو Codex إلى مصمم حركة سينمائي، نموذج Opus 5.6 من Anthropic الذي تصدّر مؤشر الذكاء الاصطناعي، أداة تحويل أي موقع إلى API، ونموذج GLM-5.4 مفتوح المصدر من Zai.",
+  "detailed_explanation": "من بين الإصدارات المذكورة، يبرز إصدار Cinetic النسخة الثالثة، وهو Skill مجاني ومفتوح المصدر يحوّل Claude Code أو Codex إلى أداة لتصميم الحركة في أفلام الإطلاق السينمائية (cinematic launch films)، وهذا يقع مباشرة في نطاق ملفات Skills ذات الأولوية القصوى.\n\nكما يذكر المنشور إصدار Claude Opus 5.6 من Anthropic، والذي تصدّر مؤشر الذكاء الاصطناعي Artificial Analysis Intelligence Index، وهو تطور مباشر في أداة يستخدمها عزيز.\n\nبقية الإصدارات تشمل: ZONOS3-Small من Zyphra كنموذج صوتي مفتوح للتفريغ والتوليد، NOCA من NVIDIA كعميل مفتوح المصدر يعمل داخل بيئة معزولة (sandbox) للتحكم بالحاسوب، أداة Reverse API Engineer لتحويل أي موقع إلى واجهة برمجية API، ونموذج GLM-5.4 من Zai المبني على بنية تكرارية جديدة (looped architecture) ومفتوح المصدر بالكامل.",
+  "why_it_matters": "يجمع عدة إصدارات مهمة في فترة قصيرة، أبرزها Skill جديد يحوّل Claude Code وCodex إلى أداة مونتاج سينمائي، وهو ما يمسّ مباشرة ملفات Skills التي تهم عزيز.",
+  "original_text": "Here’s everything that happened in AI this week in 60 seconds:\n\nAt number 6, Zyphra releases ZONOS3-Small, a free, open model that generates speech, transcribes audio, and answers questions about any recording, all in one.\n\nNumber 5, NVIDIA releases NOCA, a free, open-source agent that controls your desktop, browser, and terminal. It runs inside a sandbox, so it never touches your passwords.\n\nNumber 4, Cinetic releases version 3, a free, open-source skill that turns Claude Code or Codex into a motion designer for cinematic launch films.\n\nNumber 3, Anthropic releases Claude Opus 5.6, now the number 1 model on the Artificial Analysis Intelligence Index.\n\nNumber 2, Reverse API Engineer releases a free, open-source tool that turns any website into a ready-to-use API. Just ask Claude Code, Codex, or Cursor in plain English.\n\nAnd at number 1, Zai open sources GLM-5.4, its first flagship built on a new looped architecture, free to download and use.",
+  "glossary": [
+   {
+    "term": "sandbox",
+    "ar": "بيئة معزولة"
+   },
+   {
+    "term": "looped architecture",
+    "ar": "بنية تكرارية"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill",
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Zyphra",
+   "NVIDIA",
+   "Cinetic",
+   "Claude Code",
+   "Codex",
+   "Anthropic",
+   "Claude Opus 5.6",
+   "Zai",
+   "GLM-5.4"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source",
+   "Model Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 49,
+  "metrics": {
+   "likes": 14,
+   "replies": 6,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 12,
+   "views": 3191
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4235",
+  "serial": 4235,
+  "serial_display": "#004235",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2137225724108935350",
+  "source_native_id": "2137225724108935350",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2026-12-27T16:34:55Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تيليجرام تطلق TinyASR لتحويل الصوت إلى نص محليًا وبدون إنترنت",
+  "arabic_summary": "تيليجرام أصدرت TinyASR، نموذجًا مفتوح المصدر لتحويل الكلام إلى نص يدعم 75 لغة، بحجم صغير جدًا (30-38 ميجابايت) واستهلاك منخفض للذاكرة. يعمل بالكامل محليًا على الجهاز دون الحاجة للإنترنت أو رفع الملفات لأي سيرفر، ويحوّل تسجيلًا صوتيًا مدته ساعة إلى نص خلال نحو 30 ثانية على بعض الأجهزة.",
+  "detailed_explanation": "النموذج مكتوب بالكامل بلغة Rust دون اعتماد على مكتبات خارجية، ويستخدم تقنيات ضغط وتسريع مثل INT4 وSIMD، ويعمل على الجوالات والحواسيب والمتصفحات عبر تقنية WebAssembly.\n\nيدعم النموذج تحويل الكلام إلى نص بشكل لحظي (real-time)، والتعرف التلقائي على اللغة، وتحديد التوقيت الزمني لكل كلمة، وإضافة علامات الترقيم تلقائيًا. بحسب الاختبارات المنشورة، يحتاج تسجيلًا صوتيًا مدته ساعة إلى حوالي 30 ثانية على معالج Apple M5 Pro، ودقيقة و32 ثانية على هاتف Galaxy Z Fold7، ودقيقة واحدة عند التشغيل من داخل متصفح Chrome.\n\nكون النموذج يعمل محليًا بالكامل دون اتصال بالإنترنت يجعله خيارًا جذابًا للخصوصية، خصوصًا في التعامل مع تسجيلات حساسة لا يريد المستخدم رفعها لأي خادم خارجي.",
+  "why_it_matters": "نموذج خفيف وسريع يعمل محليًا دون إنترنت يفتح الباب لاستخدامات تفريغ صوتي خاصة وسريعة دون الاعتماد على خدمات سحابية، وهو مفيد لمن يبحث عن بديل محلي وآمن.",
+  "original_text": "تخيل عندك تسجيل صوتي مدته ساعة وتقدر تحوله بالكامل إلى نص خلال 30 ثانية بدون ما ترفع الملف لأي سيرفر.\n\nتيليجرام أطلقت TinyASR، نموذج مفتوح المصدر لتحويل الكلام إلى نص يدعم 75 لغة، حجمه يتراوح بين 30 و38 ميجابايت ويستهلك 46 ميجابايت فقط من الرام!\n\nوعلشان تستوعب سرعته، بحسب نتائج الاختبارات المنشورة لو معك تسجيل صوتي مدته ساعة فالوقت اللي بيحتاجه لتحويله إلى نص تقريبا\n\n على Apple M5 Pro حوالي 30 ثانية.\nعلى Galaxy Z Fold7 دقيقة و32 ثانية.\n\nومن داخل متصفح Chrome نفسه دقيقة واحدة.\n\nالنموذج يدعم تحويل الكلام إلى نص بشكل لحظي، والتعرف التلقائي على اللغة، وتحديد التوقيت لكل كلمة وإضافة علامات الترقيم.\n\nمكتوب بالكامل بلغة Rust بدون أي اعتماد على مكتبات خارجية، ويستخدم تقنيات INT4 وSIMD ويشتغل على الجوالات والكمبيوتر والمتصفحات عن طريق WebAssembly.\n\nوكل هذا يشتغل محليا على جهازك بدون الحاجة للاتصال بالإنترنت.\n\nجربوه من المتصفح⁠￼\nhttps://t.co/csqqNWag9O\nالمشروع على GitHub⁠￼\n\nhttps://t.co/HXA6uX6vTP",
+  "glossary": [
+   {
+    "term": "WebAssembly",
+    "ar": "تقنية تشغيل برامج داخل المتصفح بأداء قريب من البرامج الأصلية"
+   },
+   {
+    "term": "INT4",
+    "ar": "تقنية ضغط الأرقام لتسريع النموذج وتقليل حجمه"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "تيليجرام",
+   "TinyASR"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 81,
+  "metrics": {
+   "likes": 258,
+   "replies": 4,
+   "reposts": 28,
+   "quotes": 0,
+   "bookmarks": 281,
+   "views": 10884
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [
+   "https://dkaraush.github.io/tinyasr/web/",
+   "https://github.com/dkaraush/tinyasr"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4236",
+  "serial": 4236,
+  "serial_display": "#004236",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2137214473324605847",
+  "source_native_id": "2137214473324605847",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-27T15:50:12Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "قائمة 20 أداة GitHub لبناء استوديو أنمي حول Claude",
+  "arabic_summary": "ينشر الكاتب قائمة من عشرين مستودع GitHub مفتوح المصدر يمكن ربطها بـ Claude عبر Higgsfield MCP لبناء خط إنتاج كامل لصناعة الأنمي، بدءًا من الرسم على لوح أبيض وصولًا إلى تحريك الشخصيات وتلوينها. يقترح لصق القائمة في Claude ثم الربط بـ Kling 4.5 عبر Higgsfield MCP لإنتاج فيديو أنمي بأمر واحد.",
+  "detailed_explanation": "القائمة تضم أدوات مثل Excalidraw للتخطيط البصري، وQwen-Image لتوليد الشخصيات والحفاظ على ملامحها عبر أوضاع مختلفة، وKrita AI Diffusion لتحويل الرسومات الأولية إلى أعمال فنية مكتملة، وPencil2D وOpenToonz وToonCrafter وAnimateDiff للتحريك، إضافة إلى ComfyUI لربط نماذج الصورة والفيديو والصوت في مخطط عقدي واحد.\n\nالفكرة المحورية هي استخدام Claude كمنسّق مركزي يستدعي هذه الأدوات عبر Higgsfield MCP والربط مع Kling 4.5، مما يحوّل سلسلة أدوات متفرقة إلى خط إنتاج واحد يبدأ بأمر نصي وينتهي بفيديو أنمي جاهز. هذا يفيد أي مستخدم لـ Claude يريد بناء محتوى مرئي معقد دون التنقل بين برامج منفصلة يدويًا.",
+  "why_it_matters": "يقدّم طريقة عملية محددة لتوسيع استخدام Claude عبر MCP بربطه بأدوات مفتوحة المصدر متخصصة، وهذا يمسّ طريقة استخدام عزيز لـ Claude في بناء محتوى فيديو فعليًا.",
+  "original_text": "Opus 5.6 + Kling 4.5 anime are going f*cking viral right now, but none of the creators are sharing their setups\n\nthis list of 20 GitHub repos will turn your Opus 5.6 into a premier anime studio overnight.\n\npaste this list into your Claude → connect Kling 4.5 via Higgsfield MCP → one-shot premier anime video\n\n01. Excalidraw → a hand-drawn whiteboard for storyboarding every shot.\nhttps://t.co/CpcKVd1Znw\n\n02. Qwen-Image → generates your hero, then edits pose and outfit while keeping the face.\nhttps://t.co/juD6FD05Nn\n\n03. Krita AI Diffusion → turns rough sketches into finished art inside Krita.\nhttps://t.co/ckrDDqOy9J\n\n04. Pencil2D → simple hand-drawn 2D animation, frame by frame.\nhttps://t.co/aD7OZvqSIM\n\n05. OpenToonz → the open-source version of the 2D software Studio Ghibli used.\nhttps://t.co/bacWIbF5G8\n\n06. Style2Paints → colors line art from a few color hints.\nhttps://t.co/yI4OVokKAg\n\n07. MangaNinja → colors line art to match one reference image of your character.\nhttps://t.co/ybVrMuqrUu\n\n08. IC-Light → relights a character to fit any scene.\nhttps://t.co/nr55DCs3G0\n\n09. ComfyUI → wires your image, video and audio models into one node graph.\nhttps://t.co/BYj7nRKOwI\n\n10. ToonCrafter",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول السياق البرمجي لربط الأدوات الخارجية بنماذج الذكاء الاصطناعي"
+   },
+   {
+    "term": "ComfyUI",
+    "ar": "واجهة عقدية لبناء خطوط معالجة نماذج الصورة والفيديو"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Claude",
+   "Higgsfield",
+   "GitHub"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 213,
+   "replies": 18,
+   "reposts": 19,
+   "quotes": 0,
+   "bookmarks": 336,
+   "views": 20105
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [
+   "http://github.com/excalidraw/excalidraw",
+   "http://github.com/QwenLM/Qwen-Image",
+   "http://github.com/Acly/krita-ai-diffusion",
+   "http://github.com/pencil2d/pencil"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "Claude Opus 5.6 is the best model ever, and 99% of people prompt it like it's still 5.5\n\n- old CLAUDE.md rules slow it down\n- max effort can cost 9x more for the same score\n\ni wrote how to get 101% value out of Opus 5.6 in 9 steps: https://t.co/d2qsqh1L1D"
+  },
+  "cluster_id": "higgsfield-github-repos",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137232199917166644"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4237",
+  "serial": 4237,
+  "serial_display": "#004237",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2137313018690326584",
+  "source_native_id": "2137313018690326584",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-27T22:21:47Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة مونتاج فيديو كامل بالذكاء الاصطناعي عبر ChatGPT Astra",
+  "arabic_summary": "يروي الكاتب تجربة أولى لمونتاج فيديو بالكامل عبر الذكاء الاصطناعي، باستخدام سير عمل يربط بين كود T3 ونموذج ChatGPT Astra مع أداة لمراقبة الإصدارات تُدعى v2video. يصف النتيجة بأنها أسرع وأفضل من المونتاج اليدوي في DaVinci Resolve.",
+  "detailed_explanation": "يصف الكاتب تجربته الأولى في تحرير فيديو بالاعتماد الكامل على أدوات ذكاء اصطناعي، عبر ربط كود مشروع يُدعى T3 بنموذج ChatGPT Astra، مع استخدام أداة تُدعى v2video للتحكم في إصدارات المحتوى أثناء العملية.\n\nيقول إن النتيجة كانت مذهلة من حيث السرعة والجودة مقارنة بالمونتاج اليدوي التقليدي عبر برنامج DaVinci Resolve، ويدعو صناع المحتوى لإعادة التفكير في طريقة تحرير فيديوهاتهم والمحررين الذين يعملون معهم.\n\nيشبّه الكاتب هذا التحول بما حدث في مجال البرمجة حين بدأ المهندسون يعتمدون على أدوات الذكاء الاصطناعي على نطاق واسع، متوقعًا أن يحدث الأمر ذاته، وبدرجة أكبر، في مجال مونتاج الفيديو.",
+  "why_it_matters": "يشير إلى تحوّل محتمل في صناعة مونتاج الفيديو مشابه لما حدث في البرمجة، حيث يبدأ صانعو المحتوى والمحررون بالاعتماد على أدوات ذكاء اصطناعي بدل التحرير اليدوي التقليدي.",
+  "original_text": "RT @brycent: For the first time ever, I experimented editing videos solely with AI.\n\nWorkflow is @theo’s T3 code connected to ChatGPT Astra with version controlling done by @rileybrown’s @v2video. \n\nIn early tests, it feels incredibly overpowered and clips better and faster than I could manually clipping a video by hand in DaVinci Resolve.\n\nI think every content creator should seriously rethink how they edit their content and also rethink the editors they employ to work on their content.\n\nIn the same way that AI disrupted coding at scale for every engineer, it will do the same thing, exceedingly more abundantly, for video editing. \n\nAnd every video editor will eventually be using AI in the same way that engineers are using it for software.\n\nYes, its that good.",
+  "glossary": [
+   {
+    "term": "Workflow",
+    "ar": "سير العمل"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "ChatGPT Astra",
+   "DaVinci Resolve",
+   "v2video",
+   "T3"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 84,
+  "metrics": {
+   "likes": 303,
+   "replies": 42,
+   "reposts": 11,
+   "quotes": 3,
+   "bookmarks": 370,
+   "views": 26928
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "video-ai-editing",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2137314367397867881"
+   },
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2137288812179190257"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4238",
+  "serial": 4238,
+  "serial_display": "#004238",
+  "source_type": "x",
+  "source_url": "https://x.com/LangChain/status/2137265946964185559",
+  "source_native_id": "2137265946964185559",
+  "source_name": "LangChain",
+  "source_site": "x.com",
+  "author": "LangChain",
+  "published_at": "2026-12-27T19:14:44Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تقرير OpenAI: موظفون يستخدمون وكلاء دائمين كزملاء عمل",
+  "arabic_summary": "تشير تغريدة إلى تقرير نهاية العام من OpenAI يفيد بأن معظم الموظفين في الشركات الرائدة بدأوا يستخدمون ما يسمى 'persistent agents' أو وكلاء دائمين يتصرفون كزملاء عمل افتراضيين، وهو نمط يتوقع أن ينتشر في شركات أخرى قريبًا.",
+  "detailed_explanation": "التغريدة تنقل ملاحظة من شخص يتابع كيف تستخدم الشركات الرائدة في مجال التقنية الوكلاء اليوم، باعتبار ذلك طريقة للتنبؤ بكيفية استخدام الشركات الأخرى لها لاحقًا.\n\nالمعلومة المركزية هي أن تقرير نهاية العام الصادر عن OpenAI يذكر أن معظم الموظفين داخل الشركة أصبحوا يستخدمون 'persistent agents' أي وكلاء يعملون بشكل مستمر ويتصرفون كـ 'virtual co-workers' أو زملاء عمل افتراضيين، بدل الاستخدام المؤقت لمرة واحدة.\n\nالمغرّد يذكر أن فريقه يستخدم مصطلحًا مشابهًا هو 'AI teammates' لوصف نفس الفكرة، ما يوحي بأن هذا النمط من الاستخدام المستمر للوكلاء بدأ يصبح مصطلحًا متداولًا في الصناعة وليس حالة معزولة.",
+  "why_it_matters": "يرصد تحولًا في طريقة استخدام الوكلاء من أدوات مؤقتة إلى كيانات مستمرة تشبه الموظفين، وهو مؤشر على اتجاه مستقبلي في تبني الشركات لهذه التقنية.",
+  "original_text": "RT @sydneyrunkle: watching how frontier firms use agents today is a great way to forecast how other companies will use them soon\n\n@OpenAI's EOY report says most employees are now using \"persistent agents\" that act like \"virtual co-workers\"\n\nwe've been calling these \"AI teammates\" https://t.co/gOzniAD4NG",
+  "glossary": [
+   {
+    "term": "persistent agents",
+    "ar": "وكلاء دائمون"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "أعمال وإدارة",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 59,
+   "replies": 11,
+   "reposts": 7,
+   "quotes": 0,
+   "bookmarks": 23,
+   "views": 5970
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4239",
+  "serial": 4239,
+  "serial_display": "#004239",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2137257728431264248",
+  "source_native_id": "2137257728431264248",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-27T18:42:05Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Higgsfield MCP 3.0 لصنع أفلام وألعاب داخل Claude",
+  "arabic_summary": "أطلقت Higgsfield إصدارًا جديدًا من خادم MCP الخاص بها يتيح لمستخدمي Claude إنشاء أفلام أنمي وألعاب ونماذج ثلاثية الأبعاد وموسيقى مباشرة من داخل المحادثة. يكفي كتابة أمر مثل /anime أو /3d أو /music للبدء من نص أو صورة أو فكرة.",
+  "detailed_explanation": "يقدّم Higgsfield MCP 3.0 مجموعة أوامر مدمجة داخل Claude تتيح توليد أنمي طويل من نص، ونماذج ثلاثية الأبعاد من صور، وحتى ألعاب Roblox، إضافة إلى موسيقى ومؤثرات صوتية. الفكرة الأساسية أن المستخدم لا يحتاج الخروج من واجهة Claude إلى أدوات متعددة، بل يستدعي كل هذه القدرات عبر أوامر slash داخل المحادثة نفسها.\n\nهذا النوع من التكامل عبر MCP يوسّع ما يمكن أن يفعله Claude عمليًا، وينقل الأداة من كونها نموذج دردشة إلى بوابة لإنتاج محتوى بصري وصوتي متكامل، وهو ما يهم أي مستخدم فعلي لـ Claude يبحث عن توسيع استخداماته.",
+  "why_it_matters": "يحوّل Claude من مجرد مساعد محادثة إلى بيئة إنتاج محتوى متعدد الوسائط عبر اتصال MCP مباشر، وهذا يمسّ طريقة استخدام عزيز لـ Claude فعليًا.",
+  "original_text": "RT @higgsfield_ai: Meet Higgsfield MCP 3.0.\n\nMake films, games and music in Claude chat. Start with a script, a photo or an idea.\n\n> /anime turns scripts into long-form anime\n> /3d makes 3D models from photos\n> /use-roblox builds Roblox games\n> /music and /sfx add sound\n\nTry it now in Claude via Higgsfield MCP.",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول السياق البرمجي لربط الأدوات الخارجية بنماذج الذكاء الاصطناعي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Higgsfield"
+  ],
+  "change_types": [
+   "New Release",
+   "New Feature",
+   "MCP Support"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2937,
+   "replies": 142,
+   "reposts": 414,
+   "quotes": 79,
+   "bookmarks": 2362,
+   "views": 341602
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "higgsfield-mcp-claude",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137332270109430072"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137299657311100956"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137291016239550537"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137284245915947413"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137266620544221337"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137238714564637170"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4240",
+  "serial": 4240,
+  "serial_display": "#004240",
+  "source_type": "x",
+  "source_url": "https://x.com/shadcn/status/2137254922114470369",
+  "source_native_id": "2137254922114470369",
+  "source_name": "shadcn",
+  "source_site": "x.com",
+  "author": "shadcn",
+  "published_at": "2026-12-27T18:30:56Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "أداة مجانية مفتوحة المصدر لتسمية عناصر واجهات الويب",
+  "arabic_summary": "أداة باسم shadtionary تتيح للمصمم النقر على أي عنصر في صفحة ويب فتُعرّفه وتسمّيه، ثم تعطيه Prompt جاهزًا للصق في أداة الوكيل الذي يعمل معه. الفكرة أن معرفة الاسم الصحيح توفّر وقتًا كبيرًا عند التواصل مع Agent بدل شرح طويل.",
+  "detailed_explanation": "صمّم الأداة مطوّر واجهات يقول إنه يواجه يوميًا عناصر تصميمية لا يعرف تسميتها الدقيقة، وهو أمر لم يكن يشكّل مشكلة كبيرة قبل انتشار العمل مع الوكلاء البرمجية بشكل يومي.\n\nالفكرة بسيطة: تفتح الموقع، تنقر على أي عنصر في الصفحة فيقوم بتكبيره وتسمية كل جزء فيه، أو تكتب وصفًا تقريبيًا مثل \"الصندوق الذي يظهر فجأة\" فيجد لك أنه \"dialog\"، ثم يعطيك Prompt جاهزًا تلصقه مباشرة في الوكيل الذي تستخدمه.\n\nالأداة مجانية ومفتوحة المصدر، وتخدم تحديدًا من يبني واجهات بمساعدة الوكلاء ويحتاج دقة في المصطلحات لتقليل التكرار والتوضيح.",
+  "why_it_matters": "تحل مشكلة شائعة عند من يعمل مع وكلاء برمجية: صعوبة وصف عنصر واجهة لا يعرف اسمه، فتختصر الـ Prompt من فقرات إلى كلمة.",
+  "original_text": "RT @alibey_10: introducing https://t.co/cjSsAEaBlJ\n\nthe visual dictionary for web UI\n\nI design and build ui all the time, and i still run into things i can't name\n\nit used to not matter much. now i work with agents all day, and the right name is the difference between getting it in one prompt and explaining it for five\n\nso i made the thing i wanted to have open next to me\n\nclick anything on the page and it zooms in and names every part, then gives you a prompt to paste into your agent\n\nonly know what it looks like? type \"box that pops up\" and it finds the dialog\n\ngive it a try and let me know what you think\n\nit's free and open source: https://t.co/dNu8A5baVn\n\nthe right word saves you a lot of back and forth with your agents",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكاء اصطناعي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "shadtionary"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 77,
+  "metrics": {
+   "likes": 130,
+   "replies": 10,
+   "reposts": 14,
+   "quotes": 3,
+   "bookmarks": 209,
+   "views": 10169
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [
+   "http://shadtionary.com",
+   "http://github.com/alibey-10/shadtionary"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4241",
+  "serial": 4241,
+  "serial_display": "#004241",
+  "source_type": "x",
+  "source_url": "https://x.com/JeremyNguyenPhD/status/2137133293078511709",
+  "source_native_id": "2137133293078511709",
+  "source_name": "Jeremy Nguyen ✍🏼 🚢",
+  "source_site": "x.com",
+  "author": "JeremyNguyenPhD",
+  "published_at": "2026-12-27T10:27:37Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة: تحويل جهاز Kindle قديم إلى لوحة معلومات بالذكاء الاصطناعي",
+  "arabic_summary": "مستخدم استبدل بطارية جهاز Kindle قديم طراز 2010 وطلب من Claude Code تعديل البرنامج الداخلي بحرية تامة. بعد تسع دقائق حصل الأداة على صلاحيات جذرية، وفي نفس المساء تحوّل الجهاز إلى لوحة معلومات على المكتب.",
+  "detailed_explanation": "يروي الكاتب تجربة شخصية بسيطة: جهاز Kindle قديم كان معطلاً بسبب بطارية فارغة، فاستبدلها ثم طلب من Claude Code أن \"يفعل ما يريد\" على مستوى البرمجة الداخلية (firmware) بلا قيود محددة.\n\nالنتيجة كانت حصول الأداة على صلاحيات جذرية (root access) خلال تسع دقائق فقط، وتحويل الجهاز إلى لوحة معلومات شخصية (dashboard) في نفس اليوم. التجربة تُبرز قدرة Claude Code على التعامل مع أنظمة تشغيل مغلقة وأجهزة قديمة بأسلوب استكشافي حر، وهو استخدام غير تقليدي لأداة يستعملها عزيز فعليًا.",
+  "why_it_matters": "مثال عملي على استخدام Claude Code أو Codex لمهام هندسة عكسية وبرمجة أجهزة فعلية خارج سياق البرمجة التقليدية، وهو استخدام غير شائع يوسّع تصوّر القارئ لحدود هذه الأدوات.",
+  "original_text": "If you've got an old Kindle collecting dust\n\nask Claude Code or Codex to turn it into a personal dashboard for you:",
+  "glossary": [
+   {
+    "term": "firmware",
+    "ar": "البرنامج الثابت للجهاز"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude Code",
+   "Codex",
+   "Kindle"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 67,
+  "metrics": {
+   "likes": 61,
+   "replies": 7,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 76,
+   "views": 12835
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "My Kindle is a 2010 model. It sat in a closet with a dead battery.\n\nI replaced the battery, then told Claude Code: do whatever you want, new firmware, anything.\n\n9 minutes later it had root access. That same evening it became my desk dashboard.\n\n#Kindle #ClaudeCode https://t.co/bhRp8h4RR3"
+  },
+  "cluster_id": "kindle-dashboard",
+  "also_reported": [
+   {
+    "author": "JeremyNguyenPhD",
+    "url": "https://x.com/JeremyNguyenPhD/status/2137315269248962564"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4242",
+  "serial": 4242,
+  "serial_display": "#004242",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2137204808960385345",
+  "source_native_id": "2137204808960385345",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-27T15:11:48Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تجربة تشغيل Mistral محليًا بأداء سريع على الحاسوب",
+  "arabic_summary": "يشارك الكاتب تجربته باستخدام Mistral Vibe كتطبيق محلي يدعم تحديد مستوى عمق التفكير، معتمدًا على نموذج Mistral Nano يعمل على اللابتوب. يذكر أن الأداء جيد جدًا بفضل تحسينات إنفيديا وبيئة تشغيل Hermes.",
+  "detailed_explanation": "يتحدث المنشور عن تجربة شخصية لتشغيل نموذج Mistral محليًا على جهاز كمبيوتر محمول، مع التركيز على ميزة تحديد عمق التفكير المتاحة في تطبيق Mistral Vibe.\n\nيذكر الكاتب أن الأداء مبهر بفضل الجمع بين تحسينات إنفيديا وبيئة تشغيل تُدعى Hermes، ما يجعل تشغيل النماذج محليًا خيارًا عمليًا أكثر من قبل.\n\nهذا النوع من التجارب يهم المطورين والمستخدمين المهتمين بتقليل الاعتماد على الخدمات السحابية وزيادة الخصوصية في استخدام نماذج الذكاء الاصطناعي.",
+  "why_it_matters": "يوضح اتجاه تشغيل نماذج الذكاء الاصطناعي محليًا دون الاعتماد على السحابة، وهو أمر يهم من يبحث عن خصوصية وسرعة أكبر.",
+  "original_text": "للتذكير، تطبيق Mistral Vibe على الكمبيوتر يدعم بالفعل خيار تحديد مستوى عمق التفكير.\n\nومؤخرًا، حصلت فرصة أجرّب عدد كبير من المنتجات الجديدة بشكل أعمق.\n\nحاليًا، أستخدم Mistral 5 Nano كنموذج الذكاء الاصطناعي المحلي الأساسي على لابتوب.\n\nومع النسخة المحسّنة من إنفيديا وبيئة تشغيل Hermes، الأداء سريع بشكل مبهر!\n\nميسترال أبدعت فعلًا في تقديم نموذج ذكاء اصطناعي يشتغل محليًا على جهازك.\n\nوالتجارب مستمرة…",
+  "glossary": [
+   {
+    "term": "Fine-tuning",
+    "ar": "الضبط الدقيق"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Mistral",
+   "Nvidia"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 46,
+  "metrics": {
+   "likes": 10,
+   "replies": 2,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 9,
+   "views": 1737
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4243",
+  "serial": 4243,
+  "serial_display": "#004243",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlsafran/status/2137229239321588055",
+  "source_native_id": "2137229239321588055",
+  "source_name": "سلطان آل سفران",
+  "source_site": "x.com",
+  "author": "SultanAlsafran",
+  "published_at": "2026-12-27T16:48:53Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "حلقة مفصّلة عن حالات استخدام Skydive وحدوده",
+  "arabic_summary": "حلقة يشرح فيها صاحب الحساب حالات استخدام حقيقية لأداة Skydive بعيدًا عن العروض الاستعراضية، موضّحًا متى تنفع ومتى لا تنفع. يغطي التحكم بالكمبيوتر بالصوت، تنفيذ مهام متعددة، التخصيص، والتكلفة وحدود الاستخدام.",
+  "detailed_explanation": "الحلقة تستعرض استخدامات واقعية لأداة Skydive، مثل التفاعل اللحظي مع الكمبيوتر، التحكم بالصوت بدل الماوس ولوحة المفاتيح، تنفيذ أكثر من مهمة في وقت واحد، وجمع الملاحظات أثناء العمل.\n\nكما يتطرق الشارح إلى عيوب الأداة ومحدوديتها، وتكلفتها وحدود استخدامها، وهل يستخدمها يوميًا أم لا — وهو نوع من التقييم النقدي العملي الذي يفيد من يقارن بين أدوات التحكم الذكي بالحاسوب قبل اعتمادها.",
+  "why_it_matters": "تقييم عملي صريح لأداة تدّعي التحكم الذكي بالحاسوب، يوضح نقاط ضعفها وتكلفتها الفعلية بدل الترويج فقط، وهذا مفيد لمن يفكر في تبنّيها.",
+  "original_text": "في هذه الحلقة أشرح حالات استخدام حقيقية لـ Skydive بعيدا عن حركات النينجا، متى يضبط ومتى ما يضبط وهل يستاهل؟\n\nإن شاء الله يكون مفيد وأسعد بملاحظاتكم وتعليقاتكم 🤍\n\n00:00 كيف تتغير طريقة تفاعلنا مع الأجهزة؟\n01:09 راعي الحلقة محمصة نقوش\n01:41 كيف تشغل Skydive؟\n02:19 التفاعل اللحظي مع الكمبيوتر\n03:40 التعامل مع واجهات معقدة ما تعرف تستخدمها\n07:18 التحكم بالكمبيوتر بالصوت بدل الماوس والكيبورد\n09:10 تنفيذ أكثر من مهمة في نفس الوقت\n11:47 جمع ملاحظاتك أثناء العمل (تحرير الفيديو)\n14:11 تخصيص Skydive حسب احتياجك\n14:29 عيوبه ومحدوديته\n14:54 التكلفة وحدود الاستخدام\n15:19 هل أستخدمه يوميا؟",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Skydive"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 255,
+   "replies": 22,
+   "reposts": 26,
+   "quotes": 5,
+   "bookmarks": 280,
+   "views": 45688
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4244",
+  "serial": 4244,
+  "serial_display": "#004244",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2137360420365341110",
+  "source_native_id": "2137360420365341110",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-28T01:30:09Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تسارع كبير في عدد إصدارات نماذج الذكاء الاصطناعي ربعيًا",
+  "arabic_summary": "منشور يعرض أرقامًا توضح تسارع وتيرة إصدار نماذج الذكاء الاصطناعي: 61 نموذجًا في الربع الثاني، 118 في الثالث، و228 في الرابع، أي بمعدل يقارب 3 نماذج جديدة يوميًا.",
+  "detailed_explanation": "الأرقام المذكورة تُظهر نموًا تصاعديًا حادًا في عدد النماذج المُصدرة كل ربع سنة: من 61 نموذجًا إلى 118 ثم 228، ما يعني مضاعفة العدد تقريبًا في كل ربع.\n\nهذا المعدل المرتفع (نحو 3 نماذج يوميًا) يبرز صعوبة متابعة كل إصدار بعينه، ويؤكد أهمية التركيز على الإصدارات ذات الأثر الفعلي بدل محاولة تتبع الكم الهائل من الإصدارات.",
+  "why_it_matters": "يعكس رقميًا حجم التسارع في سباق النماذج، وهو سياق مهم لفهم سرعة التغير في المشهد الذي يتابعه عزيز.",
+  "original_text": "تسارع جنوني في إصدارات النماذج:\n\n• الربع الثاني: 61 نموذج\n• الربع الثالث: 118 نموذج\n• الربع الرابع: 228 نموذج\n\nبمعدل يقارب 3 نماذج جديدة يوميًا! https://t.co/n12xViLioX",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 33,
+  "metrics": {
+   "likes": 3,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 2,
+   "views": 1345
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4245",
+  "serial": 4245,
+  "serial_display": "#004245",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2137306673471742213",
+  "source_native_id": "2137306673471742213",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-27T21:56:34Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نماذج برمجة مجانية في تطبيقات Perplexity حتى نهاية يناير",
+  "arabic_summary": "أتاحت Perplexity استخدام نموذجي DeepSeek V4.1 Flash وAmazon Ergo 1.0 مجانًا للبرمجة داخل تطبيقي Mac وWindows وواجهة سطر الأوامر CLI حتى 31 يناير. المشتركون المدفوعون يمكنهم اختيار أي من النموذجين من قائمة النماذج أو عبر أمر /model في الـ CLI.",
+  "detailed_explanation": "",
+  "why_it_matters": "إتاحة نماذج برمجة قوية مجانًا لفترة محدودة تمنح من يجرّب أدوات البرمجة بالذكاء الاصطناعي خيارات إضافية دون تكلفة.",
+  "original_text": "Code with DeepSeek V4.1 Flash and Amazon Ergo 1.0 for free in the Mac app, Windows app, and Perplexity CLI through January 31st.\n\nPaid Pro, Max, and Enterprise subscribers can select either model in the app model picker or with /model in the CLI.",
+  "glossary": [
+   {
+    "term": "CLI",
+    "ar": "واجهة سطر الأوامر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Perplexity",
+   "DeepSeek V4.1 Flash",
+   "Amazon Ergo 1.0"
+  ],
+  "change_types": [
+   "Pricing Change",
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 85,
+  "metrics": {
+   "likes": 568,
+   "replies": 56,
+   "reposts": 34,
+   "quotes": 55,
+   "bookmarks": 204,
+   "views": 61265
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4246",
+  "serial": 4246,
+  "serial_display": "#004246",
+  "source_type": "x",
+  "source_url": "https://x.com/perplexity_ai/status/2137209465019789501",
+  "source_native_id": "2137209465019789501",
+  "source_name": "Perplexity",
+  "source_site": "x.com",
+  "author": "perplexity_ai",
+  "published_at": "2026-12-27T15:30:18Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Perplexity تتيح العمل بعدة نماذج برمجة في جلسة واحدة",
+  "arabic_summary": "أطلقت Perplexity ميزة تسمح بتشغيل نماذج متعددة مفتوحة ومغلقة الوزن معًا في بيئة برمجة واحدة، مع إمكانية تبديل النموذج بين الرسائل أو جعل عدة نماذج تراجع التغييرات قبل فتح طلب دمج (Pull Request).",
+  "detailed_explanation": "",
+  "why_it_matters": "يمنح المطورين مرونة أكبر في اختيار النموذج الأنسب لكل خطوة من العمل بدل الالتزام بنموذج واحد طوال الجلسة.",
+  "original_text": "RT @perplexitydevs: Code with multiple models at once in Perplexity.\n\nRun frontier and open-weight models in one coding harness. Switch models between messages, or have several check the diff before opening a PR.\n\nhttps://t.co/QM0xVT03di https://t.co/yOGOtf0AYe",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Perplexity"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 77,
+  "metrics": {
+   "likes": 306,
+   "replies": 17,
+   "reposts": 28,
+   "quotes": 15,
+   "bookmarks": 90,
+   "views": 61264
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [
+   "https://www.perplexity.ai/hub/solutions/engineering"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4247",
+  "serial": 4247,
+  "serial_display": "#004247",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2137092367194997190",
+  "source_native_id": "2137092367194997190",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-27T07:45:00Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "دليل عملي لاستخدام Gemini Notebook في تحليل تقارير الأعمال",
+  "arabic_summary": "دليل من أربع صفحات يشرح كيفية استخدام أداة Gemini Notebook، وهو الاسم الجديد لـ NotebookLM، لرفع تقارير المبيعات وشكاوى العملاء ومحاضر الاجتماعات في مكان واحد واستخراج المشكلات المتكررة منها مع الأدلة.",
+  "detailed_explanation": "",
+  "why_it_matters": "يقدّم طريقة عملية مباشرة للاستفادة من أداة يستخدمها عزيز في تنظيم وتحليل وثائق العمل المتناثرة بدل تركها دون استغلال.",
+  "original_text": "عندك تقارير مبيعات وشكاوى عملاء ومحاضر اجتماعات، ولا أحد يرجع لها.\nارفعها في دفتر واحد واسأله: ما المشكلات التي تتكرر؟ وما الدليل؟\n\nهذا دليل من أربع صفحات لاستخدام Gemini Notebook في عملك وهو الاسم الجديد لأداة NotebookLM.\n\nاحفظه راح تحتاجه https://t.co/YQI4aYRmxR",
+  "glossary": [
+   {
+    "term": "NotebookLM",
+    "ar": "أداة Google لتحليل المستندات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية",
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "NotebookLM",
+   "Gemini Notebook"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 66,
+  "metrics": {
+   "likes": 86,
+   "replies": 3,
+   "reposts": 15,
+   "quotes": 0,
+   "bookmarks": 38,
+   "views": 3920
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4248",
+  "serial": 4248,
+  "serial_display": "#004248",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2137081421885837611",
+  "source_native_id": "2137081421885837611",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-27T07:01:30Z",
+  "fetched_at": "2026-12-28T05:55:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "استخدام Gemini للبحث في البريد عن الاشتراكات المتجددة",
+  "arabic_summary": "تجربة شخصية لاستخدام Gemini في تفتيش البريد الإلكتروني لاستخراج قائمة الاشتراكات وتكلفتها ومواعيد تجديدها في جدول منظم، مع تنبيه إلى أن الأداة لم تجد أسعار بعض الاشتراكات ولم تكتشف فواتير أخرى، فلا يُعتمد عليها وحدها.",
+  "detailed_explanation": "",
+  "why_it_matters": "مثال عملي محدد لاستخدام أداة يستخدمها عزيز في مهمة يومية مفيدة، مع توضيح أمين لحدودها وعدم دقتها الكاملة.",
+  "original_text": "طلبت من Gemini يفتش بريدي، وطلع لي 5 اشتراكات.\nواحد منها يتجدد في نفس اليوم.\n\nهذا الأمر اللي كتبته:\nاعرض كل اشتراكاتي وتكلفتها وموعد تجديدها\n\nرتبها في جدول: الخدمة، والتكلفة، وآخر فاتورة، وموعد التجديد.\n\nبس لا تعتمد عليه لحاله. اشتراكين ما طلع سعرها، وأدوات ثانية أستخدمها ما لقى فواتيرها.\n\nجربه على بريد مشروعك، وراجع كل اشتراك ما عدت تستخدمه.\n\nكم اشتراك طلع لك؟",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Gemini"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 39,
+  "metrics": {
+   "likes": 7,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 4,
+   "views": 1012
+  },
+  "metrics_captured_at": "2026-12-28T05:55:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Our most helpful tips and prompts from 2026, all in one place. ↓ \n\nExplore step-by-step ways to use @GeminiApp, @GoogleMaps, @GoogleChrome, @GooglePhotos, and Search, including tracking flight prices, organizing your chats and files seamlessly, and more. https://t.co/iwyyIrfYfO"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
