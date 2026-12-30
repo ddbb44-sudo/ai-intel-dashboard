@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "c4270",
+  "serial": 4270,
+  "serial_display": "#004270",
+  "source_type": "x",
+  "source_url": "https://x.com/GoogleAI/status/2137940655716356180",
+  "source_native_id": "2137940655716356180",
+  "source_name": "Google AI",
+  "source_site": "x.com",
+  "author": "GoogleAI",
+  "published_at": "2026-12-29T15:55:47Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Agile Deliberation: إطار مفتوح المصدر لتدريب نماذج على مفاهيم ذاتية",
+  "arabic_summary": "يطلق Google Research إطارًا مفتوح المصدر باسم Agile Deliberation يحوّل عملية الإشراف البشري على تدريب النماذج من اتجاه واحد إلى تعاون تفاعلي، لمساعدة الأنظمة على فهم مفاهيم غير دقيقة مثل «طعام صحي» أو «فن ملهم» دون الحاجة لكتابة تعليمات مطولة.",
+  "detailed_explanation": "ينشر حساب Google AI شرحًا لإطار بحثي جديد مفتوح المصدر من Google Research باسم Agile Deliberation. المشكلة التي يعالجها: التعلم الآلي التقليدي يتطلب من البشر إعطاء تصنيفات صارمة وتعريفات واضحة من البداية، بينما كثير من المفاهيم - مثل «طعام صحي» أو «فن ملهم» - غامضة ومليئة بحالات حدّية يصعب التنبؤ بها مسبقًا.\n\nبدل إجبار المستخدم على كتابة تعليمات طويلة ودقيقة (prompts) تغطي كل الاستثناءات، يحوّل الإطار العملية إلى تعاون ثنائي الاتجاه بين الإنسان والنظام: النظام يعمل كشريك يساعد في رسم القصد الدقيق للمستخدم تدريجيًا بدل انتظار تعليمات كاملة من البداية. يصفه المنشور بأنه يحوّل «human-in-the-loop machine learning» من طريق باتجاه واحد إلى جسر تفاعلي، والهدف النهائي تحسين دقة وأداء مصنّفات الصور (Image Classifier) المبنية على تفضيلات شخصية.\n\nكونه إطارًا بحثيًا مفتوح المصدر من مختبر بحثي كبير يجعله ذا قيمة لمن يعمل في بناء أنظمة تصنيف أو تدريب نماذج تعتمد على ملاحظات بشرية تكرارية، رغم أنه لا يمس أداة بعينها من أدوات عزيز المباشرة.",
+  "why_it_matters": "يقدّم أسلوبًا جديدًا لحل مشكلة معروفة في تدريب مصنّفات الصور والنماذج: صعوبة ترميز التفضيلات الذاتية والحالات الحدّية بتعليمات صريحة، عبر تعاون تكراري بين الإنسان والنموذج بدل تحديد قواعد جامدة مسبقًا.",
+  "original_text": "How can you train a model to understand subjective concepts like \"healthy food\" or \"inspiring art\"?\n\nTraditional machine learning requires humans to give rigid labels and clear definitions right from the beginning. But the world is full of gray areas, and we often don't know our own exact preferences until we see a tricky edge case (like deciding whether a hot dog is technically a sandwich). \n\nPredicting every possible exception upfront can be exhausting. So, what do we do about it?\n\nThat’s where Agile Deliberation, an open-source framework from @GoogleResearch, comes in. It shifts human-in-the-loop machine learning (where people guide and give feedback to help train AI systems) from a one-way street into a two-way collaboration. \n\nThink of it as a bridge that takes your specific vision and turns it into a more aligned, higher-performing image classifier. Instead of forcing you to write flawless, long prompts (yawn!), the AI system acts as a collaborative partner to help you map out your exact intent.",
+  "glossary": [
+   {
+    "term": "Human-in-the-loop",
+    "ar": "إشراك الإنسان في حلقة التدريب"
+   },
+   {
+    "term": "Image Classifier",
+    "ar": "مصنّف صور"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Google Research"
+  ],
+  "change_types": [
+   "Research Release",
+   "Open Source"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 82,
+  "metrics": {
+   "likes": 368,
+   "replies": 79,
+   "reposts": 42,
+   "quotes": 20,
+   "bookmarks": 189,
+   "views": 52796
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4271",
+  "serial": 4271,
+  "serial_display": "#004271",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2137936755282088147",
+  "source_native_id": "2137936755282088147",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-29T15:40:18Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "كارباثي ينشر دليله الشخصي لبناء software factory بالوكلاء",
+  "arabic_summary": "شارك آندريه كارباثي إعدادًا شخصيًا من 20 مستودع GitHub لبناء فرق وكلاء برمجية شبه مستقلة، يصفه بأنه نظام من 7 خطوات. يبدأ الدليل بتحديد المشاكل الشائعة عند الاعتماد الكثيف على الوكلاء (افتراضات خاطئة، تعديلات جانبية، كود زائد)، ثم يقدّم Prompt محددًا يُلصق داخل Claude Code لإعداد حلقة عمل تلقائية تُسجّل نتائجها وتُراجَع قبل الدمج.",
+  "detailed_explanation": "يصف كارباثي تجربته الشخصية في الانتقال من كتابة 80% من الكود يدويًا إلى الاعتماد على الوكلاء بنسبة مماثلة، ويسرد المشاكل العملية التي واجهها: الوكيل يخمّن بدل أن يسأل، ولا يعترض على خطة سيئة، ويكتب كودًا أكثر مما يلزم، ويعدّل ملفات لم يُطلب منه لمسها.\n\nالحل المقترح ليس أداة جديدة بل Prompt منظّم يُدخل داخل Claude Code، يجبر الوكيل على تحديد مقياس نجاح واضح وملف يوثّق الملفات المسموح والممنوع تعديلها، ثم العمل في حلقة مغلقة على فرع Git منفصل: تغيير واحد، اختبار، قبول أو تراجع، وتسجيل كل محاولة.\n\nما يميز هذا الدليل هو أنه مبني على خبرة عملية موثقة لا نظرية، وينشر مستودعات GitHub فعلية يمكن تفحّصها وتطبيقها مباشرة، ما يجعله مرجعًا عمليًا لمن يبني أنظمة وكلاء برمجية فعلية بدل تجارب سطحية.",
+  "why_it_matters": "يقدّم منهجية عملية موثّقة من مطوّر مرجعي في المجال للتعامل مع مشاكل حقيقية في الاعتماد على الوكلاء البرمجية، بدل الاكتفاء بالحماس التسويقي حولها.",
+  "original_text": "i swear, if you run a Software Factory and will start using this setup in 2027, you will outperform 90% of devs\n\nAndrej Karpathy leaked his personal setup and 20 GitHub repos for building software factories overnight.\n\nit's a 7-setps system that sets you up with a fully autonomous team of agents and saves $10K/month:\n\nhere's the full guide:\n\n• STEP 1 → UNDERSTAND THE PROBLEM:\n\nin about a month Karpathy went from 80% coding by hand to 80% coding with agents. \n\nhere's what still broke:\n\n→ wrong assumptions - the agent guesses and keeps going\n→ no pushback - it agrees with a bad plan\n→ too much code - 1,000 lines where 100 would do\n→ side edits - it touches code you never mentioned\n\nfix this first. more agents on top just make more mess\n\n• STEP 2 → PASTE ONE PROMPT:\n\nopen Claude Code in your repo and paste:\n\n\"Set up a software factory for this repo. First ask me for one metric that proves the code got better, and one command that measures it. Write both into program.md, with the files you may edit and the files you must never touch. \n\nThen work in a loop on a new git branch: change one thing, run the command, commit if the number improved, undo it if it didn't, and log every try in re",
+  "glossary": [
+   {
+    "term": "Software Factory",
+    "ar": "نظام مؤتمت لإنتاج البرمجيات عبر فرق من الوكلاء بإشراف محدود"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Andrej Karpathy",
+   "Claude Code",
+   "GitHub"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 75,
+  "metrics": {
+   "likes": 112,
+   "replies": 16,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 173,
+   "views": 8720
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [
+   "http://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+   "http://github.com/multica-ai/andrej-karpathy-skills",
+   "http://github.com/tobi/qmd",
+   "http://github.com/obsidianmd/obsidian-clipper"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "GPT-6.3 Astra is the most powerful model for building autonomous Software Factories, and 99% of people still babysit every prompt\n\nAGENTS.md + a ticket queue + Persistent mode = PRs while you sleep\n\nin this prompt course, i show you how in 8 steps: https://t.co/dCMbZDw4rP"
+  },
+  "cluster_id": "karpathy-software-factory",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137958170677203222"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4272",
+  "serial": 4272,
+  "serial_display": "#004272",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2138045771467637233",
+  "source_native_id": "2138045771467637233",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-29T22:53:29Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إصدار MAGI-2 Local لتشغيل توليد الفيديو محليًا على RTX",
+  "arabic_summary": "أطلقت Higgsfield نسخة مكمّمة من نموذج MAGI-2 (482 مليار معامل) تتيح تشغيله على كرت GPU واحد من NVIDIA بدل حاجته لذاكرة تقارب 1 تيرابايت. توليد مقطع فيديو بدقة 720p لمدة 5 ثوانٍ يستغرق نحو 8 دقائق على RTX PRO 6000، مع دعم قادم لكروت أرخص مثل RTX 5090 و4090.",
+  "detailed_explanation": "يعالج هذا الإصدار مشكلة شائعة في نماذج الفيديو الضخمة، وهي أن حجمها الهائل (قرابة تيرابايت من الذاكرة بصيغة BF16) يجعل تشغيلها حكرًا على خوادم متعددة الكروت الباهظة. عبر تقنية التكميم (quantization)، تمكّنت Higgsfield من ضغط النموذج ليعمل على كرت واحد فقط.\n\nالسرعة الحالية (8 دقائق لكل 5 ثوانٍ فيديو) لا تزال بطيئة نسبيًا للاستخدام التفاعلي، لكنها خطوة عملية نحو تمكين المطورين والهواة من تجربة نماذج توليد فيديو متقدمة على عتادهم الشخصي بدل الاشتراكات السحابية المكلفة.\n\nالإعلان عن دعم قادم لكروت استهلاكية أرخص (RTX 5090 و4090) يوسّع قاعدة المستخدمين المحتملين بشكل كبير، وهو مؤشر على اتجاه عام نحو جعل نماذج الفيديو الثقيلة أكثر قابلية للوصول محليًا.",
+  "why_it_matters": "يفتح الباب أمام تشغيل نماذج توليد الفيديو الكبيرة محليًا دون الاعتماد على خوادم سحابية، ما يقلّل التكلفة والاعتماد على مزوّدين خارجيين.",
+  "original_text": "RT @axultan: Introducing Higgsfield MAGI-2 Local, optimized for local inference on NVIDIA RTX GPUs.\n\nThe base model’s 482B parameters take up nearly 1 TB of memory in BF16.\n\nOur quantization makes single-GPU inference possible.\n\nOn a single NVIDIA RTX PRO 6000, generating a 5-second video at native 720p and 25 FPS takes approximately 8 minutes.\n\nSupport for the RTX 5090 and RTX 4090 is coming in the next few days.",
+  "glossary": [
+   {
+    "term": "Quantization",
+    "ar": "التكميم: تقنية لضغط حجم النموذج وتقليل استهلاكه للذاكرة"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Higgsfield",
+   "MAGI-2",
+   "NVIDIA"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 90,
+  "metrics": {
+   "likes": 583,
+   "replies": 36,
+   "reposts": 297,
+   "quotes": 19,
+   "bookmarks": 267,
+   "views": 80830
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "magi2-release",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137955447424397448"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137911146342744281"
+   },
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2137891674118651921"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4273",
+  "serial": 4273,
+  "serial_display": "#004273",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2138050889508086189",
+  "source_native_id": "2138050889508086189",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2026-12-29T23:13:49Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "فيلم أنمي من Beowulf بتوليد فيديو محلي عبر Claude",
+  "arabic_summary": "صنع فريق فيلم أنمي مدته 84 دقيقة مقتبس من ملحمة Beowulf باستخدام نموذج Higgsfield MAGI-2 Anime، وتم توليده بالكامل محليًا على كرت رسوميات واحد من نوع NVIDIA RTX PRO 6000. العملية استخدمت Claude Opus لكتابة السيناريو وتصميم الشخصيات، ثم Claude Code أو Higgsfield MCP لتشغيل التوليد.",
+  "detailed_explanation": "يروي المنشور تجربة إنتاج فيلم أنمي طويل (84 دقيقة) مقتبس من ملحمة Beowulf، باستخدام نموذج توليد فيديو متخصص بالأنمي اسمه Higgsfield MAGI-2 Anime، مع التأكيد على أن التوليد تم بالكامل محليًا على كرت رسوميات واحد (NVIDIA RTX PRO 6000) دون الحاجة لخدمات سحابية.\n\nسير العمل الموصوف يدمج Claude Opus لكتابة السيناريو وتصميم الشخصيات وتقسيم المشاهد، ثم يُستخدم Claude Code لتشغيل أوزان النموذج محليًا، أو بديلاً عنه الاتصال بـ Higgsfield عبر MCP لاستئجار GPU مباشرة من داخل Claude.\n\nما يجعل هذا مهمًا لعزيز هو أنه يربط Claude Code مباشرة بقدرة توليد فيديو متخصصة عبر MCP، وهو نمط استخدام فعلي لبنية الوكلاء يتجاوز مجرد الدردشة النصية إلى إنتاج وسائط معقدة.",
+  "why_it_matters": "يوضح سير عمل كامل يدمج Claude مع أدوات توليد فيديو خارجية عبر MCP لإنتاج محتوى طويل بتكلفة منخفضة نسبيًا.",
+  "original_text": "RT @adilinthewild: we just made an 84-minute anime adaptation of Beowulf with Higgsfield MAGI-2 Anime\n\nyou could generate the entire film locally on a SINGLE NVIDIA RTX PRO 6000\n\nif you already own one, video generation costs you little more than electricity\n\nhere’s how you’ll be able to make your own anime film directly from Claude\n1. give Claude Opus 5.6 the original poem and ask it to write a screenplay, design the characters and break it down into shots\n2. download the weights and run MAGI-2 Anime locally through Claude Code, or connect Higgsfield MCP and type /gpu to rent a GPU directly in Claude\n3. have Claude generate every shot with MAGI-2 Anime and edit them into the final film\n\nHiggsfield GPU rentals are currently 50% off",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   },
+   {
+    "term": "GPU",
+    "ar": "معالج رسوميات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "MCP",
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Claude",
+   "Claude Code",
+   "Claude Opus",
+   "Higgsfield"
+  ],
+  "change_types": [
+   "New Integration",
+   "MCP Support"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 90,
+  "metrics": {
+   "likes": 552,
+   "replies": 51,
+   "reposts": 171,
+   "quotes": 6,
+   "bookmarks": 453,
+   "views": 51412
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4274",
+  "serial": 4274,
+  "serial_display": "#004274",
+  "source_type": "x",
+  "source_url": "https://x.com/shadcn/status/2138010454303900024",
+  "source_native_id": "2138010454303900024",
+  "source_name": "shadcn",
+  "source_site": "x.com",
+  "author": "shadcn",
+  "published_at": "2026-12-29T20:33:09Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Behaviors في مكتبة tui لواجهات الطرفية",
+  "arabic_summary": "تعلن مكتبة tui عن ميزة جديدة اسمها Behaviors، تنقل نموذج السلوك نفسه المستخدم في UI SDK إلى بيئة الطرفية (Terminal). تشمل منطق التفاعل مثل التركيز والسحب والاختيار والإغلاق، مع إمكانية إعادة التصميم بحرية مع بقاء دعم لوحة المفاتيح والفأرة.",
+  "detailed_explanation": "المنشور يعلن ميزة جديدة باسم Behaviors داخل مكتبة tui، وهي مكتبة لبناء واجهات في بيئة الطرفية (Terminal). الفكرة الأساسية أن منطق التفاعل في الواجهات — مثل التركيز (Focus)، الكتابة السريعة (Typeahead)، الاختيار، السحب، والإغلاق — أصبح مطابقًا لما هو موجود في UI SDK، أي نفس الأسماء وطريقة التركيب نفسها.\n\nهذا يعني أن المطور الذي اعتاد بناء تفاعلات في واجهات الويب يستطيع استخدام نفس المفاهيم عند بناء أدوات سطر الأوامر أو تطبيقات الطرفية، مع حرية كاملة في إعادة التصميم البصري بينما يبقى التعامل مع لوحة المفاتيح والفأرة يعمل تلقائيًا دون تدخل إضافي.\n\nرغم أن هذا لا يخص أداة من قائمة أدوات عزيز مباشرة، إلا أنه يمس بنية بناء واجهات وأدوات تفاعلية، وهو مفيد لمن يطوّر أدوات طرفية أو CLI معتمدة على مكونات واجهة متسقة.",
+  "why_it_matters": "يوحّد هذا الإصدار منطق بناء الواجهات بين تطبيقات الويب وتطبيقات الطرفية، ما يسهّل على المطورين نقل نفس مكونات التفاعل بين البيئتين دون إعادة بناء المنطق من الصفر.",
+  "original_text": "RT @ctatedev: Introducing behaviors in 𝚝𝚞𝚒\n\nThe same behavior model as UI SDK, now in the terminal\n\n→ Behaviors are the interaction logic behind components: focus, typeahead, selection, drag, dismiss\n→ Same names + composition as UI SDK\n→ Restyle anything, keyboard and mouse still just work",
+  "glossary": [
+   {
+    "term": "Behavior",
+    "ar": "نمط سلوك تفاعلي"
+   },
+   {
+    "term": "Terminal",
+    "ar": "بيئة سطر الأوامر"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "واجهة ونظام تصميم",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "tui"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 85,
+  "metrics": {
+   "likes": 509,
+   "replies": 21,
+   "reposts": 28,
+   "quotes": 1,
+   "bookmarks": 302,
+   "views": 17125
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4275",
+  "serial": 4275,
+  "serial_display": "#004275",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2137988446623019427",
+  "source_native_id": "2137988446623019427",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-29T19:05:42Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "استخدام Claude وCodex لبناء إضافة Chrome تحجب التشتيت",
+  "arabic_summary": "يشارك الكاتب تجربته في استعمال Claude وCodex لبناء إضافة Chrome خلال عشر دقائق تحجب خلاصات المنصات الاجتماعية وتترك الوظائف الأساسية فقط، كأداة لاستعادة التركيز. ويذكر أيضًا خطته لبناء خلاصة خاصة مبنية على الاهتمامات بدل خوارزميات التوصية.",
+  "detailed_explanation": "النص تجربة شخصية وليس إعلانًا رسميًا، يصف فيه الكاتب كيف طلب من Claude وCodex بناء إضافة متصفح مخصّصة تحجب الخلاصات (Feeds) عبر كل المنصات الاجتماعية، مع إبقاء إمكانية البحث ورؤية الملف الشخصي ورفع المحتوى. يذكر أن العملية استغرقت عشر دقائق فقط، وهو مؤشر على مدى سرعة تحويل فكرة بسيطة إلى أداة فعلية باستخدام الوكلاء البرمجية الحديثة.\n\nكما يذكر تطبيقًا مفتوح المصدر للجوال باسم foqos لنفس الغرض، ويشير إلى مشروع شخصي أوسع يعمل عليه: خلاصة خاصة تجمع من كل المنصات بناءً على اهتماماته الفعلية بدل خوارزميات «لك»، باستخدام أدوات استخراج بيانات (Scrapers) متعددة كبديل احتياطي.\n\nالقيمة هنا ليست في الأداة النهائية بل في النمط: استخدام أدوات البرمجة بالذكاء الاصطناعي لحل مشكلات إنتاجية شخصية بسرعة عالية دون الحاجة لفريق تطوير.",
+  "why_it_matters": "مثال عملي على استخدام نماذج الذكاء الاصطناعي البرمجية لحل مشكلة شخصية يومية بسرعة، يوضح كيف تتحول الأدوات من كتابة كود إلى حلول إنتاجية فردية.",
+  "original_text": "If you struggle with focus you can ask claude / codex to make a chrome extension that limits specific features inside all social apps.\n\nThis chrome extension (took 10 min to build) blocks all feeds across all platforms but lets me see my profile, lets me search the platform, and lets me upload etc. But all the addictive parts of the apps are off limits while the timer is on (my timer is set for all day)...\n\nOn mobile i use a free app (open source) called foqos. It's like brick, but free and it's really good, idk who made it but one of my biggest goals in 2027 is to regain my focus, and i think the algos are becoming too potent.\n\nOn x i'll go in to check something and i'll see a video and before I know it i'm in a daze... watching some bullshit that popped up underneath the video. this happens on all platforms, and i need to limit algo time to less than 30 min / day. I can use AI to get all the important information...\n\nIn fact that's what i'm working on next. My own private feed from all platforms based on my interests and Astra directly posts things that it thinks id be interested in... I got all platforms scrapers (and backup scrapers for when those fail)...\n\nI think the \"For You",
+  "glossary": [
+   {
+    "term": "Feed",
+    "ar": "خلاصة المحتوى"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude",
+   "Codex"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 68,
+  "metrics": {
+   "likes": 95,
+   "replies": 41,
+   "reposts": 4,
+   "quotes": 4,
+   "bookmarks": 62,
+   "views": 9211
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4276",
+  "serial": 4276,
+  "serial_display": "#004276",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2137840686011502977",
+  "source_native_id": "2137840686011502977",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-29T09:18:33Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "باحث: أغلب التعليقات على منشوراته أصبحت من بوتات",
+  "arabic_summary": "يقول الباحث إيثان مولِك إن معظم التعليقات التي يتلقاها على منشوراته الكبيرة لم تعد بشرية، وأن فحصها عبر أداة كشف النصوص المولدة Pangram أظهر أن الغالبية بوتات تُغرق أصوات البشر. يصف الظاهرة بأنها انهيار شبه كامل لقيمة التعليقات على المنصة.",
+  "detailed_explanation": "يشير الكاتب، وهو باحث متابَع في مجال الذكاء الاصطناعي، إلى تجربة مباشرة: عند تمرير التعليقات على منشوراته عبر أداة Pangram المخصصة لكشف النصوص المولَّدة آليًا، تبيّن أن الغالبية الساحقة منها صادرة عن بوتات لا بشر حقيقيين. ويصف الوضع بأنه «انهيار» لقيمة قسم التعليقات الذي كان يستفيد منه سابقًا.\n\nالدلالة الأوسع أن هذا يأتي من شخص يملك متابعة كبيرة ويراقب الاتجاه عن قرب، ما يجعله مؤشرًا على مشكلة بنيوية تتعلق بموثوقية النقاش الرقمي في عصر توفّر أدوات توليد النصوص بكثافة، وهي قضية تمسّ كل من يعتمد على ردود الفعل العامة لقياس رأي أو جودة محتوى.",
+  "why_it_matters": "يرصد شاهد ميداني من باحث معروف على تحوّل حقيقي في طبيعة النقاش العام بسبب انتشار المحتوى المولَّد آليًا، ما يمسّ موثوقية أي تفاعل أو قياس آراء عبر منصات التواصل.",
+  "original_text": "The collapse of this website as a place where comments were worth reading is close to complete for larger accounts like mine. I used to get a lot out of reading them. Now my typical post may attract hundreds. When I put them into Pangram, almost all are bots, drowning out humans. https://t.co/RKPXrcKo2L",
+  "glossary": [
+   {
+    "term": "Bot",
+    "ar": "حساب آلي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "Pangram"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 89,
+  "metrics": {
+   "likes": 1091,
+   "replies": 279,
+   "reposts": 67,
+   "quotes": 44,
+   "bookmarks": 140,
+   "views": 80055
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4277",
+  "serial": 4277,
+  "serial_display": "#004277",
+  "source_type": "x",
+  "source_url": "https://x.com/Kimi_Moonshot/status/2138113841242529881",
+  "source_native_id": "2138113841242529881",
+  "source_name": "Kimi.ai",
+  "source_site": "x.com",
+  "author": "Kimi_Moonshot",
+  "published_at": "2026-12-30T03:23:58Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Kimi تطلق Plugin للعلوم الحياتية بعشرين مهارة",
+  "arabic_summary": "أطلقت Kimi Moonshot إضافة Life Science Plugin ضمن Kimi Work وموقعها، تضم 20 مهارة علمية متخصصة وأكثر من 10 قواعد بيانات، مبنية على أوزان Kimi المفتوحة. الإصدار يوصف بأنه مبكر ومفتوح للملاحظات.",
+  "detailed_explanation": "أعلنت Kimi Moonshot عن إضافة جديدة باسم Kimi Life Science Plugin، متاحة داخل منتجها Kimi Work وعلى موقعها الرئيسي، وتستهدف الباحثين في العلوم الحياتية.\n\nتضم الإضافة 20 مهارة علمية متخصصة (Skills) مرتبطة بأكثر من 10 قواعد بيانات، ما يشير إلى تكامل مع مصادر بيانات علمية جاهزة بدل الاعتماد الكامل على معرفة النموذج العامة.\n\nالشركة وصفت الإصدار بأنه مبكر (early release) وطلبت ملاحظات المستخدمين، وهو امتداد لاستراتيجيتها في بناء أدوات مبنية على أوزان Kimi المفتوحة المصدر، التي يستخدمها باحثون آخرون لبناء نماذج متخصصة.",
+  "why_it_matters": "يوسّع استخدام النماذج المفتوحة في مجال بحثي متخصص عبر إضافة جاهزة بدل الاعتماد على برمجة مخصصة.",
+  "original_text": "Science is humanity’s oldest open-source project.\n\nResearchers have already built specialized models on Kimi’s open weights. For everyday research, we’re introducing the Kimi Life Science Plugin in Kimi Work and on https://t.co/85jA71X9gw.\n\n20 scientific skills. 10+ databases.\n\nThis is an early release, and we welcome your feedback!\n\nhttps://t.co/Q9F1REBVxu",
+  "glossary": [
+   {
+    "term": "Open Weights",
+    "ar": "أوزان مفتوحة المصدر"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Plugin",
+   "Skill"
+  ],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Kimi Moonshot"
+  ],
+  "change_types": [
+   "New Release",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 87,
+  "metrics": {
+   "likes": 925,
+   "replies": 65,
+   "reposts": 65,
+   "quotes": 25,
+   "bookmarks": 181,
+   "views": 32578
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [
+   "http://Kimi.ai",
+   "https://www.kimi.ai/news/open-model-for-science"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4278",
+  "serial": 4278,
+  "serial_display": "#004278",
+  "source_type": "x",
+  "source_url": "https://x.com/danshipper/status/2137926742660600011",
+  "source_native_id": "2137926742660600011",
+  "source_name": "Dan Shipper",
+  "source_site": "x.com",
+  "author": "danshipper",
+  "published_at": "2026-12-29T15:00:30Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Skill مجاني لمراجعة كود بنموذجين متنافسين",
+  "arabic_summary": "تطلق Every مهارة (Skill) مجانية باسم Two-Model Code Review، تجعل نموذجًا ثانيًا يراجع ويتحدى اقتراحات النموذج الأول في مراجعة الكود، ثم تعرض للمستخدم أولوية الإصلاحات المطلوبة.",
+  "detailed_explanation": "المنشور يعلن عن Skill جاهز ومجاني بعنوان Two-Model Code Review، فكرته أن نموذجًا واحدًا يقترح تعديلات على الكود، ثم يأتي نموذج ثانٍ مستقل ليتحدى تلك الاقتراحات ويراجعها بدل قبولها كما هي. النتيجة النهائية تعرض للمستخدم أولوية ما يجب إصلاحه أولًا.\n\nهذا النمط — استخدام نموذج ثانٍ كمراجع نقدي لنموذج أول — يعالج مشكلة معروفة في الاعتماد على نموذج واحد لمراجعة كوده الخاص أو كود نموذج آخر، إذ قد يميل لتأكيد أخطاء بدل اكتشافها. كونه مطروحًا كملف Skill جاهز للاستخدام المباشر يجعله ذا صلة مباشرة بمن يبني أو يستخدم ملفات مهارات مشابهة في workflows المراجعة البرمجية.",
+  "why_it_matters": "يقدّم نمطًا عمليًا لتحسين جودة مراجعة الكود الآلية عبر مضاعفة النماذج بدل الاعتماد على نموذج واحد قد يفوته أخطاء أو يوافق على اقتراحات ضعيفة.",
+  "original_text": "RT @every: Who checks your AI’s code review?\n\nOur free Two-Model Code Review skill asks a second model to challenge the first model’s suggested changes, then shows you what to fix first.\n\nGet the skill: https://t.co/mV3Ju6X05l https://t.co/WCimxvagbG",
+  "glossary": [
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة جاهز للاستخدام مع نموذج أو وكيل"
+   },
+   {
+    "term": "Code Review",
+    "ar": "مراجعة الكود"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Every"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 48,
+  "metrics": {
+   "likes": 8,
+   "replies": 4,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 14,
+   "views": 2847
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [
+   "https://every.to/ai-native-2027?utm_source=x&utm_campaign=holiday_2026&utm_content=every-261229-second-review"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4279",
+  "serial": 4279,
+  "serial_display": "#004279",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2138013482385596436",
+  "source_native_id": "2138013482385596436",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-29T20:45:11Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "استخدام GPT-6.3 Astra مع Codex لتوليد صوت مشهد فيديو",
+  "arabic_summary": "يعرض مستخدم كيف استخدم GPT-6.3 Astra داخل Codex لتوليد صوت لمشهد فيديو بناءً على طلب مختصر هو «مع صوت»، حيث استنتج النموذج تفاصيل دقيقة مثل أي أذن تخرج من الماء أولًا.",
+  "detailed_explanation": "المنشور تجربة يشاركها مستخدم استخدم فيها GPT-6.3 Astra داخل بيئة Codex لتوليد الصوت المصاحب لمقطع فيديو بعنوان Surface Tension. يذكر أن طلبه كان مختصرًا جدًا — فقط «مع صوت» — لكن النموذج استنتج تفاصيل دقيقة من المشهد نفسه، مثل أي أذن من الشخصية تخرج من الماء أولًا، وولّد الصوت المطابق لذلك التسلسل الزمني الدقيق.\n\nالقيمة هنا في إظهار قدرة دمج توليد الصوت مع بيئة أكواد (Codex) على فهم سياق بصري دقيق وترجمته لصوت متزامن، بدل الاكتفاء بصوت عام غير مرتبط بتفاصيل المشهد. يفيد هذا تحديدًا من يعمل في إنتاج فيديوهات تتطلب مزامنة صوتية دقيقة باستخدام أدوات OpenAI.",
+  "why_it_matters": "يوضح مثالًا عمليًا على دمج توليد الصوت مع بيئة برمجية (Codex) لإنتاج محتوى سمعي بصري بدقة من أوامر نصية بسيطة.",
+  "original_text": "RT @haydenbleasel: GPT-6.3 Astra presents “Surface Tension”.\n\nMy entire audio brief was “with sound”.\n\nIt worked out which ear comes out of the water first.\n\nPrompt below 👇 https://t.co/BFWKL1RNGT",
+  "glossary": [
+   {
+    "term": "Sound Generation",
+    "ar": "توليد الصوت"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "صوت",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "OpenAI",
+   "Codex",
+   "Astra"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 72,
+  "metrics": {
+   "likes": 158,
+   "replies": 13,
+   "reposts": 13,
+   "quotes": 5,
+   "bookmarks": 80,
+   "views": 25213
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4280",
+  "serial": 4280,
+  "serial_display": "#004280",
+  "source_type": "x",
+  "source_url": "https://x.com/github/status/2138073840215371882",
+  "source_native_id": "2138073840215371882",
+  "source_name": "GitHub",
+  "source_site": "x.com",
+  "author": "github",
+  "published_at": "2026-12-30T00:45:01Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "GitHub تنشر كيف يستخدم موظفوها مهارات Copilot يوميًا",
+  "arabic_summary": "تشارك GitHub تدوينة تعرض أمثلة من موظفيها حول كيفية استخدام agent skills في Copilot لأتمتة مهام متكررة، وتدعو المستخدمين لبناء مهاراتهم الخاصة بناءً على هذه الأفكار.",
+  "detailed_explanation": "تنشر GitHub تدوينة رسمية تجمع أمثلة حقيقية من موظفيها حول كيفية استخدامهم لـ agent skills داخل Copilot في مهامهم اليومية المتكررة. الهدف المعلن هو إلهام المستخدمين لبناء مهاراتهم (Skills) المخصصة بناءً على هذه الأنماط العملية بدل البدء من فراغ.\n\nكون المصدر هو الشركة المطوّرة لـ Copilot نفسها يجعل هذا دليلًا موثوقًا على حالات استخدام فعلية لملفات Skills، وهي النقطة التي تحظى بالأولوية القصوى في اهتمامات عزيز بحسب معايير التصنيف، إذ تتناول بناء وأدلة استخدام ملفات المهارات مباشرة ضمن أداة Copilot المرتبطة ببيئة GitHub.",
+  "why_it_matters": "دليل عملي من داخل الشركة المطوّرة نفسها حول كيفية استخدام ملفات Skill مع Copilot، وهو يمسّ ملف Skills مباشرة بوصفها الأولوية الأولى في اهتمامات عزيز.",
+  "original_text": "How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurring tasks, then build your own. 👇\nhttps://t.co/Y7MlnPbOYY",
+  "glossary": [
+   {
+    "term": "Agent Skills",
+    "ar": "ملفات مهارات موجّهة للوكلاء"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "Copilot"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 64,
+  "metrics": {
+   "likes": 82,
+   "replies": 27,
+   "reposts": 6,
+   "quotes": 1,
+   "bookmarks": 32,
+   "views": 23266
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [
+   "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/?utm_source=x-social-sharing-blog-about-skills-employees-use-every-day&utm_medium=social&utm_campaign=employees-copilot-skills-dec-2026"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4281",
+  "serial": 4281,
+  "serial_display": "#004281",
+  "source_type": "x",
+  "source_url": "https://x.com/GeminiApp/status/2137996888368652392",
+  "source_native_id": "2137996888368652392",
+  "source_name": "Google Gemini",
+  "source_site": "x.com",
+  "author": "GeminiApp",
+  "published_at": "2026-12-29T19:39:14Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Gemini Agent ينجح في إجراء مكالمة هاتفية لإلغاء اشتراك",
+  "arabic_summary": "يشارك مستخدم تجربته مع Gemini Agent الذي نجح في الاتصال هاتفيًا بجهة ما لإلغاء موعد مزعج يصعب إلغاؤه عبر البريد الإلكتروني، ويصف المستخدم ما أثار إعجابه هو بساطة وابتذال العملية نفسها.",
+  "detailed_explanation": "يروي مستخدم تجربة شخصية استخدم فيها Gemini Agent لإجراء مكالمة هاتفية فعلية لإلغاء موعد كان صعب الإلغاء عبر البريد الإلكتروني. اللافت في التعليق هو أن ما أثار إعجاب المستخدم ليس التعقيد التقني بل «بساطة وابتذال» العملية — أي أن الوكيل نفّذ مهمة يومية عادية بسلاسة دون تعقيد ظاهر للمستخدم.\n\nهذا يعكس تطور قدرات الوكلاء الصوتية/الهاتفية ضمن تطبيقات Gemini في التعامل مع مهام العالم الحقيقي التي كانت تتطلب تدخلًا بشريًا مباشرًا، وهي نقطة مهمة لمن يتابع تطور Agent كوسيلة لإنجاز مهام إدارية فعلية بدل الاقتصار على الردود النصية.",
+  "why_it_matters": "مثال عملي يوضح قدرة Agent ضمن Gemini على تنفيذ مهام تفاعلية واقعية في العالم الخارجي مثل إجراء مكالمات هاتفية، وهو استخدام مباشر لأداة من قائمة أدوات عزيز.",
+  "original_text": "RT @korymath: Amazed... @GeminiApp Agent successfully called a phone number to cancel an annoying (and hard to cancel over email) appointment for me. \n\nMost impressive was the simplicity and banality of the operation. https://t.co/fFXUI4aFvd",
+  "glossary": [
+   {
+    "term": "Agent",
+    "ar": "وكيل ذكي ينفّذ مهام مستقلة"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Gemini"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 65,
+  "metrics": {
+   "likes": 133,
+   "replies": 4,
+   "reposts": 11,
+   "quotes": 1,
+   "bookmarks": 18,
+   "views": 23689
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4282",
+  "serial": 4282,
+  "serial_display": "#004282",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+  "source_native_id": "2137989116163707147",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-29T19:08:21Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "OpenAI تستخدم Astra وCodex لتوليد مشاهد صوتية ثلاثية الأبعاد",
+  "arabic_summary": "تعرض OpenAI كيف استخدمت توليد الصوت مع GPT-6.3 Astra داخل Codex لبناء مشاهد صوتية واقعية لعوالم افتراضية، منها مسبح منعدم الجاذبية، ومحطة فضائية، ولعبة قفز بالألب.",
+  "detailed_explanation": "تنشر OpenAI توضيحًا رسميًا عن استخدام توليد الصوت مع نموذج GPT-6.3 Astra داخل بيئة Codex لإنتاج مشاهد صوتية واقعية لعوالم افتراضية متنوعة: مسبح يتحدى الجاذبية، ومحاكاة لمحطة الفضاء الدولية، ولعبة قفز بالمظلة الجناحية في جبال الألب.\n\nهذا يوضح استخدامًا رسميًا ومباشرًا لتقنية توليد الصوت مع النماذج داخل بيئة برمجية، وهو مثال على ما يمكن بناؤه من صوتيات بيئية متقنة لمحتوى تفاعلي أو ألعاب أو تجارب غامرة، ويمسّ مباشرة أدوات OpenAI وCodex الواردة في قائمة أدوات عزيز.",
+  "why_it_matters": "يُظهر مثالًا رسميًا من الشركة نفسها على كيفية استخدام نماذجها لإنتاج أصوات بيئية متقنة لمحتوى تفاعلي أو ألعاب، وهو استخدام مباشر لأداة ضمن قائمة أدوات عزيز.",
+  "original_text": "What does it take to make a virtual world sound real?\n\nWe used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps. https://t.co/A34GP1vW16",
+  "glossary": [
+   {
+    "term": "Soundscape",
+    "ar": "مشهد صوتي بيئي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "Codex",
+   "Astra"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 99,
+  "metrics": {
+   "likes": 2364,
+   "replies": 170,
+   "reposts": 184,
+   "quotes": 98,
+   "bookmarks": 735,
+   "views": 209622
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4283",
+  "serial": 4283,
+  "serial_display": "#004283",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2137985459603300396",
+  "source_native_id": "2137985459603300396",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2026-12-29T18:53:50Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "دراسة ستانفورد: انخفاض حاد في أسعار التوكنز منذ 2022",
+  "arabic_summary": "يستعرض المنشور بيانات من ستانفورد تُظهر تراجع تكلفة التوكنز بأكثر من 90% عند مستوى أداء مماثل في اختبار MMLU، مثال: تكلفة أداء مكافئ لنموذج GPT-3.5 انخفضت من 20 دولارًا في نوفمبر 2022 إلى 0.07 دولار في أكتوبر 2024.",
+  "detailed_explanation": "البيانات المنقولة عن ستانفورد تقيس التكلفة اللازمة للوصول إلى مستوى أداء معيّن في اختبار MMLU، وليس سعر نموذج بعينه، ما يعني أن المقارنة تعكس كفاءة السوق ككل في خفض تكلفة الحوسبة اللازمة لنفس جودة الإجابة.\n\nهذا النمط من الانخفاض يفسّر كيف أصبحت تطبيقات الذكاء الاصطناعي المكثفة الاستخدام (مثل معالجة كميات كبيرة من النصوص) قابلة اقتصاديًا اليوم بعد أن كانت مكلفة قبل سنوات قليلة فقط، وهو عامل مباشر في قرارات التسعير للمنتجات المبنية على هذه النماذج.",
+  "why_it_matters": "انخفاض تكلفة التوكنز بهذا الحجم يغيّر جدوى بناء منتجات تعتمد على نماذج اللغة على نطاق واسع.",
+  "original_text": "التنافس في اسعار التوكنز (إدخال / إخراج) بين الشركات\n\nلاحظوا البداية كم كانت مع OpenAI و Anthropic \n\nاليوم انخفضت الاسعار بما يصل لـ 90% وأكثر\n\nستانفورد تقول عن نموذج GPT-3.5\nنوفمبر 2022 كان 20$\nأكتوبر 2024 صار 0.07$\nانخفاض التكلفة عند مستوى أداء مماثل في اختبار MMLU https://t.co/NDGQXKfYfG",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "توكن"
+   },
+   {
+    "term": "Benchmark",
+    "ar": "اختبار قياسي"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "OpenAI",
+   "Anthropic",
+   "ستانفورد"
+  ],
+  "change_types": [
+   "Pricing Change"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 39,
+  "metrics": {
+   "likes": 12,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 2660
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4284",
+  "serial": 4284,
+  "serial_display": "#004284",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2138126614521159901",
+  "source_native_id": "2138126614521159901",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-30T04:14:44Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "اختراق أمني لغوغل يسرق الشيفرة المصدرية لنموذجي Gemini",
+  "arabic_summary": "أكّدت غوغل تعرّضها لاختراق أمني سُرقت خلاله الشيفرة المصدرية لنموذجين من نماذج Gemini لم يُطرحا بعد، عبر استغلال ثغرة مرتبطة بتسجيل دخول أحد الموظفين للوصول إلى بيئة اختبار سحابية. أكدت الشركة عدم تأثر بيانات المستخدمين أو النماذج المطروحة فعليًا.",
+  "detailed_explanation": "الحادثة تخصّ بيئة اختبار داخلية لا بيانات المستخدمين، وتم استغلالها عبر ثغرة في بيانات دخول أحد الموظفين، وهو نمط شائع من الاختراقات التي تستهدف نقاط الضعف البشرية أكثر من البنية التقنية نفسها.\n\nرغم تأكيد غوغل عدم تسرّب بيانات المستخدمين، فإن سرقة الشيفرة المصدرية لنماذج قيد التطوير (Gemini 4 Hydrogen وGemini 4 Carbon) قد تمنح أطرافًا أخرى معرفة مبكرة بتفاصيل تقنية لم تُعلن بعد، وهو ما يرفع الحادثة لمستوى أمني مهم رغم عدم تأثيرها المباشر على الخدمة الحالية.",
+  "why_it_matters": "اختراق يطال الشيفرة المصدرية لنماذج لم تُطرح بعد يثير تساؤلات حول أمن تطوير النماذج الكبرى قبل إطلاقها.",
+  "original_text": "قوقل تؤكد تعرضها لاختراق أمني، تمكن خلاله المخترقون من سرقة الشيفرة المصدرية لاثنين من نماذج الذكاء الاصطناعي التابعة لها.\n\nGemini 4 Hydrogen\nGemini 4 Carbon\n\nوبحسب قوقل، استغل المخترقون ثغرة مرتبطة بتسجيل دخول أحد الموظفين، للوصول إلى بيئة اختبار سحابية.\n\nوأكدت الشركة أن الاختراق لم يؤثر على بيانات المستخدمين أو نماذج الذكاء الاصطناعي التي لم تُطرح بعد.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 30,
+  "metrics": {
+   "likes": 2,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 931
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4285",
+  "serial": 4285,
+  "serial_display": "#004285",
+  "source_type": "x",
+  "source_url": "https://x.com/dr_cintas/status/2137950297741746557",
+  "source_native_id": "2137950297741746557",
+  "source_name": "Alvaro Cintas",
+  "source_site": "x.com",
+  "author": "dr_cintas",
+  "published_at": "2026-12-29T16:34:06Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مستودع GitHub يجمع آلاف الـ APIs المجانية للمطورين",
+  "arabic_summary": "مستودع على GitHub حصل على أكثر من 500 ألف نجمة يقدّم قرابة 3000 واجهة برمجية مجانية (API) موزعة على 52 فئة، منها الطقس والعملات الرقمية والأفلام والرياضة. أكثر من 1400 منها لا تحتاج مفتاح API أو تسجيل، ويمكن تمرير القائمة لأداة مثل Claude Code لربطها مباشرة بتطبيق.",
+  "detailed_explanation": "المستودع يُعرف باسم Public APIs ويجمع مصادر بيانات متنوعة ومجانية في فئات عديدة، وهو أداة معروفة في مجتمع المطورين لإيجاد واجهات برمجية موثوقة دون تكلفة.\n\nما يبرز في المنشور هو ربط هذا المستودع باستخدام Claude Code تحديدًا: تمرير القائمة للأداة وطلب بناء تطبيق مثل متتبع أسعار العملات الرقمية، ما يجعل عملية الدمج أسرع وأقل تعقيدًا لمن يبني تطبيقات أو وكلاء ذكاء اصطناعي.",
+  "why_it_matters": "يوفر مصدر بيانات جاهز ومجاني لبناء تطبيقات ووكلاء وأتمتة دون الحاجة لبناء مصادر بيانات من الصفر.",
+  "original_text": "There’s a GitHub repo with over 500,000 stars that gives you almost 3000 APIs, completely free.\n\nIt’s called Public APIs, every free data source you can plug into an app, in 52 categories.\n\nWeather, crypto prices, movies, sports, food, even anime.\n\nAnd over 1,400 of them don’t even need an API key. No sign-up, no credit card. Just data.\n\nAnd you don’t even have to wire it up yourself.\n\nHand the list to Claude Code, ask it for a crypto tracker, and it pulls live prices straight into your app.\n\nIf you’re building apps, AI agents, or automations, this is basically a free data store for all of them.",
+  "glossary": [
+   {
+    "term": "API",
+    "ar": "واجهة برمجة تطبيقات"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "GitHub",
+   "Claude Code"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 59,
+  "metrics": {
+   "likes": 21,
+   "replies": 8,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 43,
+   "views": 3769
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4286",
+  "serial": 4286,
+  "serial_display": "#004286",
+  "source_type": "x",
+  "source_url": "https://x.com/LangChain/status/2138037763698241927",
+  "source_native_id": "2138037763698241927",
+  "source_name": "LangChain",
+  "source_site": "x.com",
+  "author": "LangChain",
+  "published_at": "2026-12-29T22:21:40Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "LangSmith يقيس العائد من Agents البرمجة",
+  "arabic_summary": "أطلقت LangChain ميزة في LangSmith لربط تكلفة Agents البرمجية بنتائج العمل الفعلية مثل الـ pull requests المُنجزة. الأداة تتيح رؤية التكلفة لكل PR وزمن الدمج، ومعرفة أكثر الـ threads كفاءة.",
+  "detailed_explanation": "تطرح LangChain ميزة جديدة ضمن منصة LangSmith تهدف لحل مشكلة واجهها الكثير من فرق الهندسة: إنفاق كبير على Agents برمجية دون وضوح في العائد الفعلي من هذا الإنفاق.\n\nالميزة تربط كل Agent بتكلفته مقابل الـ pull requests التي أنتجها، مع إمكانية تتبع كل PR عائدًا إلى المحادثات (threads) التي أدت إليه، مما يسمح بفحص سبب أي ارتفاع مفاجئ في الفاتورة.\n\nهذا النوع من الأدوات يهم فرق الهندسة التي تستخدم Agents برمجية بكثافة وتحتاج لمساءلة الإنفاق مقابل الإنتاجية الفعلية، لا مجرد عدد الطلبات المنفذة.",
+  "why_it_matters": "يحل مشكلة شائعة: صعوبة ربط إنفاق Agents البرمجية بما تنتجه فعليًا من عمل مُسلَّم.",
+  "original_text": "Learn how to measure the ROI of your coding agents with LangSmith",
+  "glossary": [
+   {
+    "term": "Pull Request",
+    "ar": "طلب دمج الكود"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "LangChain",
+   "LangSmith"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 50,
+  "metrics": {
+   "likes": 23,
+   "replies": 4,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 11,
+   "views": 4811
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "LangSmith for Coding Agents: Track Spend and Measure Outcomes\n\nCoding agent spend is easy to see as a total and hard to tie to the work outcomes. LangSmith for Coding Agents puts each agent’s cost next to the pull requests it shipped. Every PR can be traced to the threads behind it, so you can dive into spikes in your bill. \n\nYou can:\n➡️ See cost per merged PR and time to merge\n➡️ Find your most e"
+  },
+  "cluster_id": "langsmith-coding-roi",
+  "also_reported": [
+   {
+    "author": "LangChain",
+    "url": "https://x.com/LangChain/status/2137998304147603760"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4287",
+  "serial": 4287,
+  "serial_display": "#004287",
+  "source_type": "x",
+  "source_url": "https://x.com/Wa7d_ai/status/2137966978002522345",
+  "source_native_id": "2137966978002522345",
+  "source_name": "مجتمع واحد",
+  "source_site": "x.com",
+  "author": "Wa7d_ai",
+  "published_at": "2026-12-29T17:40:23Z",
+  "fetched_at": "2026-12-30T05:57:47Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "Manus تطلق وضع العمل المستمر حتى تحقيق الجودة",
+  "arabic_summary": "أطلقت Manus ميزة جديدة تسمى الوضع المستمر، تتيح للمستخدم تحديد مستوى جودة مطلوب، فتستمر الأداة في البناء والاختبار والتحسين حتى تصل إليه بدل التوقف عند أول نسخة. المنشور ينصح بتحديد معيار الجودة بوضوح للحصول على نتيجة أقرب للمطلوب.",
+  "detailed_explanation": "تعتمد فكرة الميزة على تحويل تفاعل المستخدم مع الأداة من طلب واحد ينتج نسخة أولية، إلى عملية تكرارية مستمرة تقودها الأداة نفسها، حيث تقارن النتيجة بمعيار الجودة المحدد وتواصل التحسين دون تدخل يدوي متكرر من المستخدم.\n\nالقيمة العملية تكمن في تقليل الفجوة بين \"نتيجة مقبولة\" و\"نتيجة جاهزة للتسليم\"، وهي مشكلة شائعة عند استخدام أدوات الوكلاء في مهام العمل الفعلية التي تتطلب معايير دقة محددة.",
+  "why_it_matters": "يقلّل هذا الوضع الحاجة لمراجعات متكررة بين النسخة الأولى والنتيجة النهائية الجاهزة للتسليم.",
+  "original_text": "Manus أعلنت عن الوضع المستمر (Persistent Mode).\n\nالفكرة: تحدد مستوى الجودة اللي تبيه، وManus تكمل الشغل وتبني وتختبر وتحسّن إلى أن توصل للمعيار اللي طلبته، بدل ما توقف عند أول نسخة.\n\nيهمك لأن الفرق بين نتيجة مقبولة ونتيجة تسلّمها لعميلك أو مديرك غالباً مراجعات متكررة، والوضع هذا يحاول يختصرها عليك.\n\nنصيحة: كلما كان معيارك محدداً (وش يعني \"ممتاز\" عندك؟) كانت النتيجة أقرب لك.\n\nوش أول مهمة كبيرة بتعطيها لـ Manus تشتغل عليها وأنت نايم؟ 🌙 https://t.co/yyOfXccfWG",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "إنتاجية شخصية"
+  ],
+  "entities": [
+   "Manus"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 0,
+  "metrics": {
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 499
+  },
+  "metrics_captured_at": "2026-12-30T05:57:47Z",
+  "external_links": [
+   "https://x.com/manusai/status/2137564796338008564/video/1?M5=OC_TU0wWqRP0gJqo5rA&s=46"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
