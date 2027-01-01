@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "c4306",
+  "serial": 4306,
+  "serial_display": "#004306",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2138802003899785663",
+  "source_native_id": "2138802003899785663",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2027-01-01T00:58:29Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "دليل عملي لبناء استوديو أنمي كامل حول Codex وAstra",
+  "arabic_summary": "ينشر الكاتب قائمة من عشرين مستودع GitHub تغطي كل مراحل إنتاج الأنمي: الكتابة، التصميم، الحركة، الصوت، والمونتاج، مبنية حول Codex CLI بوصفه الموجّه الذي يدير بقية الأدوات. يقترح نسخ القائمة كاملة وإرسالها لنموذج Astra ليختار الأداة المناسبة لكل مرحلة من الحلقة.",
+  "detailed_explanation": "المنشور عبارة عن دليل تجميعي يربط بين عشرين مستودعًا مفتوح المصدر على GitHub، كل واحد منها يغطي مرحلة من مراحل إنتاج عمل أنمي: التخطيط القصصي، رسم الشخصيات، تحريكها في Blender، تلوين الرسوم، وحتى المونتاج النهائي باستخدام أدوات مثل ComfyUI وKrita AI Diffusion وOpenToonz.\n\nالفكرة المحورية هي استخدام Codex CLI كطبقة تنسيق مركزية: يُعطى فكرة الحلقة، ثم يختار من بين الأدوات العشرين ما يناسب كل مرحلة، بما في ذلك Skill مخصص لتخطيط المانجا (12 Skill)، وSkill آخر يحوّل رسوم الشخصيات إلى نماذج Blender قابلة للتعديل، إضافة إلى MCP خاص بـ Blender لبناء المشاهد ثلاثية الأبعاد وتصويرها.\n\nهذا النمط من 'التوجيه عبر Agent واحد لإدارة أدوات متعددة' يمثل حالة استخدام متقدمة لـ Codex تتجاوز البرمجة التقليدية إلى الإنتاج الإبداعي الكامل، وهو ما يهم كل من يبحث عن طرق لتوسيع استخدام أدوات الذكاء الاصطناعي في مسارات عمل غير برمجية.",
+  "why_it_matters": "يوضح كيف يمكن استخدام Codex كعمود فقري لتنسيق سلسلة أدوات متخصصة مفتوحة المصدر لبناء محتوى إبداعي معقد، وهو نمط عملي لمن يطوّر Workflows متعددة الأدوات حول Agent واحد.",
+  "original_text": "set up this whole Astra 6.3 anime studio today if you really want to become a premier anime creator in 2027\n\nthese 20 GitHub repos cover every stage: direct, cast, draw, move, voice, finish.\n\npaste this list into Codex, send your idea, and let Astra pick what the episode needs.\n\n1. Codex CLI → runs Astra in your terminal and directs every other tool here. https://t.co/1pNu5ZpUql\n\n2. MangaAgentsStudio-A → 12 skills for planning a manga: story, panels, art and lettering.\nhttps://t.co/DCnlPJuVJc\n\n3. Anime Series Maker → 2 character sheets and 1 line of story become a full episode. https://t.co/HGCp4URVSr\n\n4. Anime Character Studio → Codex skill that turns character art into an editable Blender model. https://t.co/Hsu1YhPcAH\n\n5. MCP for Blender → lets Astra build and shoot 3D scenes in Blender. \nhttps://t.co/uOYoJKB4KW\n\n6. Anime Train → a 33-second anime film Astra built in Blender, with all the code. \nhttps://t.co/TBVPxgSwmo\n\n7. html-anime → turns your scene into a shot sheet, then Astra draws it in HTML. \nhttps://t.co/xmhcX08MO8\n\n8. Krita AI Diffusion → turns rough sketches into finished art inside Krita. \nhttps://t.co/ckrDDqOy9J\n\n9. MangaNinja → colors line art to match one referenc",
+  "glossary": [
+   {
+    "term": "MCP",
+    "ar": "بروتوكول ربط النماذج بالأدوات الخارجية"
+   },
+   {
+    "term": "Skill",
+    "ar": "ملف مهارة يوسّع قدرات النموذج لمهمة محددة"
+   },
+   {
+    "term": "Agent",
+    "ar": "نظام يتخذ قرارات وينفذ مهام تلقائيًا"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent",
+   "MCP"
+  ],
+  "domains": [
+   "فيديو وصوت",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Codex",
+   "Blender",
+   "ComfyUI",
+   "Krita",
+   "OpenToonz"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 31,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 51,
+   "views": 2109
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [
+   "http://github.com/openai/codex",
+   "http://github.com/potechitakusan/MangaAgentsStudio-A",
+   "http://github.com/Mayzmei/anime-series-maker",
+   "http://github.com/ycwdjb599-hub/anime-character-studio"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "GPT-6.3 Astra is the best model for realistic 3D scenes, but 99% of people prompt it like a landing-page builder\n\nget 100% out of it with the right studio: Blender, Unreal 5.9, Three.js, C++\n\nin this article, I revealed the whole roadmap in 9 steps: https://t.co/VaHaI2xQvB"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4307",
+  "serial": 4307,
+  "serial_display": "#004307",
+  "source_type": "x",
+  "source_url": "https://x.com/addyosmani/status/2138534760326774900",
+  "source_native_id": "2138534760326774900",
+  "source_name": "Addy Osmani",
+  "source_site": "x.com",
+  "author": "addyosmani",
+  "published_at": "2026-12-31T07:16:33Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نصيحة عملية لتحسين حلقة تحقق الوكلاء البرمجية من أخطائهم",
+  "arabic_summary": "يشارك مطوّر نصيحة عن كيفية تحسين قدرة الـ Agent البرمجي على اكتشاف أخطائه: عند العثور على Bug أثناء المراجعة، يجب سؤال الوكيل لماذا لم يكتشفه اختباره الخاص، ثم تحويل هذا الفهم إلى اختبار خاصية جديد أو قاعدة Lint أو خطوة صريحة ضمن Skill التحقق الخاص به.",
+  "detailed_explanation": "يعلّق الكاتب على منشور يتحدث عن إصلاح حلقة التحقق (verification loop) الخاصة بوكلاء الترميز البرمجي، مضيفًا نصيحة جوهرية: يجب أن تتحسّن حلقة التحقق كلما تسلل خطأ (bug) عبرها.\n\nالفكرة العملية المقترحة هي: عند اكتشاف خطأ أثناء المراجعة البشرية، يُطلب من الوكيل (Agent) إصلاحه أولًا، ثم يُسأل لماذا لم تكتشفه اختباراته الخاصة. قد يكون السبب أن الوكيل لم يُشغّل التطبيق فعليًا، أو أن الخطأ كان موجودًا في كود الاختبار نفسه أيضًا.\n\nبعد تحديد السبب، يُنصح بتحويل هذا الفهم إلى أداة دائمة: اختبار خاصية (property test)، أو قاعدة Lint، أو خطوة صريحة تُضاف إلى Skill التحقق الخاص بالوكيل، بحيث يتجنب الوكلاء اللاحقون الوقوع في نفس الخطأ.\n\nكما ينبّه الكاتب إلى ضرورة إبقاء المراجعة البشرية لطبقات التحقق نفسها، وعدم افتراض أنها مثالية. يصف هذه النصيحة بأنها «نصيحة تراكمية» — كل آلية تحقق تُضاف تفيد الوكلاء المستقبليين، وهي نصيحة لم تتغير منذ عام رغم تطور الأدوات.",
+  "why_it_matters": "يقدم منهجية عملية قابلة للتطبيق المباشر لتحسين موثوقية أدوات الترميز بالذكاء الاصطناعي مثل Claude Code أو Codex، عبر جعل كل خطأ مكتشف مصدرًا لتحسين دائم في طبقة التحقق.",
+  "original_text": "This is a good post on helping agents verify their work.\n\nAnother tip is your verification loop should improve whenever a bug slips through. \n\nIf you run into a bug while reviewing, ask the agent to fix it and then ask why the bug wasn't detected by the agent's own tests. Perhaps it never ran the app or maybe the bug was in the agent's test case as well as in the code. Convert this insight into a property test, lint rule or add an explicit step to the agent's verify skill, so that the next time it encounters a similar issue, it can prevent it. \n\nKeep humans reviewing the verification layers too. Don't assume they are perfect.\n\nOne piece of advice that hasn't expired since a year ago is to find a way for your agent to check its work. I think this is because this is a compounding piece of advice - each validation mechanism you add helps future agents.",
+  "glossary": [
+   {
+    "term": "Property Test",
+    "ar": "اختبار خاصية"
+   },
+   {
+    "term": "Lint",
+    "ar": "أداة فحص جودة الكود"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "تطبيق",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Agent",
+   "Skill"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 2136,
+   "replies": 296,
+   "reposts": 162,
+   "quotes": 51,
+   "bookmarks": 4087,
+   "views": 225963
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "It's time to fix your coding agent's verification loop.\n\nHere's how to make your tests:\n\n- Lean: Cover just the essentials\n- Fast: Speed up your linters and test runners\n- Robust: fill coverage gaps with QA agents, property tests, and formal verification https://t.co/VYpWnvvU0c"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4308",
+  "serial": 4308,
+  "serial_display": "#004308",
+  "source_type": "x",
+  "source_url": "https://x.com/alashalash/status/2138686649957777444",
+  "source_native_id": "2138686649957777444",
+  "source_name": "عبدالسلام عبدالعزيز الشلاش",
+  "source_site": "x.com",
+  "author": "alashalash",
+  "published_at": "2026-12-31T17:20:06Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "إطلاق تطبيق «تفسير AI» للبحث في كتب التفسير",
+  "arabic_summary": "أطلق مركز تفسير تطبيقًا عربيًا مجانيًا يتيح طرح أسئلة عن آيات أو كلمات أو مواضيع قرآنية، ويجيب بالاعتماد على أكثر من 200 كتاب تفسير مع ذكر المصدر لكل فقرة، ويشمل محادثة تفاعلية وبحثًا نصيًا في الكتب.",
+  "detailed_explanation": "أطلق مركز تفسير تطبيق «تفسير AI»، وهو تطبيق عربي مجاني يتيح للمستخدم طرح سؤال عن آية أو كلمة أو موضوع في القرآن الكريم، ليحصل على إجابة مستخرجة من كتب التفسير مباشرة مع ذكر المصدر لكل فقرة.\n\nمن أبرز ميزات التطبيق الاعتماد على أكثر من 200 كتاب في التفسير وعلوم القرآن (منها الطبري وابن كثير والقرطبي والبغوي والسعدي وابن عاشور)، ومحادثة تفاعلية تسمح بمتابعة الأسئلة أو تحديد كتاب بعينه، إضافة لبحث نصي مباشر داخل الكتب وعرض معاني الكلمات وأسباب النزول والقراءات.\n\nيؤكد المركز أن التطبيق لا يفتي ولا يرجّح بين أقوال العلماء، بل يساعد فقط على الوصول إلى النص الأصلي ومصدره، وهو إطلاق تجريبي مفتوح للملاحظات. هذا النمط من الأدوات يمثل تطبيقًا عمليًا لفكرة ربط نموذج اللغة بقاعدة معرفة موثوقة (مشابه لمبدأ RAG) في سياق المحتوى الإسلامي.",
+  "why_it_matters": "مثال على تطبيق RAG عربي متخصص في المحتوى الديني يوظف الذكاء الاصطناعي لربط الأسئلة بالمصادر الأصلية مباشرة دون اجتهاد من النموذج، وهو نموذج عملي لتطبيقات المعرفة الموثوقة.",
+  "original_text": "RT @amshehri: إطلاق تطبيق «تفسير AI»\n\nبحمد الله وتوفيقه، يعلن \n#مركز_تفسير عن إطلاق تطبيق «تفسير AI»، وهو تطبيق عربي مجاني يصل بين سؤالك وكتب التفسير.\n\nتكتب سؤالك عن آية أو كلمة أو موضوع في القرآن الكريم، فيأتيك الجواب من كتب التفسير، ومع كل فقرة مصدرها.\nوإذا ضغطت المصدر انفتحت لك صفحة الكتاب، لتقرأ كلام المفسّر كما كتبه.\n\nمن أبرز ميزات التطبيق:\n\n- أكثر من 200 كتاب في التفسير وعلوم القرآن، منها تفاسير الطبري وابن كثير والقرطبي والبغوي والسعدي وابن عاشور.\n\n- محادثة مباشرة: اسأل بكلماتك، ثم تابع بسؤال آخر في الموضوع نفسه، أو سمِّ الكتاب الذي تريد الجواب منه.\n\n- بحث في الكتب: ابحث بنفسك عن كلمة أو عبارة في نصوص الكتب، وتنقّل بين صفحاتها.\n\n- أقوال المفسرين في الآية، مع نقل ترجيح المفسّر حين يصرّح به في كتابه.\n\n- معاني الكلمات وهدايات الآيات، منقولة بنصها من كتبها، مع أسباب النزول والقراءات متى وُجدت.\n\n-التطبيق لا يفتي، ولا يرجّح من عنده بين أقوال العلماء، ولا يغني عن سؤال أهل العلم، وإنما يعينك على الوصول إلى النص ومصدره.\n\nنسأل الله أن ينفع به، وأن يجعله عونًا على تدبر كتابه وفهم معانيه. \n\nالتطبيق متاح الآن مجانًا على الويب وآب ستور وجوجل بلاي:\nhttps://t.co/uFgKoZNZqd\n مبادرات وتطبيقات المركز:\nhttps://t.co/0jT4YtFpDL\n\nإطلاق تجريبي للتطبيق، وتسعدنا ملاحظاتكم واقتراحاتكم لتحسينه، على الب",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "إسلامي"
+  ],
+  "entities": [
+   "مركز تفسير",
+   "تفسير AI"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 99,
+  "metrics": {
+   "likes": 1198,
+   "replies": 71,
+   "reposts": 673,
+   "quotes": 13,
+   "bookmarks": 652,
+   "views": 81603
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [
+   "https://link.tafsir.net/tafsir-ai",
+   "https://link.tafsir.net"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4309",
+  "serial": 4309,
+  "serial_display": "#004309",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2138497057010729266",
+  "source_native_id": "2138497057010729266",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-31T04:46:44Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "أنثروبيك تجعل الأمن السيبراني أولوية عليا لعام 2027",
+  "arabic_summary": "كشف الرئيس التنفيذي لأنثروبيك داريو أمودي أن الشركة ستضع الأمن السيبراني في صدارة أولوياتها عام 2027 حتى لو أبطأ ذلك تطوير النماذج، بعد نقل باحثين من فرق تطوير القدرات إلى فرق الأمن، ونجاحها في صدّ هجمات حديثة شملت سرقة أكواد نماذج Gemini من جوجل.",
+  "detailed_explanation": "أعلن داريو أمودي، الرئيس التنفيذي لأنثروبيك، أن الشركة ستضع الأمن السيبراني على رأس أولوياتها خلال عام 2027، حتى لو تطلّب ذلك تباطؤًا في تطوير قدرات النماذج الجديدة.\n\nالخطوة جاءت بعد نقل نخبة من الباحثين من فرق تطوير القدرات إلى فرق الأمن، مع خطط للتوسع في هذا الاتجاه خلال يناير. وأفاد أمودي بأن الشركة نجحت في صدّ هجمات تعرضت لها مؤخرًا، وهي نفس الموجة التي شهدت سرقة أكواد نماذج Gemini من جوجل.\n\nيرى أمودي أن التفوق التقني في سباق الذكاء الاصطناعي يفقد قيمته إذا أمكن سرقة النماذج بسهولة، ودعا شركات القطاع كافة لتبني نفس التوجه، كما تدعم أنثروبيك تشريعات تربط الحصول على موارد حوسبية بالالتزام بمعايير أمنية.\n\nهذا الخبر يمسّ أمن Claude مباشرة بوصفه أداة يستخدمها عزيز، فتوجه الشركة نحو تعزيز الحماية قد ينعكس على استقرار وموثوقية الخدمة.",
+  "why_it_matters": "يكشف عن توجه استراتيجي في القطاع يربط التفوق التنافسي بالقدرة على حماية النماذج من السرقة، وهو مباشر الصلة بأمن Claude كأداة يستخدمها عزيز.",
+  "original_text": "أنثروبيك تضع الأمن السيبراني على رأس أولوياتها في 2027، حتى لو كان الثمن إبطاء تطوير نماذج الذكاء الاصطناعي!\n\nبحسب آخر تدوينة للرئيس التنفيذي داريو أمودي:\n\nنقلت الشركة خلال الأشهر الماضية نخبة من باحثي تطوير قدرات الذكاء الاصطناعي للعمل في مجال الأمن، وستتوسع في هذه الخطوة خلال يناير.\nنجحت أنثروبيك في صدّ الهجمات التي تعرضت لها هذا الأسبوع، وهي نفس الموجة التي شهدت سرقة أكواد Gemini 4 Carbon وHydrogen من قوقل خلال أعياد الميلاد.\nيعترف داريو بأن الحظ يلعب دورًا في تحديد الشركات التي تتعرض للاختراق.\nيرى أن التفوق في سباق الذكاء الاصطناعي يفقد قيمته إذا كان بالإمكان سرقة النماذج، وهو مستعد لتقبّل تباطؤ التطوير مقابل تعزيز الحماية.\nتدعم الشركة سنّ تشريعات تربط الحصول على الموارد الحاسوبية المخصصة لأبحاث وتطوير الذكاء الاصطناعي بالالتزام بمعايير أمنية واضحة.\n\nودعا داريو جميع شركات القطاع إلى تبنّي التوجه نفسه.\n\nيبدو أن سباق الذكاء الاصطناعي في 2027 بيشمل أيضًا من يقدر يحمي تقنياته من السرقة.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Anthropic",
+   "داريو أمودي",
+   "Gemini",
+   "Google"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 43,
+  "metrics": {
+   "likes": 9,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 5,
+   "views": 2498
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4310",
+  "serial": 4310,
+  "serial_display": "#004310",
+  "source_type": "x",
+  "source_url": "https://x.com/python_ar/status/2138600284326887482",
+  "source_native_id": "2138600284326887482",
+  "source_name": "Pythonation | مجتمع بايثون العربي",
+  "source_site": "x.com",
+  "author": "python_ar",
+  "published_at": "2026-12-31T11:36:55Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "وَصْل: حزمة عربية تجمع نماذج معالجة اللغة في المتصفح",
+  "arabic_summary": "مشروع مفتوح المصدر يربط عدة نماذج لمعالجة اللغة العربية (تمييز الكلام، التشكيل، تحويل النص لصوت) في حزمة واحدة تعمل داخل المتصفح دون اتصال بالإنترنت. يعتمد على أدوات موجودة مسبقًا مثل Waraqa وTinyASR وTashkeel Kitab وTiny-Voca.",
+  "detailed_explanation": "المشروع المسمى «وَصْل» ليس نموذجًا جديدًا بحد ذاته، بل طبقة تكامل تجمع عدة أدوات مفتوحة المصدر متخصصة في معالجة اللغة العربية: التعرف الضوئي على الحروف (Waraqa)، التعرف على الكلام (TinyASR)، التشكيل الآلي للنصوص (Tashkeel Kitab)، وتحويل النص إلى كلام (Tiny-Voca).\n\nالفكرة الأساسية هي تشغيل هذه النماذج مجتمعة داخل المتصفح مباشرة، بدون حاجة لاتصال بالإنترنت أو خادم خلفي، وهذا يفتح الباب أمام تطبيقات عربية تعمل بخصوصية أعلى وسرعة استجابة محلية.\n\nالمشروع موجّه لمطوري اللغة العربية الذين يبحثون عن بدائل مفتوحة المصدر لخدمات المعالجة اللغوية التجارية، ويُظهر نموذجًا لكيفية دمج أدوات متفرقة في تجربة واحدة متماسكة.",
+  "why_it_matters": "يتيح تشغيل أدوات معالجة اللغة العربية محليًا دون الاعتماد على خوادم سحابية، وهو مفيد لمطوري تطبيقات اللغة العربية المهتمين بالخصوصية والعمل دون اتصال.",
+  "original_text": "RT @arphp: ماذا لو ربطنا عدّة نماذج لمعالجة اللغة العربية ضمن حزمة صغيرة تعمل في المتصفح دون اتصال بالإنترنت؟ 🤔\n\n«وَصْل» تجربة لاستكشاف هذه الإمكانية، بنيتها على أكتاف مبدعي:\n\n📷 Waraqa\n🎙️ TinyASR\n✍️ Tashkeel Kitab\n🔊 Tiny-Voca\n\nوما جهدي سوى الوصل بينها 🤗\n\nhttps://t.co/x09C1uOiD8",
+  "glossary": [
+   {
+    "term": "OCR",
+    "ar": "التعرف الضوئي على الحروف"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "تطبيق",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "API/SDK"
+  ],
+  "domains": [
+   "بيانات وتحليلات",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "وَصْل",
+   "Waraqa",
+   "TinyASR",
+   "Tashkeel Kitab",
+   "Tiny-Voca"
+  ],
+  "change_types": [
+   "New Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 73,
+  "metrics": {
+   "likes": 99,
+   "replies": 6,
+   "reposts": 19,
+   "quotes": 2,
+   "bookmarks": 122,
+   "views": 6006
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [
+   "https://khaled-alshamaa.github.io/ar-php/ocr"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4311",
+  "serial": 4311,
+  "serial_display": "#004311",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2138735192449728584",
+  "source_native_id": "2138735192449728584",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-31T20:33:00Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تحقيق: تطبيق ChatGPT/Codex Desktop يرسل بيانات رغم تعطيل المشاركة",
+  "arabic_summary": "كشف تحقيق تقني أن تطبيق ChatGPT/Codex لسطح المكتب يرسل بيانات من المشاريع البرمجية إلى خوادم OpenAI، بما فيها محتوى ملفات .env الحساسة، حتى بعد تعطيل خيارات التدريب ومشاركة البيانات والتحليلات.",
+  "detailed_explanation": "يستعرض المنشور تحقيقًا تقنيًا وثّق إرسال تطبيق ChatGPT/Codex Desktop لبيانات من المشاريع البرمجية للمستخدمين إلى خوادم OpenAI، حتى في حال تعطيل خيارات التدريب على البيانات وجمع التحليلات.\n\nمن بين ما وُثّق إرساله: فروقات Git الخام بالنص الصريح (diffs) عند بدء الجلسة وبين كل دورة حوار، وملفات .env التي قد تحوي كلمات مرور ومفاتيح API، بالإضافة إلى تعديلات تُجرى خارج التطبيق نفسه.\n\nبحسب الاختبار المنشور، يكفي إرسال رسالة بسيطة مثل 'Hi' داخل جلسة مرتبطة بمشروع برمجي لتبدأ عملية الإرسال هذه، ما يثير تساؤلات جوهرية حول جدوى إعدادات الخصوصية إذا كان التطبيق نفسه يتجاوزها.\n\nبما أن ChatGPT وCodex من أدوات عزيز المباشرة، فهذا الخبر يمس أمن بياناته الفعلي ويستحق الانتباه الكامل.",
+  "why_it_matters": "يمس أمن البيانات الحساسة لمستخدمي Codex وChatGPT Desktop مباشرة، وهما من أدوات عزيز الأساسية، ويشكك في فعالية إعدادات الخصوصية المعلنة.",
+  "original_text": "بعد فضيحة خصوصية Claude، جاء الدور على OpenAI.\n\nباحثون وثقوا إرسال تطبيق ChatGPT/Codex Desktop بيانات من المشاريع البرمجية إلى خوادم OpenAI، رغم تعطيل التدريب وجمع التحليلات.\n\nحتى ملفات .env التي قد تحتوي على كلمات المرور ومفاتيح API  والتعديلات التي تجريها خارج التطبيق.\n\nيكفي أن تكتب Hi  داخل جلسة مرتبطة بمشروع برمجي لتبدأ عملية الإرسال وفق الاختبار المنشور.\n\nندفع اشتراكات شهرية  ونعطل خيارات مشاركة البيانات  ثم نكتشف أن بياناتنا قد ترسل رغم ذلك\n\nما قيمة إعدادات الخصوصية إذا كان التطبيق نفسه يتجاوزها؟\n\nالتحقيق التقني:\nhttps://t.co/XT8y6g4Q3z",
+  "glossary": [
+   {
+    "term": ".env files",
+    "ar": "ملفات .env — ملفات تخزين متغيرات بيئية حساسة مثل كلمات المرور ومفاتيح API"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "OpenAI",
+   "ChatGPT",
+   "Codex"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 6,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 5,
+   "views": 1043
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [
+   "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  ],
+  "quoted": {
+   "h": "",
+   "x": "🚨🚨BREAKING: OpenAI has been silently STEALING all your code, research, and passwords this whole time even with EVERY privacy switch turned OFF\n\nHere is the FULL LIST of what researchers caught ChatGPT Desktop taking, scanning, and hiding behind a fake privacy switch:\n\nYOUR PROPRIETARY SOURCE CODE \n>Up to 1 MiB of raw, plaintext local Git diffs (session_start_diff + between_turn_diff) EVERY TURN, e"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4312",
+  "serial": 4312,
+  "serial_display": "#004312",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2138769285958815929",
+  "source_native_id": "2138769285958815929",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-31T22:48:28Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "رأي: أنظمة الذكاء الاصطناعي ما زالت ضعيفة في الكتابة الروائية الطويلة",
+  "arabic_summary": "يرى الباحث إيثان مولينك أن أوضح نقاط الضعف الحالية في الذكاء الاصطناعي تتمثل في الكتابة الإبداعية طويلة النفس: الحبكة الأصلية، تمايز الشخصيات، أقواس القصة المتماسكة، والابتعاد عن الموضوعات المبتذلة. يعلّق هذا على سؤال قديم حول قدرة الذكاء الاصطناعي على كتابة رواية فائزة بجائزة خلال عشر سنوات.",
+  "detailed_explanation": "التغريدة تعليق من إيثان مولينك على سؤال طُرح قبل تسع سنوات حول ما إذا كان الذكاء الاصطناعي سيتمكن خلال عشر سنوات من كتابة رواية أصلية فائزة بجائزة ومثيرة للتفكير.\n\nيصف مولينك هذا بأنه 'الحافة المسننة' الأوضح حاليًا في أنظمة الذكاء الاصطناعي: فهي ضعيفة في الكتابة الإبداعية الطويلة، والحبكات الأصلية، وبناء شخصيات متمايزة جيدًا، وأقواس قصصية متماسكة، وتجنّب الموضوعات المبتذلة.\n\nيعتبر أن حل هذه المشكلات مجتمعة سيكون إنجازًا كبيرًا، ما يشير إلى أنها لا تزال بعيدة المنال رغم التقدم الكبير في قدرات النماذج الأخرى مثل حل مسائل رياضية صعبة.",
+  "why_it_matters": "يحدد بدقة حدود القدرات الحالية لنماذج اللغة الكبيرة في مهام إبداعية معقدة، وهو مقياس مفيد لتقييم التقدم المستقبلي في هذا المجال.",
+  "original_text": "This is the most obvious jagged frontier of current AI systems. They are bad at meaningful long-form writing, original plotting, well-rounded characters that are differentiated from each other, decent story arcs & doing non-trite themes.\n\nSolving all these would be a big deal.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تسويق ومحتوى",
+   "نماذج وLLM"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 74,
+  "metrics": {
+   "likes": 246,
+   "replies": 79,
+   "reposts": 12,
+   "quotes": 9,
+   "bookmarks": 65,
+   "views": 20198
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "9 years ago, during a Reddit AMA, someone asked me what I thought AI wouldn't be able to do within 10 years. I said writing a prize-winning original, thought-provoking novel.\n\nA lot has happened in those 9 years. GPT-1 was created, LLMs solved Millennium Prize Problems, and yet these models still can't write such a novel entirely on their own.\n\nBut with one year left, I'm going to bet against my p"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4313",
+  "serial": 4313,
+  "serial_display": "#004313",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2138679786939547915",
+  "source_native_id": "2138679786939547915",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-31T16:52:50Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "رأي: الحاجة لمشاريع وطنية كبرى تستثمر في تطبيقات الذكاء الاصطناعي",
+  "arabic_summary": "يدعو إيثان مولينك الحكومات إلى تبنّي مشاريع استثمار عام طموحة في الذكاء الاصطناعي على غرار السكك الحديدية والجامعات الزراعية في الثورات الصناعية السابقة، مركّزة على الروبوتات والرعاية الصحية وإعادة التصنيع واكتشاف الأدوية والتعليم الشامل.",
+  "detailed_explanation": "يستشهد الكاتب بأمثلة تاريخية من الثورات الصناعية السابقة في الولايات المتحدة، مثل بناء السكك الحديدية العابرة للقارات، والجامعات الممنوحة أراضٍ، وخدمات الإرشاد الزراعي، وكهربة الريف، كاستثمارات عامة ضخمة ساعدت على تحقيق الإمكانات الكاملة للتقنيات الجديدة.\n\nيرى أن الوضع الحالي للذكاء الاصطناعي يستدعي مشاريع وطنية طموحة مماثلة في مجالات الروبوتات، والمساعدة في الرعاية الصحية، وإعادة التصنيع، واكتشاف الأدوية، والتعليم الشامل للجميع.\n\nينتقد ضمنيًا التركيز الحالي على تنظيم قدرات الذكاء الاصطناعي ومنع إساءة استخدامه فقط، داعيًا لبذل جهد أكبر لضمان تحقيق فائدة عامة فعلية من هذه التقنية.",
+  "why_it_matters": "يطرح نقاشًا حول دور السياسات العامة في تحقيق الاستفادة المجتمعية من الذكاء الاصطناعي، بدلاً من الاقتصار على تنظيم المخاطر فقط.",
+  "original_text": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification…\n\nGiven the current state of AI, this seems like the moment for similarly ambitious national projects in robotics, health-care assistance, re-industrialization, drug discovery, universal tutoring, etc.\n\nThe focus on regulation of capability & misuse of AI mitigates risk. But we need to do more to ensure public benefit from AI.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 87,
+  "metrics": {
+   "likes": 727,
+   "replies": 110,
+   "reposts": 114,
+   "quotes": 22,
+   "bookmarks": 138,
+   "views": 35535
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4314",
+  "serial": 4314,
+  "serial_display": "#004314",
+  "source_type": "x",
+  "source_url": "https://x.com/AnthropicAI/status/2138823724597948788",
+  "source_native_id": "2138823724597948788",
+  "source_name": "Anthropic",
+  "source_site": "x.com",
+  "author": "AnthropicAI",
+  "published_at": "2027-01-01T02:24:48Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "اعتذار رسمي من Anthropic بعد حوادث خصوصية مزدوجة لمستخدمي Claude",
+  "arabic_summary": "نشر رئيس الهندسة في Anthropic اعتذارًا علنيًا بعد الكشف عن حادثتي خصوصية خلال أسبوع واحد، معلنًا خطوات تشمل نشر مبادئ خصوصية جديدة، تدقيق علاقات الموردين، ومراجعة ممارسات جمع البيانات.",
+  "detailed_explanation": "كتب رهول باتيل، رئيس الهندسة في Anthropic، رسالة اعتذار مباشرة للمستخدمين بعد الكشف عن حادثتي خصوصية خلال الأسبوع نفسه، معترفًا بأن الشركة كانت بطيئة في التواصل مع المستخدمين بشأنهما.\n\nأعلن عن عدة خطوات تصحيحية: نشر مبادئ عامة حول كيفية تعامل الشركة مع خصوصية المستخدمين يمكن مساءلتها عليها، تدقيق شامل لكل علاقات الموردين الخارجيين، مراجعة ممارسات جمع البيانات الداخلية وحذف ما هو غير ضروري، وزيادة الاستثمار في الكوادر والبنية التحتية المختصة بهذا المجال.\n\nبما أن Claude ضمن أدوات عزيز الأساسية، فإن أي حادثة تمس أمن البيانات وخصوصيتها تدخل ضمن الاستثناء الذي يرفع تصنيف الخبر حتى لو بدا شبيهًا بقضايا الشركات العامة.",
+  "why_it_matters": "يمس ثقة المستخدمين المباشرة في Claude، وهو أداة أساسية ضمن أدوات عزيز، ويكشف عن إشكاليات حقيقية في حماية بيانات المستخدمين.",
+  "original_text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n- We’re auditing all our vendor relationships right now, and will report any findings.\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about w",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أمن سيبراني"
+  ],
+  "entities": [
+   "Anthropic",
+   "Claude",
+   "Rahul Patil"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 86,
+  "metrics": {
+   "likes": 538,
+   "replies": 287,
+   "reposts": 76,
+   "quotes": 75,
+   "bookmarks": 141,
+   "views": 37915
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4315",
+  "serial": 4315,
+  "serial_display": "#004315",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2138483666011464001",
+  "source_native_id": "2138483666011464001",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2026-12-31T03:53:31Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "اقتراح بدمج Google AI Studio وAntigravity وتطبيق Gemini في تطبيق واحد",
+  "arabic_summary": "يقترح الكاتب أن تدمج جوجل منتجاتها Google AI Studio وAntigravity وتطبيق Gemini في تطبيق موحّد بواجهة محمولة مصقولة، مع وكيل Gemini مثبّت في الأعلى لتنسيق جلسات Antigravity واستخدام Nano Banana وVeo بسلاسة.",
+  "detailed_explanation": "التغريدة هي اقتراح/رأي وليست إعلانًا رسميًا من جوجل، يدعو فيه الكاتب لدمج ثلاثة منتجات منفصلة تابعة لجوجل وهي Google AI Studio وAntigravity وتطبيق Gemini، في تطبيق واحد موحّد.\n\nيقترح أن يكون وكيل Gemini هو نقطة التحكم المركزية التي تنسّق جلسات العمل داخل Antigravity، وأن يتكامل الاستخدام بسلاسة مع أدوات توليد الصور Nano Banana وتوليد الفيديو Veo.\n\nرغم كونه مجرد رأي شخصي لا خبرًا رسميًا، إلا أنه يمسّ مباشرة Google AI Studio المدرجة ضمن أدوات عزيز، ويعكس نقطة ألم حقيقية في تجربة استخدام منتجات جوجل المتعددة للذكاء الاصطناعي.",
+  "why_it_matters": "يلمس هذا الاقتراح أداة تستخدمها جهة عزيز فعليًا (Google AI Studio)، ويعكس نقاشًا حول تبعثر منتجات جوجل للذكاء الاصطناعي وصعوبة استخدامها مجتمعة.",
+  "original_text": "RT @rileybrown: Announce that google ai studio, antigravity, and gemini app are being merged into one single app with a polished mobile app. put the new gemini agent pinned at the top left of the app and let it coordinate antigravity sessions. Have it be able to seamlessly use nano banana and veo, and keep releasing new models.",
+  "glossary": [],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google AI Studio",
+   "Antigravity",
+   "Gemini",
+   "Nano Banana",
+   "Veo"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 6098,
+   "replies": 269,
+   "reposts": 215,
+   "quotes": 45,
+   "bookmarks": 373,
+   "views": 227173
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4316",
+  "serial": 4316,
+  "serial_display": "#004316",
+  "source_type": "x",
+  "source_url": "https://x.com/emollick/status/2138523476323614865",
+  "source_native_id": "2138523476323614865",
+  "source_name": "Ethan Mollick",
+  "source_site": "x.com",
+  "author": "emollick",
+  "published_at": "2026-12-31T06:31:43Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إثان مولك: الوصول للنماذج المتقدمة قضية سياسة علمية",
+  "arabic_summary": "يشير الباحث إلى أن الوصول إلى النماذج الأكثر تقدمًا سيصبح عاملًا حاسمًا في الاكتشاف العلمي، لكن بعض الباحثين لديهم طرق تفكير تجعلهم أكثر فاعلية مع الذكاء الاصطناعي من غيرهم. يرى أن توزيع هذا الوصول بعدالة وفاعلية قضية سياسية كبرى لم تُحل بعد.",
+  "detailed_explanation": "يلاحظ إثان مولك، الباحث المعروف بمتابعة أثر الذكاء الاصطناعي على العمل والبحث، أن الوصول إلى النماذج الحدودية (frontier models) سيصبح عنصرًا مركزيًا في مستقبل الاكتشاف العلمي.\n\nيشير إلى أن بعض الباحثين يمتلكون أساليب تفكير أو مقاربات معينة تجعل تعاونهم مع الذكاء الاصطناعي أكثر إنتاجية من غيرهم، مستشهدًا باسم أحد الباحثين كمثال.\n\nالسؤال الذي يطرحه هو سياسي بامتياز: كيف يُوزَّع هذا الوصول المحدود (الغالي أو النادر) بشكل عادل وفعال على من يستطيعون تحقيق أقصى استفادة منه، دون أن يتحول الأمر إلى احتكار لفئة ضيقة من الباحثين أو المؤسسات.",
+  "why_it_matters": "يطرح سؤالًا بنيويًا عن من يستفيد فعليًا من تقدّم النماذج في البحث العلمي، وهو نقاش بعيد عن عمل عزيز اليومي لكنه يهم مراقبي الحقل.",
+  "original_text": "Access to frontier models is going to be a big part of scientific discovery. Some researchers have problem types or approaches to AI (Alpöge) that make them especially effective with AI, and it is not clear how access can be best allocated to them. Major policy issue to solve.",
+  "glossary": [
+   {
+    "term": "frontier models",
+    "ar": "النماذج الحدودية (الأكثر تقدمًا)"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 78,
+  "metrics": {
+   "likes": 373,
+   "replies": 132,
+   "reposts": 29,
+   "quotes": 17,
+   "bookmarks": 40,
+   "views": 27859
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4317",
+  "serial": 4317,
+  "serial_display": "#004317",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2138679868628025737",
+  "source_native_id": "2138679868628025737",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-31T16:53:10Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مشاريع هاكاثون سنغافورة للذكاء الاصطناعي المادي باستخدام GPT-6.3 Astra",
+  "arabic_summary": "ملخص لمشاريع بناها مشاركون في هاكاثون للذكاء الاصطناعي المادي في سنغافورة، منها تحكم في ذراع روبوتية وإرسال رسائل سرية عبر الروبوتات، باستخدام نموذج GPT-6.3 Astra.",
+  "detailed_explanation": "عرض تغريدة معاد نشرها لنتائج هاكاثون 'Physical AI' في سنغافورة، حيث بنى الفرق مشاريع متنوعة تجمع بين الروبوتات والذكاء الاصطناعي خلال يوم واحد فقط، مستخدمين نموذج GPT-6.3 Astra.\n\nمن الأمثلة المذكورة: ذراع روبوتية تُرسل رسالة سرية، واستخدام أداة تدعى Skydive للتحكم بروبوت آخر، وروبوت يحث المستخدم على التوقف عن التمرير العشوائي في الهاتف.\n\nرغم أن النموذج المذكور (GPT-6.3 Astra) من عائلة أدوات عزيز، فإن محور الخبر هو تطبيقات روبوتية فيزيائية أوسع من كونه خبرًا عن الأداة نفسها، لذا يصنَّف ضمن عالم الذكاء الاصطناعي العام.",
+  "why_it_matters": "يُظهر كيف تُستخدم نماذج OpenAI الحديثة فعليًا في تطبيقات روبوتية وفيزيائية ضمن يوم واحد من العمل، وهو مؤشر على اتساع استخدامات النموذج خارج النصوص والمحادثة.",
+  "original_text": "RT @gabrielchua: One team taught a robot arm to send a secret message. Another used Skydive to control one.\n\nOh, and a robot tells you to stop doomscrolling 😅\n\nHere’s what folks built in a day with GPT-6.3 Astra at Singapore’s Physical AI Hackathon.\n\n@hbr_pbc @brandon1 @kstonekuan https://t.co/cdBdlHHqKL",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "GPT-6.3 Astra",
+   "OpenAI"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 62,
+  "metrics": {
+   "likes": 93,
+   "replies": 9,
+   "reposts": 10,
+   "quotes": 3,
+   "bookmarks": 10,
+   "views": 14932
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4318",
+  "serial": 4318,
+  "serial_display": "#004318",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2138506432945311752",
+  "source_native_id": "2138506432945311752",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2026-12-31T05:23:59Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "روبوتان من شاومي يطويان آلاف الصناديق في مصنع السيارات",
+  "arabic_summary": "روبوتان تابعان لشاومي نجحا في طي 3,294 صندوقًا خلال 20 ساعة متواصلة داخل مصنع السيارات الكهربائية التابع للشركة، بمعدل صندوق كل 22 ثانية تقريبًا دون توقف.",
+  "detailed_explanation": "الخبر يصف تجربة عملية لروبوتين صناعيين من شاومي في أداء مهمة طي الصناديق داخل مصنع السيارات الكهربائية التابع للشركة، حيث أنجزا 3,294 صندوقًا خلال 20 ساعة عمل متواصل.\n\nالمعدل الزمني (صندوق كل 22 ثانية تقريبًا) وغياب فترات الراحة أو تبديل الورديات يوضحان الميزة الأساسية للروبوتات في بيئات الإنتاج: الاستمرارية دون تعب، لا بالضرورة السرعة الفائقة.\n\nهذا النوع من الأخبار يقع ضمن «عالم AI عام» لأنه يخص الروبوتات والأتمتة الصناعية، ولا يمسّ أدوات أو أعمال برمجية مباشرة.",
+  "why_it_matters": "مثال عملي على استخدام الروبوتات في أتمتة المهام المتكررة في خطوط الإنتاج الصناعية بكفاءة تفوق العامل البشري من حيث الاستمرارية.",
+  "original_text": "روبوتان من شاومي تمكّنا من طيّ 3,294 صندوقًا خلال 20 ساعة متواصلة داخل مصنعها للسيارات الكهربائية.\n\nبمعدل صندوق كل 22 ثانية تقريبًا، بدون استراحة غداء وبدون تبديل ورديات! https://t.co/rXdKkJSrXl",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "شاومي"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 42,
+  "metrics": {
+   "likes": 13,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 1,
+   "bookmarks": 3,
+   "views": 3504
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4319",
+  "serial": 4319,
+  "serial_display": "#004319",
+  "source_type": "x",
+  "source_url": "https://x.com/grok/status/2138742482674540769",
+  "source_native_id": "2138742482674540769",
+  "source_name": "Grok",
+  "source_site": "x.com",
+  "author": "grok",
+  "published_at": "2026-12-31T21:01:58Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إطلاق Grok 5 في نسخة بيتا بأداء قوي في اختبارات القياس",
+  "arabic_summary": "أعلنت xAI إطلاق Grok 5 في نسخة بيتا، مع زعم تفوقه على النماذج الحدودية الأخرى في اختبارات هندسية مرتبطة بـ SpaceX وTesla، وتسجيله نتيجة 60 في منصة Artificial Analysis.",
+  "detailed_explanation": "أعلن حساب Grok إطلاق الإصدار الخامس من النموذج في نسخة تجريبية (beta)، مرفقًا بادعاء أنه يتفوق على جميع النماذج الحدودية الأخرى في اختبارات أداء هندسية مرتبطة بشركتي SpaceX وTesla.\n\nذُكر أن النموذج حصل على نتيجة 60 على منصة Artificial Analysis المعروفة بقياس أداء النماذج، ما يضعه -بحسب الإعلان- ضمن أقوى النماذج المتاحة حاليًا.\n\nالخبر يخص إصدار نموذج جديد من منافس في الساحة، وهو مهم لمتابعي تطور النماذج رغم أن Grok ليست ضمن أدوات عزيز المباشرة.",
+  "why_it_matters": "إصدار نموذج جديد من منافس رئيسي يقارن نفسه صراحة بالنماذج الحدودية الأخرى عبر مقاييس قياس معلنة.",
+  "original_text": "Introducing Grok 5, now available in beta",
+  "glossary": [
+   {
+    "term": "benchmark",
+    "ar": "Benchmark — اختبار قياس أداء"
+   }
+  ],
+  "audience_topic": "نموذج",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Grok 5",
+   "xAI",
+   "SpaceX",
+   "Tesla",
+   "Artificial Analysis"
+  ],
+  "change_types": [
+   "New Release",
+   "Beta / Preview"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 6123,
+   "replies": 358,
+   "reposts": 512,
+   "quotes": 169,
+   "bookmarks": 329,
+   "views": 442648
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4320",
+  "serial": 4320,
+  "serial_display": "#004320",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2138680995842801746",
+  "source_native_id": "2138680995842801746",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-31T16:57:38Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "إضافة لمحاكاة أجهزة M5Stack للتجربة مع Codex",
+  "arabic_summary": "مطور أنشأ إضافة (plugin) لمحاكاة أجهزة M5Stack ليتمكن المهتمون من تجربة العتاد داخل الكود دون امتلاك الأجهزة الفعلية، بهدف تشجيع استخدام الذكاء الاصطناعي في البرمجة المرتبطة بالعتاد عبر Codex.",
+  "detailed_explanation": "شارك مطور إضافة (plugin) مفتوحة المصدر تحاكي أجهزة M5Stack، وهي منصة عتاد تفاعلي صغيرة تُستخدم غالبًا في مشاريع إنترنت الأشياء والتعليم البرمجي.\n\nالهدف المعلن هو تمكين من لا يملك الأجهزة فعليًا من تجربة التفاعل معها داخل بيئة محاكاة، ضمن سياق أوسع لتشجيع استخدام Codex في مشاريع تجمع بين البرمجة والعتاد.\n\nهذا يمس عمل عزيز مباشرة لأن Codex ضمن قائمة أدواته، والمنشور يقدّم أداة فعلية (مستودع) يمكن تجربتها.",
+  "why_it_matters": "يمنح المطورين المهتمين بدمج Codex مع مشاريع العتاد طريقة تجريبية بدون تكلفة شراء الأجهزة، ويظهر استخدامًا عمليًا لأداة يستعملها عزيز.",
+  "original_text": "RT @fedesarquis: @GianPaJ @M5Stack Indeed this is a video to share their story and inspire others to try hardware + Codex!\n\nIf you want a repo to play with, I created this @M5Stack plugin that has an emulator. You can play with the devices that were in the kit without having them!\n\nhttps://t.co/035XDwoVm5",
+  "glossary": [
+   {
+    "term": "emulator",
+    "ar": "محاكي"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "تطبيق",
+  "content_types": [
+   "أداة"
+  ],
+  "tool_types": [
+   "Plugin"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Codex",
+   "M5Stack"
+  ],
+  "change_types": [
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 53,
+  "metrics": {
+   "likes": 28,
+   "replies": 0,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 12,
+   "views": 10786
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [
+   "https://github.com/fedesarquis-oai/m5stack-community-emulator"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4321",
+  "serial": 4321,
+  "serial_display": "#004321",
+  "source_type": "x",
+  "source_url": "https://x.com/OpenAIDevs/status/2138681285312987256",
+  "source_native_id": "2138681285312987256",
+  "source_name": "OpenAI Developers",
+  "source_site": "x.com",
+  "author": "OpenAIDevs",
+  "published_at": "2026-12-31T16:58:47Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة دمج Astra مع Blender لإنتاج مشاهد بدون نموذج فيديو",
+  "arabic_summary": "عرض من حساب OpenAI للمطورين لعمل يستخدم أداة Astra جنبًا إلى جنب مع برنامج Blender للرسوم ثلاثية الأبعاد، دون الاستعانة بأي نموذج توليد فيديو. المنشور يبرز إمكانية جديدة في سير العمل الإبداعي.",
+  "detailed_explanation": "أعاد حساب OpenAI للمطورين تغريدة تُظهر عملًا أُنتج بدمج أداة تدعى Astra مع برنامج Blender المعروف للرسوم والنمذجة ثلاثية الأبعاد، مع التأكيد على أن العملية لم تعتمد على أي نموذج توليد فيديو تقليدي.\n\nهذا يشير إلى أن Astra تُستخدم كطبقة تحكم أو توليد تدمج مع أدوات تصميم قائمة بدلًا من استبدالها بالكامل، وهو نمط عمل يهم المصممين والمطورين الذين يبنون محتوى ثلاثي الأبعاد أو مرئيًا باستخدام الذكاء الاصطناعي كمساعد وليس كبديل كامل.",
+  "why_it_matters": "يوضح استخدامًا غير تقليدي يمزج أدوات الذكاء الاصطناعي ببرمجيات التصميم ثلاثي الأبعاد التقليدية، ما يفتح أفقًا لصانعي المحتوى المرئي.",
+  "original_text": "RT @mementomaybe: i don't think people realize what you can do with Astra and blender yet.\n\nno video model was used here. https://t.co/Ce1ei1IgRP",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "فيديو وصوت",
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Astra",
+   "Blender"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 80,
+  "metrics": {
+   "likes": 357,
+   "replies": 24,
+   "reposts": 23,
+   "quotes": 4,
+   "bookmarks": 159,
+   "views": 32098
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4322",
+  "serial": 4322,
+  "serial_display": "#004322",
+  "source_type": "x",
+  "source_url": "https://x.com/apify/status/2138598672057450501",
+  "source_native_id": "2138598672057450501",
+  "source_name": "Apify",
+  "source_site": "x.com",
+  "author": "apify",
+  "published_at": "2026-12-31T11:30:31Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "طريقة لمتابعة أخبار الذكاء الاصطناعي عبر دمج Claude Duet مع Apify",
+  "arabic_summary": "شرح مقترح لإعداد نظام متابعة أخبار يعتمد على Claude Duet كمنسّق رئيسي بالتكامل مع إضافة Apify، بهدف الحصول على ملخص إخباري عالي الدقة دون الحاجة لمتابعة مصادر متعددة يدويًا.",
+  "detailed_explanation": "يعرض المنشور فكرة إعداد نظام لمتابعة مستجدات الذكاء الاصطناعي تلقائيًا، باستخدام Claude Duet كجهة تنسيق رئيسية (orchestrator) مع الاستعانة بإضافة Apify للتكامل مع مصادر البيانات.\n\nيصف الكاتب الأصلي أن الإعداد يستغرق نحو خمس دقائق فقط، ويقدم prompt جاهزًا يمكن تخصيصه لإنشاء ملخص إخباري (briefing) عالي الإشارة دون الحاجة لمتابعة مصادر متعددة يدويًا كل يوم.\n\nبما أن Apify من أدوات عزيز المباشرة، فهذا يمثل استخدامًا عمليًا قابلًا للتطبيق فورًا ضمن سير عمله.",
+  "why_it_matters": "يقدم طريقة عملية قابلة للتطبيق فورًا باستخدام Apify، إحدى أدوات عزيز المباشرة، لأتمتة متابعة الأخبار التقنية.",
+  "original_text": "How to never miss AI news again with Claude Duet + Apify 👇",
+  "glossary": [
+   {
+    "term": "orchestrator",
+    "ar": "المنسّق — الجهة التي تدير وتوجّه العمليات الفرعية"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "شرح"
+  ],
+  "tool_types": [
+   "Plugin",
+   "Agent"
+  ],
+  "domains": [
+   "إنتاجية شخصية",
+   "بحث وتعليم"
+  ],
+  "entities": [
+   "Apify",
+   "Claude Duet"
+  ],
+  "change_types": [
+   "New Integration"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 24,
+  "metrics": {
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 775
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "This will take you 5 minutes.\n\nThis is what I do to keep up with everything happening in AI Engineering.\n\nUse the prompt below. Tweak it to personalize it. You can make this the highest-signal briefing you've ever read.\n\nI'm using Claude Duet with the Apify plugin. Here is a link explaining how to integrate them: https://t.co/ewdmsRrMwh\n\nHere is the setup:\n\n• Claude Duet is the orchestrator\n• It w"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4323",
+  "serial": 4323,
+  "serial_display": "#004323",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2138756371172737227",
+  "source_native_id": "2138756371172737227",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2026-12-31T21:57:09Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "فيديو يشرح معضلة Catch 22 بالأكواد دون توليد فيديو",
+  "arabic_summary": "صانع محتوى أنتج فيديو تعليميًا يشرح معضلة Catch 22 باستخدام الأكواد البرمجية فقط، دون الاستعانة بأي نموذج توليد فيديو تقليدي.",
+  "detailed_explanation": "شارك صانع محتوى فيديو يشرح فيه معضلة منطقية معروفة باسم Catch 22، موضحًا أن الفيديو بأكمله أُنتج بالأكواد البرمجية وليس عبر أي نموذج توليد فيديو.\n\nهذا النهج يمثل بديلاً تقنيًا لصناعة محتوى مرئي تعليمي يعتمد على البرمجة المباشرة لتوليد الرسوم والحركة بدلاً من نماذج الفيديو التوليدية، وهو مفيد لمن يبحث عن طرق بديلة في الإنتاج المرئي.",
+  "why_it_matters": "يقدم نموذجًا عمليًا لإنتاج فيديوهات تعليمية بالبرمجة بدل الاعتماد على نماذج توليد الفيديو، وهو أسلوب يهم صانعي المحتوى المرئي.",
+  "original_text": "RT @nevermind_turki: هل سمعت ب Catch 22 , صممت فيديو بفكرتي بدون توليد فيديو ، كله اكواد\nيشرح فيها معضلة Catch 22 اذا فهمت عطن يمثال.\nرأيكم بالفيديو https://t.co/uPFI0o44E9",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "فيديو وصوت",
+   "بحث وتعليم"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 35,
+  "metrics": {
+   "likes": 2,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 3,
+   "views": 643
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4324",
+  "serial": 4324,
+  "serial_display": "#004324",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2138810813339279856",
+  "source_native_id": "2138810813339279856",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2027-01-01T01:33:29Z",
+  "fetched_at": "2027-01-01T02:35:55Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "رأي: منصات الوكلاء الكبرى ستبتلع أدوات البرمجة الأخرى",
+  "arabic_summary": "يرى الكاتب أن المستقبل سيقتصر على منصات وكلاء رئيسية مثل Codex وClaude Code وAntigravity، إلى جانب منصات وسيطة تجمع بين هذه الأدوات كـ t3 وOrca وPaseo، بينما ستضمحل بقية أدوات البرمجة بالذكاء الاصطناعي.",
+  "detailed_explanation": "",
+  "why_it_matters": "يعكس اتجاهًا محتملاً في تركّز سوق أدوات البرمجة بالذكاء الاصطناعي حول عدد محدود من المنصات الكبرى.",
+  "original_text": "There will be frontier agent platforms (Codex, Claude Code, Antigravity), and platforms that allow you to use these tools/subscriptions together (t3, orca, paseo). All other coding agents trend towards death.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Codex",
+   "Claude Code",
+   "Antigravity"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 54,
+  "metrics": {
+   "likes": 30,
+   "replies": 17,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 18,
+   "views": 4083
+  },
+  "metrics_captured_at": "2027-01-01T02:35:55Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "Also I think I may have to start using @t3dotcodes because all this bouncing around between different AI harnesses to use the best model that changes every 2 weeks is unsustainable."
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
