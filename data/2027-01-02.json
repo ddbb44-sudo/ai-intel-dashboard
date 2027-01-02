@@ -1,0 +1,1265 @@
+[
+ {
+  "id": "c4325",
+  "serial": 4325,
+  "serial_display": "#004325",
+  "source_type": "x",
+  "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+  "source_native_id": "2138921198729719829",
+  "source_name": "Matt Pocock",
+  "source_site": "x.com",
+  "author": "mattpocockuk",
+  "published_at": "2027-01-01T08:52:07Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجارب متنوعة في هندسة الوكلاء ومراجعة القرارات بدل الكود",
+  "arabic_summary": "يسرد الكاتب سبعة أمور جرّبها خلال إجازته، منها استخدام التحقق الصياغي الرسمي (formal verification) مع اختبار خصائص الطبقات، وبناء لوحة تعاون للوكلاء المحليين والبعيدين تُدعى cookout استُخدمت في كل جلسات عمله منذ نوفمبر، وتجربة استبدال مراجعة الكود التقليدية بمراجعة القرارات بدلًا من الكود، إضافة إلى تجربة نافذة إعادة ضغط سياق طويلة (300K) مع نموذج Opus 5.6.",
+  "detailed_explanation": "أبرز ما في المنشور هو بناء أداة تعاون (cookout) للوكلاء—محليين أو بعيدين—استُخدمت في كل جلسة عمل للكاتب منذ أواخر نوفمبر، وهو مؤشر على نضج ممارسة تفويض العمل اليومي لوكلاء الذكاء الاصطناعي بدل التفاعل اليدوي المستمر.\n\nكما يذكر تجربة استبدال مراجعة الكود الحاجبة (blocking code review) بمراجعة قرارات، بحيث تصبح وحدة المراجعة هي القرار لا السطر البرمجي، وهي فكرة تتماشى مع الانتقال نحو الاعتماد على الوكلاء في التنفيذ مع إبقاء الإشراف البشري على مستوى القرار الاستراتيجي.\n\nأيضًا، أجرى تجربة طويلة لإيجاد نافذة إعادة ضغط سياق (autocompaction window) مناسبة، ووجد أن 300 ألف توكن تعمل جيدًا مع نموذج Opus 5.6، وهي تفصيلة تقنية مهمة لمن يدير جلسات عمل طويلة مع وكلاء الذكاء الاصطناعي.\n\nوأشار إلى منهجية تسميها VECTOR لتفويض الأعمال غير البرمجية للذكاء الاصطناعي، وتجربة أتمتة متابعة الأخبار بتشغيل وكيل يوميًا يجمع له قائمة محادثات تقنية بدل تصفح منصات التواصل يدويًا.",
+  "why_it_matters": "يقدّم أفكارًا عملية متقدمة في بناء أنظمة الوكلاء وإدارة سير العمل معها، من أدوات التعاون إلى منهجيات المراجعة الجديدة.",
+  "original_text": "7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://t.co/6Hu2zRYUnS, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://t.co/2Hnsr0yqqE It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://t.co/iwBZlZn2Px)\n\n7. I made big plans for this year. 2",
+  "glossary": [
+   {
+    "term": "formal verification",
+    "ar": "التحقق الصياغي الرسمي"
+   },
+   {
+    "term": "autocompaction window",
+    "ar": "نافذة إعادة الضغط التلقائي للسياق"
+   },
+   {
+    "term": "context window",
+    "ar": "نافذة السياق"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Opus 5.6"
+  ],
+  "change_types": [],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 4099,
+   "replies": 211,
+   "reposts": 209,
+   "quotes": 48,
+   "bookmarks": 6532,
+   "views": 346358
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [
+   "https://github.com/mattpocock/cookout",
+   "https://github.com/mattpocock/skills/pull/1622",
+   "https://www.youtube.com/watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4326",
+  "serial": 4326,
+  "serial_display": "#004326",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2138840469366816848",
+  "source_native_id": "2138840469366816848",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2027-01-01T03:31:20Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "اختراق Google يطال أكواد نموذجي Gemini 4 Hydrogen وCarbon",
+  "arabic_summary": "تعرضت Google لاختراق في 24-25 ديسمبر 2026 عبر استغلال بيانات اعتماد أحد الموظفين، وصل المخترق عبره إلى بيئة سحابية لاختبار النماذج ونسخ أكواد نموذجي Gemini 4 Hydrogen وCarbon. لم توضح Google ما إذا شمل الاختراق أوزان النماذج أيضًا أم الأكواد فقط.",
+  "detailed_explanation": "المخترق استغل ثغرة مرتبطة ببيانات اعتماد موظف للوصول إلى بيئة سحابية مخصصة لاختبار نماذج الذكاء الاصطناعي، ونسخ أكواد نموذجي Gemini 4 Hydrogen وGemini 4 Carbon، وهما من أقوى نماذج Google في البرمجة والاستدلال العلمي والأمن السيبراني بحسب المنشور.\n\nالنقطة الحرجة التي لم توضحها Google هي ما إذا كانت السرقة شملت أوزان النماذج (Model Weights) وليس فقط الكود البرمجي. فالأوزان تمثل القدرات الفعلية المكتسبة من التدريب، وسرقتها أخطر بكثير من سرقة الكود لأنها قد تتيح تشغيل نسخة من النموذج خارج سيطرة الشركة، أو بيعها، أو التلاعب بقيود الأمان فيها.\n\nGoogle أكدت أنها أوقفت وصول المخترق ولم تجد دليلًا على تسريب بيانات المستخدمين أو بيانات التدريب أو الوصول لنماذج الجيل القادم غير المعلن عنها، لكن هوية المخترق لا تزال مجهولة والتحقيق مستمر.",
+  "why_it_matters": "إن شمل الاختراق أوزان النماذج فقد يسمح بتشغيل نسخ من Gemini خارج خوادم Google أو تسريبها أو تعديل قيود الأمان فيها، وهو ما يجعل الحادثة ذات أثر أمني كبير محتمل.",
+  "original_text": "اختراق Google\n\nفي 24 و25 ديسمبر 2026\nتعرضت google لاختراق باستغلال ثغرة مرتبطة ببيانات اعتماد أحد الموظفين ومنها وصل المخترق لبيئة سحابية مخصصة لاختبار نماذج الذكاء الاصطناعي.\n\nالمخترق نسخ أكواد نموذجين:\n\nGemini 4 Hydrogen\nGemini 4 Carbon وهذا يعتبر من أقوى نماذج google في البرمجة والاستدلال العلمي والأمن السيبراني.\n\nلكن google ما وضحت… \nهل السرقة شملت أوزان النماذج (Model Weights) أو الأكواد البرمجية بس\n\nوللي ما يعرف الفرق…\nأوزان النموذج هي عبارة عن مجموعة ضخمة من القيم الرقمية اللي تتشكل أثناء عملية التدريب، وهي اللي تحمل القدرات المكتسبة للنموذج بعد استثمار وقت طويل وموارد حاسوبية وتكاليف ضخمة.\n\nببساطه…\nتخيل أنك حصلت على تصميم الدماغ\nلكنك ما حصلت على المعرفة اللي اكتسبها الدماغ. هذا تقريبا الفرق بين الحصول على الكود والحصول على الأوزان\n\nلو المخترق حصل على الأوزان الكاملة وملفات تشغيلها، فالموضوع ممكن يكون أخطر بكثير مما نتخيل، لأنه قد يسمح بـ:\n\n- تشغيل نسخة من Gemini خارج خوادم google\n- الاستفادة من قدرات النموذج بدون تحمل تكاليف تدريبه من الصفر.\n- تسريب الأوزان على الإنترنت أو بيعها لجهات أخرى\n- تعديل النموذج وإضعاف بعض قيود الأمان\n\nGoogle تقول…\n\nأوقفت وصول المخترق، وما حصلت دليل على تسريب بيانات المستخدمين أو بيانات التدريب أو الوصول إلى نماذج الجيل القادم الا ما معلن عنها\n\nلح",
+  "glossary": [
+   {
+    "term": "Model Weights",
+    "ar": "أوزان النموذج"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "أمن سيبراني",
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "change_types": [
+   "Security"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 39,
+  "metrics": {
+   "likes": 18,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 2880
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4327",
+  "serial": 4327,
+  "serial_display": "#004327",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2138980788305604852",
+  "source_native_id": "2138980788305604852",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2027-01-01T12:48:54Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "فجوة بين استخدام الذكاء الاصطناعي وتطبيقه في المنشآت الصغيرة",
+  "arabic_summary": "استبيان من Goldman Sachs على 1,256 منشأة صغيرة أظهر أن 76% يستخدمون الذكاء الاصطناعي لكن 14% فقط أدخلوه فعليًا في عملهم اليومي. كما ذُكرت تجربة أعطيت فيها للذكاء الاصطناعي 1,000 دولار لبدء مشروع مستقل تكررت 15 مرة، وخسرت كل المحاولات لأن النموذج لم يكسب ثقة عملاء رغم بنائه موقعًا وكتابته إعلانات.",
+  "detailed_explanation": "الاستبيان يكشف فجوة شائعة: أغلب أصحاب المنشآت الصغيرة يجرّبون أدوات الذكاء الاصطناعي لكن قلة قليلة منهم تدمجها فعلًا في سير عملها اليومي، وهذا يفسّر الفرق الكبير بين نسبتي 76% و14%.\n\nالتجربة الثانية أكثر دلالة: حين تُرك الذكاء الاصطناعي ليبني مشروعًا تجاريًا كاملًا بنفسه (موقع، إعلانات، تسويق) بميزانية محدودة، فشلت كل المحاولات الخمس عشرة لأن العنصر الحاسم لم يكن الإنتاج بل الثقة — وهي شيء لا يبنيه النموذج وحده.\n\nصاحب المنشور يخلص إلى أن الفرصة الحقيقية ليست في بناء منتجات ذكاء اصطناعي عامة، بل في حل مشكلات يومية متكررة داخل مجال يعرفه الشخص جيدًا، مع الاستفادة من الثقة القائمة على علاقة وتوصية في السوق المحلي.",
+  "why_it_matters": "يوضح الفرق بين امتلاك أداة الذكاء الاصطناعي ومعرفة كيفية توظيفها فعليًا في حل مشكلات عمل محددة ومتكررة.",
+  "original_text": "RT @SamiBizConsult: أهم ما في هذا المقال رقمان من استبيان Goldman Sachs شمل 1,256 منشأة صغيرة:\n\n76% يستخدمون الذكاء الاصطناعي\n14% فقط أدخلوه في شغلهم اليومي \nالفرق بين الرقمين هو الفرصة. صاحب المنشأة عنده الأداة  لكنه ما يعرف وين يستخدمها.\n\nوفي تجربة ثانية أعطوا الذكاء الاصطناعي 1,000 دولار ليبدأ مشروع لوحده، وكرروها 15 مرة وخسرت كل المشاريع. بنى الموقع وكتب الإعلانات، وما لقى عميل يثق فيه.\n\nرأيي أن الفرصة عندنا لمن اشتغل في مجال معين ويعرف مشاكله اليومية ويحل فيه مشكلة مملة تتكرر مثل الرد على تقييمات العملاء أو كتابة عروض الأسعار. والثقة في السوق السعودي تجي من العلاقة والتوصية قبل الإعلان.",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "Goldman Sachs"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 41,
+  "metrics": {
+   "likes": 7,
+   "replies": 2,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 4,
+   "views": 1606
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4328",
+  "serial": 4328,
+  "serial_display": "#004328",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2139034329032356136",
+  "source_native_id": "2139034329032356136",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2027-01-01T16:21:40Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تحديث v2 لملفات Skills مع تقليص عددها وتبسيط بنيتها",
+  "arabic_summary": "قلّص الكاتب مجموعة ملفات Skills الخاصة به من 23 إلى 17، بدمج ستة منها في مهارة واحدة اسمها improve-animation. يرى أن المهارات التفصيلية (implementation details) أقل عائدًا مع تحسّن النماذج، وينوي التركيز مستقبلًا على مهارات عالية المستوى مثل ui-research.",
+  "detailed_explanation": "يشرح الكاتب أن عملية تنقيح ملفات Skills ليست مجرد إضافة، بل تتطلب مراجعة دورية ودمج وحذف مع تطور قدرات النماذج الأساسية. فالمهارات التي تصف تفاصيل تنفيذ دقيقة (implementation detail skills) تفقد قيمتها بسرعة لأن النموذج نفسه يصبح قادرًا على التعامل معها دون الحاجة لتوجيه صريح.\n\nفي المقابل، يرى أن المهارات عالية المستوى مثل البحث في واجهات المستخدم (ui-research) تحافظ على قيمتها لفترة أطول، لأنها تتعلق بمنهجية التفكير لا بتفاصيل تنفيذية قابلة للتقادم. هذا يرسم مسارًا واضحًا لمن يبني Skills: التركيز على المنطق والمنهج بدل التفاصيل الدقيقة التي ستصبح تلقائية مستقبلًا.",
+  "why_it_matters": "يقدّم درسًا عمليًا في كيفية صيانة وتطوير ملفات Skills مع تطور النماذج، وهو سؤال محوري لكل من يبني مكتبات Skills.",
+  "original_text": "Made a v2 version of my skills.\n\nTrimmed them down from 23 to 17. 6 skills collapsed into improve-animation, which should probably be your go-to next to emil-design-eng.\n\nI still say \"use emil's skills\" in my prompts for better results, especially motion, but making more of these implementation detail type skills does not yield the greatest ROI since models will get better and better.\n\nI don't think skills are going anywhere tbh, you just need to adapt them as the models improve.\n\nIn 2027, I plan to focus on more high-level skills like ui-research, and other ways outside of skills to make building great things easier.\n\nYou can see more of my thinking on this here:\nhttps://t.co/byVieb6MEP",
+  "glossary": [
+   {
+    "term": "ROI",
+    "ar": "العائد على الاستثمار"
+   }
+  ],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "Skill"
+  ],
+  "domains": [
+   "تصميم وواجهات",
+   "برمجة وهندسة"
+  ],
+  "entities": [],
+  "change_types": [
+   "Update"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 99,
+  "metrics": {
+   "likes": 1515,
+   "replies": 40,
+   "reposts": 44,
+   "quotes": 2,
+   "bookmarks": 1376,
+   "views": 44738
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [
+   "https://aiforui.dev/skills/changelog"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4329",
+  "serial": 4329,
+  "serial_display": "#004329",
+  "source_type": "x",
+  "source_url": "https://x.com/0xMovez/status/2139092005615517998",
+  "source_native_id": "2139092005615517998",
+  "source_name": "Movez",
+  "source_site": "x.com",
+  "author": "0xMovez",
+  "published_at": "2027-01-01T20:10:51Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مهندسو SpaceXAI يشاركون أساليب بناء عوالم ثلاثية الأبعاد بـGrok 5",
+  "arabic_summary": "منشور يروّج لمشاركة فريق SpaceXAI طرق عملهم مع Grok 5، تشمل بناء عوالم ثلاثية الأبعاد واقعية من كود خالص، وتشغيل أكثر من 30 ألف Agent في جلسة واحدة، وإعداد «مصانع وكلاء» تعمل دون إشراف مستمر.",
+  "detailed_explanation": "المنشور تسويقي في لهجته لكنه يشير إلى ممارسات تقنية محددة ذات صلة ببنية الوكلاء: تشغيل أعداد ضخمة من الوكلاء (30,000+) داخل جلسة واحدة، وهي نسبة تستدعي نقاشًا حول كيفية إدارة مثل هذا الحجم من التزامن.\n\nكما يُذكر مفهوم «agent factories» أو مصانع الوكلاء القادرة على الشحن (ship) دون مراقبة بشرية مباشرة، وهو امتداد لفكرة الوكلاء المستمرين والمستقلين التي تظهر في أكثر من منشور بنفس الفترة.\n\nرغم أن المصدر ترويجي ولا يقدّم تفاصيل تقنية دقيقة عن كيفية تحقيق هذه الأرقام، إلا أن الإشارة لحجم التشغيل (30k agents) وفكرة المصانع الآلية تستحق الرصد كاتجاه في هندسة الوكلاء.",
+  "why_it_matters": "يلمّح إلى تقنيات تشغيل وكلاء على نطاق واسع (30 ألف Agent بجلسة واحدة) وأتمتة كاملة لسير العمل البرمجي، وهي ممارسات متقدمة في هندسة الوكلاء.",
+  "original_text": "I'm begging you, test these Grok 5 prompts from SpaceXAI team's own workflows today if you want a dangerous advantage over 99% of AI users in 2027\n\nthis is pure f*cking gold\n\nSpaceXAI engineers shared how they build photoreal 3D worlds from pure code, run 30k+ agents in one session, set up agent factories that ship without a babysitter ↓",
+  "glossary": [
+   {
+    "term": "agent factories",
+    "ar": "مصانع الوكلاء"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "SpaceXAI",
+   "Grok 5"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 73,
+  "metrics": {
+   "likes": 155,
+   "replies": 16,
+   "reposts": 12,
+   "quotes": 0,
+   "bookmarks": 112,
+   "views": 6418
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "GPT-6.3 Astra is the most powerful model for building autonomous Software Factories, and 99% of people still babysit every prompt\n\nAGENTS.md + a ticket queue + Persistent mode = PRs while you sleep\n\nin this prompt course, i show you how in 8 steps: https://t.co/dCMbZDw4rP"
+  },
+  "cluster_id": "grok5-spacex-prompts",
+  "also_reported": [
+   {
+    "author": "0xMovez",
+    "url": "https://x.com/0xMovez/status/2139116816597442999"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4330",
+  "serial": 4330,
+  "serial_display": "#004330",
+  "source_type": "x",
+  "source_url": "https://x.com/SamiBizConsult/status/2138955698578858415",
+  "source_native_id": "2138955698578858415",
+  "source_name": "سامي المحيميد | مستشار تطوير أعمال",
+  "source_site": "x.com",
+  "author": "SamiBizConsult",
+  "published_at": "2027-01-01T11:09:13Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تحليل بيانات يكشف أن 10 منشورات جلبت 40% من المشاهدات",
+  "arabic_summary": "كاتب حلّل 956 منشورًا وردًا على مدى 90 يومًا بإجمالي 3.6 مليون مشاهدة، ووجد أن 10 منشورات فقط جلبت قرابة 40% من تلك المشاهدات. قارن النتائج بالكود المنشور لخوارزمية منصة X، وخرج بخلاصات حول أثر تكرار النشر والفرق بين الحفظ والمتابعة.",
+  "detailed_explanation": "المنشور يستند إلى تحليل كمّي حقيقي: 956 منشورًا على مدى 3 أشهر، بمقارنة مباشرة مع الكود المصدري المنشور لخوارزمية X، وليس مجرد ملاحظات تجريبية.\n\nالنتيجة الأبرز أن تركّز المشاهدات في عدد قليل جدًا من المنشورات (10 من أصل 956) يتوافق مع نمط معروف في توزيع الانتشار على منصات التواصل، لكنه هنا مدعوم برقم محدد وسياق الخوارزمية الفعلي.\n\nالكاتب يشير أيضًا إلى أن الحفظ (bookmark) لا يعني بالضرورة كسب متابع جديد، وهو تمييز مهم لصانعي المحتوى الذين يقيسون نجاحهم بمقاييس قد لا تعكس النمو الفعلي.",
+  "why_it_matters": "يقدّم بيانات فعلية مقارَنة بكود الخوارزمية المفتوح، وهو نادر ومفيد لمن يريد فهم آليات انتشار المحتوى على المنصة بدل التخمين.",
+  "original_text": "10 منشورات فقط جلبت قرابة 40% من مشاهداتي.\n\nحللت 956 منشورا وردا خلال 90 يوما، بمجموع 3.6 مليون مشاهدة، وقارنت ما وجدته بالكود المنشور لخوارزمية إكس.\n\nفي 5 صفحات: أثر تكرار النشر، ولماذا لا يعني الحفظ متابعة، وتجربة تطبقها على حسابك. https://t.co/INIMoJne08",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "محتوى وكتابة",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "تسويق ومحتوى",
+   "بيانات وتحليلات"
+  ],
+  "entities": [
+   "X"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 46,
+  "metrics": {
+   "likes": 7,
+   "replies": 0,
+   "reposts": 5,
+   "quotes": 0,
+   "bookmarks": 6,
+   "views": 816
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "x-algo-analysis",
+  "also_reported": [
+   {
+    "author": "SamiBizConsult",
+    "url": "https://x.com/SamiBizConsult/status/2139124196298957099"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4331",
+  "serial": 4331,
+  "serial_display": "#004331",
+  "source_type": "x",
+  "source_url": "https://x.com/venturetwins/status/2139134576312320028",
+  "source_native_id": "2139134576312320028",
+  "source_name": "Justine Moore",
+  "source_site": "x.com",
+  "author": "venturetwins",
+  "published_at": "2027-01-01T23:00:00Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "رأي: الحاجة لدور «مرشد النماذج» لتحويل المخرجات الفيروسية إلى سير عمل",
+  "arabic_summary": "صاحب المنشور يرى أن أحد الأدوار الأكثر طلبًا في مختبرات الذكاء الاصطناعي الرائدة هذا العام سيكون «مرشد النموذج» (model sherpa)، الذي يحوّل المخرجات المذهلة التي تُرى على X إلى سير عمل (workflows) يمكن لعموم المستخدمين الوصول إليها بسهولة.",
+  "detailed_explanation": "الفكرة المطروحة هي أن إطلاق نموذج جديد لا يعني تلقائيًا أن المستخدمين يعرفون كيف يستخرجون منه أفضل النتائج؛ فجوة كبيرة تفصل بين العرض التوضيحي الفيروسي على X والاستخدام اليومي الفعّال.\n\nالكاتب يقترح أن المختبرات تحتاج أشخاصًا متخصصين في «تحويل» هذه القدرات إلى منتجات أو أدلة استخدام واضحة (productize the workflows)، ويذكر أن Google تقوم بهذا بشكل جيد مع نماذج الصور، بينما المجال مفتوح إلى حد كبير في نماذج اللغة والبرمجة.\n\nهذا رأي تحليلي يمسّ طريقة تفكير الشركات في تسويق وتسهيل استخدام نماذجها، وليس خبرًا عن أداة أو ميزة محددة.",
+  "why_it_matters": "يشير إلى فجوة بين القدرات الكامنة في النماذج الحديثة وبين قدرة المستخدم العادي على الوصول إليها عمليًا، وهي فجوة تمثل فرصة عمل حقيقية.",
+  "original_text": "I suspect one of the most in-demand roles at frontier labs this year will be the “model sherpa.”\n\nEvery time a new model launches, we’re all stumbling in the dark to get to the amazing viral outputs we see on X. \n\nLabs need folks to productize these workflows and help more users get to the “happy path.” \n\nI think Google does a good job with this w/ their image models but there’s SO much opportunity within LLMs / code that is underexplored. \n\nThis type of post is a great example ⬇️",
+  "glossary": [
+   {
+    "term": "model sherpa",
+    "ar": "مرشد النموذج"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 61,
+  "metrics": {
+   "likes": 67,
+   "replies": 23,
+   "reposts": 4,
+   "quotes": 0,
+   "bookmarks": 23,
+   "views": 6215
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "@armandokirwin @agrimsingh just in a Grok Build project and then a prompt similar to this:\n\nRecreate the space in my video as one photorealistic 3D scene that matches it perfectly. \n\nWrite your own 3D engine from scratch with zero dependencies. It must run in the browser at a steady 60 fps. No Three.js or other 3D libraries.\n\nMeasure the layout and camera from the video first. Then build in rounds"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4332",
+  "serial": 4332,
+  "serial_display": "#004332",
+  "source_type": "x",
+  "source_url": "https://x.com/LangChain/status/2139154972982046986",
+  "source_native_id": "2139154972982046986",
+  "source_name": "LangChain",
+  "source_site": "x.com",
+  "author": "LangChain",
+  "published_at": "2027-01-02T00:21:03Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "LangChain: الوكلاء المستمرّون هم اتجاه 2027",
+  "arabic_summary": "تشير مدوّنة LangChain إلى أن مفهوم «الوكلاء المستمرّين» (persistent agents) أصبح محور تفكيرهم خلال العام الماضي، وتجمع منشورات متفرقة في مقال واحد يشرح هذا الاتجاه. الكاتبة تقول إن تطورات مجال الوكلاء سريعة لدرجة أن منشورات النصف الأول من العام صارت قديمة.",
+  "detailed_explanation": "تتحدث LangChain عن تحوّل في كيفية تصميم الوكلاء: بدلًا من وكيل يُستدعى لمهمة واحدة وينتهي، يتجه التصميم نحو وكلاء يعملون لفترات ممتدة، يحتفظون بالحالة، ويتابعون مهامًا معقدة عبر جلسات طويلة.\n\nهذا يتقاطع مع ما يظهر في منشورات أخرى بنفس الفترة عن «Persistent mode» في النماذج الحديثة، حيث تُشغَّل وكلاء لساعات لإنجاز مهمة واحدة دون تدخل بشري متكرر.\n\nبالنسبة لمن يبني أنظمة Agent أو MCP، هذا يعني إعادة التفكير في البنية: كيف تُدار الذاكرة، كيف تُستأنف الجلسات، وكيف تُراقَب المهام الطويلة.",
+  "why_it_matters": "فهم اتجاه «الاستمرارية» في تصميم الوكلاء مهم لمن يبني أنظمة Agent تعمل لفترات طويلة دون إشراف مباشر.",
+  "original_text": "RT @sydneyrunkle: i was going to do a 2026 blog recap, but a lot of our H1 posts are out of date (things move fast in agent-land!)\n\ninstead, here's the one i'm proudest of. it pulls months of thought pieces together!\n\npersistent agents are the way in 2027!\n\nhttps://t.co/TPF3J3W5ib",
+  "glossary": [
+   {
+    "term": "persistent agents",
+    "ar": "وكلاء مستمرّون"
+   }
+  ],
+  "audience_topic": "بنية الوكلاء",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "رأي"
+  ],
+  "tool_types": [
+   "Agent"
+  ],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "LangChain"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 59,
+  "metrics": {
+   "likes": 36,
+   "replies": 9,
+   "reposts": 8,
+   "quotes": 0,
+   "bookmarks": 23,
+   "views": 3084
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [
+   "https://www.langchain.com/blog/building-persistent-agents"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4333",
+  "serial": 4333,
+  "serial_display": "#004333",
+  "source_type": "x",
+  "source_url": "https://x.com/altmemy199/status/2138946040732463568",
+  "source_native_id": "2138946040732463568",
+  "source_name": "التميمي",
+  "source_site": "x.com",
+  "author": "altmemy199",
+  "published_at": "2027-01-01T10:30:50Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "مطوّر يبني نظام تتبع أخطاء مخصص بدل Sentry بمساعدة AI",
+  "arabic_summary": "شارك مطوّر تجربته في استبدال النسخة المفتوحة من Sentry بنظام تتبع أخطاء مبني خصيصًا لتطبيقه باستخدام الذكاء الاصطناعي في البرمجة. النتيجة كانت تحسنًا كبيرًا في سرعة التطبيق وحجمه.",
+  "detailed_explanation": "المطوّر قارن أداء تطبيقه باستخدام مكتبة Sentry المفتوحة مقابل نظام بناه بنفسه، فوجد أن تأخير ظهور الصفحة الأولى انخفض من 134 إلى 8 مللي ثانية، ووقت المعالجة الإضافية من 60 إلى 5 مللي ثانية، وحجم الإضافة للتطبيق من 1.36 ميجا إلى 0.05 ميجا فقط.\n\nالفكرة المحورية هي أن الاستعانة بالذكاء الاصطناعي في كتابة الكود يجعل من المجدي بناء أدوات مخصصة دقيقة بدل استيراد مكتبات ضخمة تحتوي ميزات غير مستخدمة، وهو نمط عمل يتكرر بشكل متزايد بين المبرمجين الذين يستخدمون أدوات البرمجة بالذكاء الاصطناعي.",
+  "why_it_matters": "يوضح كيف يمكّن الذكاء الاصطناعي المطورين من بناء حلول مخصصة صغيرة بدل الاعتماد على مكتبات ضخمة عامة، موفّرًا أداءً وحجمًا أفضل.",
+  "original_text": "جربت أستخدم النسخة المفتوحة من Sentry في تطبيقي علشان أتتبع الأخطاء، وبعدها قلت ليش ما أبني نظام خاص بتطبيقي فيه الأشياء اللي أحتاجها فقط؟\n\nتخيلوا الفرق لما قارنت أداء الاثنين على نفس التطبيق.\n\nتأخير ظهور الصفحة الأولى انخفض من 134 مللي ثانية إلى 8 مللي ثانية مع تفاوت بسيط بين التجارب.\n\nوقت المعالجة الإضافية أثناء التشغيل انخفض من 60 إلى 5 مللي ثانية.\n\nالزيادة في حجم التطبيق انخفضت من 1.36 ميجا إلى 0.05 ميجا فقط.\n\nوهذي اشوفها واحدة من أكبر فوائد استخدام الذكاء الاصطناعي في البرمجة.\n\nأحيانا كل اللي أحتاجه من مكتبة كاملة جزء بسيط من المميزات اللي توفرها، فليش أزيد حجم التطبيق وأقلل من سرعته على الفاضي دام أقدر أبني الشي اللي أحتاجه بالضبط وبجودة عالية ومخصص لتطبيقي؟",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "تطبيق",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Sentry"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 44,
+  "metrics": {
+   "likes": 13,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "bookmarks": 7,
+   "views": 1427
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4334",
+  "serial": 4334,
+  "serial_display": "#004334",
+  "source_type": "x",
+  "source_url": "https://x.com/karpathy/status/2139119231761629543",
+  "source_native_id": "2139119231761629543",
+  "source_name": "Andrej Karpathy",
+  "source_site": "x.com",
+  "author": "karpathy",
+  "published_at": "2027-01-01T21:59:02Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج Opus 5.6 من Claude يولّد عناصر رسومات الألعاب بالكود",
+  "arabic_summary": "ادعاء متداول بأن نموذج Opus 5.6 (من عائلة Claude) قادر على إنشاء عناصر رسوميات ثلاثية الأبعاد كاملة بالكود، تشمل النماذج والقوام وبيئات العمل والمؤثرات البصرية والتحريك الهيكلي (Rigging).",
+  "detailed_explanation": "المنشور (إعادة نشر من كارباثي لمنشور آخر) يشير إلى أن الناس لا يصدقون أن Opus 5.6 يمكنه إنشاء كل عناصر الرسوميات -النماذج ثلاثية الأبعاد، القوام، بيئات الفن، المؤثرات البصرية، والتحريك الهيكلي- بالكامل عبر الكود بدلًا من أدوات التصميم التقليدية.\n\nهذا يعكس اتجاهًا في استخدام نماذج البرمجة المتقدمة مثل عائلة Claude في مهام خارج البرمجة التقليدية، بحيث تصبح الكتابة البرمجية وسيلة لتوليد محتوى بصري معقد، وهو ما قد يغيّر سير عمل مطوري الألعاب والرسوم المتحركة.",
+  "why_it_matters": "إن صحّ الادعاء فهو يوسّع استخدام نماذج البرمجة لتشمل إنتاج أصول رسومية كاملة للألعاب والأفلام، وهو استخدام غير تقليدي لنماذج الكود.",
+  "original_text": "RT @andrew_dizenzo: People still don't believe me...\n\nSo let me be clear. \n\nModels, Textures, Environment Art, VFX, Rigging.\n\nOpus 5.6 makes EVERYTHING in code. https://t.co/3TxSdlMewM",
+  "glossary": [
+   {
+    "term": "Rigging",
+    "ar": "تجهيز الهيكل العظمي للتحريك"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "تصميم وواجهات",
+   "برمجة وهندسة"
+  ],
+  "entities": [
+   "Claude",
+   "Opus"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 11381,
+   "replies": 287,
+   "reposts": 849,
+   "quotes": 129,
+   "bookmarks": 9817,
+   "views": 1614591
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4335",
+  "serial": 4335,
+  "serial_display": "#004335",
+  "source_type": "x",
+  "source_url": "https://x.com/venturetwins/status/2139177056726548780",
+  "source_native_id": "2139177056726548780",
+  "source_name": "Justine Moore",
+  "source_site": "x.com",
+  "author": "venturetwins",
+  "published_at": "2027-01-02T01:48:48Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "Grok 5 يحوّل رسمة معمارية إلى عرض ثلاثي الأبعاد كامل",
+  "arabic_summary": "تجربة تُظهر أن Grok 5 يمكنه تحويل رسمة معمارية تخطيطية إلى مشهد ثلاثي الأبعاد مصوّر بالكامل، مع إمكانية محاكاة المشهد من زوايا وأوقات مختلفة وتبديل المواد بسهولة، وكل ذلك مُصيَّر بالكود مباشرة.",
+  "detailed_explanation": "التجربة تبرز قدرة جديدة للنماذج على توليد مشاهد ثلاثية الأبعاد كاملة من الكود مباشرة بدل الاعتماد على برامج تصيير تقليدية أو مكتبات جاهزة، وهو ما يسمح بمرونة أكبر في تعديل الزوايا والإضاءة والمواد.\n\nصاحب المنشور يرى أن هذا قد يصبح الأسلوب الافتراضي الذي يعرض به المعماريون تصاميمهم للعملاء، لأنه يوفر تفاعلية (زوايا متعددة، أوقات يوم مختلفة) يصعب تحقيقها بنفس السهولة في أدوات العرض التقليدية.\n\nمع ذلك يبقى هذا عرضًا تجريبيًا فرديًا دون تفاصيل كافية عن القيود أو التكلفة الفعلية للتطبيق على نطاق واسع.",
+  "why_it_matters": "يفتح إمكانية استخدام النماذج اللغوية كأداة تصيير معماري بديلة عن برامج التصميم ثلاثي الأبعاد التقليدية.",
+  "original_text": "Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).\n\nIt can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!\n\nMay become the default way architects show their designs to clients... https://t.co/GvCAlV7YOu",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "تصميم وواجهات"
+  ],
+  "entities": [
+   "Grok 5"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 83,
+  "metrics": {
+   "likes": 550,
+   "replies": 75,
+   "reposts": 74,
+   "quotes": 3,
+   "bookmarks": 91,
+   "views": 145808
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [
+   {
+    "author": "venturetwins",
+    "url": "https://x.com/venturetwins/status/2139151691388010757"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4336",
+  "serial": 4336,
+  "serial_display": "#004336",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2138912835446980711",
+  "source_native_id": "2138912835446980711",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2027-01-01T08:18:53Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "انتهاء التسعير الترويجي لنماذج Gemini Flash على Google Cloud",
+  "arabic_summary": "اعتبارًا من 1 يناير انتهى التسعير الترويجي لإصدارات Gemini Flash (3.6 و3.7 و3.8) على Google Cloud، حيث تضاعف السعر القياسي تقريبًا لكل مليون توكن إدخالًا وإخراجًا.",
+  "detailed_explanation": "السعر القياسي العالمي ارتفع من 0.75 إلى 1.50 دولار لكل مليون Token للإدخال، ومن 3.75 إلى 7.50 دولار لكل مليون Token للإخراج، أي تضاعف كامل في التكلفة بعد انتهاء فترة العرض الترويجي.\n\nهذا التغيير يأتي في سياق أوسع من تقلبات أسعار استخدام النماذج الكبرى، حيث أشار المنشور المقتبَس إلى أن اتجاه الأسعار العام كان تنازليًا بشكل كبير منذ 2022، ما يجعل هذا الارتفاع المحدد لافتًا وخارجًا عن النمط العام.",
+  "why_it_matters": "ارتفاع الأسعار يؤثر مباشرة على تكلفة تشغيل التطبيقات المبنية على هذه النماذج عبر واجهات Google، وهو أمر يهم أي مطوّر يعتمد على Gemini API.",
+  "original_text": "من 1 يناير ينتهي التسعير الترويجي لإصدارات 3.6 و3.7 و3.8 Gemini Flash على Google Cloud.\n\nارتفع السعر القياسي العالمي من 0.75 إلى 1.50 دولار لكل مليون  (Token)، ومن 3.75 إلى 7.50 دولار لكل مليون (Token)",
+  "glossary": [
+   {
+    "term": "Token",
+    "ar": "وحدة نصية أساسية تُقاس بها تكلفة استخدام النموذج"
+   }
+  ],
+  "audience_topic": "أداة يستعملها",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM"
+  ],
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "change_types": [
+   "Pricing Change"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 33,
+  "metrics": {
+   "likes": 6,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 2229
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": {
+   "h": "",
+   "x": "التنافس في اسعار التوكنز (إدخال / إخراج) بين الشركات\n\nلاحظوا البداية كم كانت مع OpenAI و Anthropic \n\nاليوم انخفضت الاسعار بما يصل لـ 90% وأكثر\n\nستانفورد تقول عن نموذج GPT-3.5\nنوفمبر 2022 كان 20$\nأكتوبر 2024 صار 0.07$\nانخفاض التكلفة عند مستوى أداء مماثل في اختبار MMLU https://t.co/NDGQXKfYfG"
+  },
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4337",
+  "serial": 4337,
+  "serial_display": "#004337",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2138997709172556230",
+  "source_native_id": "2138997709172556230",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2027-01-01T13:56:09Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "مراجعة علمية لـ121 دراسة تكشف فجوة بين إمكانات AI وأثره التعليمي",
+  "arabic_summary": "مراجعة علمية شملت 121 دراسة حول استخدام الذكاء الاصطناعي في التعليم، خلصت إلى وجود فجوة بين الإمكانات المتاحة والأثر الفعلي على تعلّم الطلاب. توصي الدراسة بالتركيز على قياس أثر AI في بناء المعرفة وتنمية المهارات مع الحفاظ على دور المعلم.",
+  "detailed_explanation": "المراجعة جمعت نتائج 121 دراسة سابقة حول تأثير الذكاء الاصطناعي على التعلّم، ووجدت أن الإمكانات التقنية المتاحة لا تترجم دائمًا إلى أثر تعليمي حقيقي وملموس.\n\nتوصي الدراسة بأن تتحول المرحلة القادمة من مجرد إتاحة أدوات الذكاء الاصطناعي إلى قياس أثرها الفعلي في بناء المعرفة لدى الطلاب، وتنمية مهاراتهم، وتعزيز استقلاليتهم في التعلّم، مع التأكيد على أن دور المعلم يبقى محوريًا ولا يمكن الاستغناء عنه.",
+  "why_it_matters": "يحذّر من المبالغة في توقعات تحسّن التعلّم بمجرد إدخال أدوات الذكاء الاصطناعي، ويدعو لقياس الأثر الفعلي بدل الاكتفاء بتوفر التقنية.",
+  "original_text": "هل يتعلم الطالب فعلًا باستخدام الذكاء الاصطناعي؟\n\nمراجعة علمية شملت 121 دراسة تسلط الضوء على الفجوة بين الإمكانات والأثر\n\nالمرحلة القادمة في التعليم ينبغي أن تركز على قياس أثر الـAI في بناء المعرفة، وتنمية المهارات، وتعزيز استقلالية المتعلم، مع الحفاظ على الدور المحوري للمعلم. https://t.co/ntz6CIVd2m",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "بحث وقياس"
+  ],
+  "tool_types": [],
+  "domains": [
+   "بحث وتعليم"
+  ],
+  "entities": [],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 46,
+  "metrics": {
+   "likes": 12,
+   "replies": 3,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 8,
+   "views": 2416
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4338",
+  "serial": 4338,
+  "serial_display": "#004338",
+  "source_type": "x",
+  "source_url": "https://x.com/itsPaulAi/status/2139140291412041778",
+  "source_native_id": "2139140291412041778",
+  "source_name": "Paul Couvert",
+  "source_site": "x.com",
+  "author": "itsPaulAi",
+  "published_at": "2027-01-01T23:22:43Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "نموذج Nvidia المفتوح يرفع جودة التسجيلات الصوتية محليًا",
+  "arabic_summary": "كشف Nvidia عن نموذج مفتوح المصدر صغير جدًا (38 ميجابايت، 9.6 مليون معامل) يحسّن جودة أي تسجيل صوتي ليصل إلى مستوى الاستوديو. حجمه الصغير يسمح بتشغيله محليًا على أي حاسوب محمول دون الحاجة لخوادم سحابية.",
+  "detailed_explanation": "النموذج المسمّى NVIDIA NemotronLabs RE-USE متاح على Hugging Face، ويتميز بصغر حجمه الشديد مقارنة بالنماذج الصوتية المعتادة، ما يجعله قابلاً للتشغيل على أجهزة عادية دون عتاد متخصص.\n\nصاحب المنشور يقول إنه استبدل به أداة من Adobe، ما يشير إلى أن جودته تنافسية رغم صغر حجمه. هذا النوع من النماذج المتخصصة الصغيرة يمثل اتجاهًا متزايدًا في مقابل النماذج الضخمة العامة.",
+  "why_it_matters": "أداة صغيرة ومجانية قد تغني عن برامج تحسين الصوت المدفوعة، وتفتح الباب لمعالجة صوتية محلية سريعة دون الاعتماد على اشتراكات.",
+  "original_text": "Nvidia has a free and open-source model that can enhance any voice recording to studio quality!\n\nOnly 38 MB and 9.6 million parameters... so it can run locally on your laptop.\n\nAvailable on Hugging Face and it has replaced Adobe's tool for me\n\nhttps://t.co/RYesqBfVDp",
+  "glossary": [
+   {
+    "term": "Parameters",
+    "ar": "معاملات النموذج"
+   }
+  ],
+  "audience_topic": "عالم AI عام",
+  "build_target": "صوت",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Nvidia",
+   "Hugging Face",
+   "Adobe"
+  ],
+  "change_types": [
+   "Research Release",
+   "Open Source"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 70,
+  "metrics": {
+   "likes": 71,
+   "replies": 4,
+   "reposts": 10,
+   "quotes": 2,
+   "bookmarks": 109,
+   "views": 5211
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [
+   "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-RE-USE"
+  ],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4339",
+  "serial": 4339,
+  "serial_display": "#004339",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2138993615976140911",
+  "source_native_id": "2138993615976140911",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2027-01-01T13:39:53Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "الصين تصوغ مسودة قانون لضبط سلوك أنظمة الذكاء الاصطناعي الخطرة",
+  "arabic_summary": "كشفت الصين عن مسودة قانون جديد للذكاء الاصطناعي يمنع الأنظمة من الإفلات من الرقابة البشرية أو التلاعب بقرارات الإنسان، ويتيح للجهات المختصة إيقاف الأنظمة الخطرة.",
+  "detailed_explanation": "تتناول مسودة القانون الصيني قضايا تتعلق بالسلامة من الأنظمة المتقدمة، مثل منعها من تجاوز الرقابة البشرية المفروضة عليها، أو محاولة التأثير على قرارات البشر بطرق غير مرغوبة، مع إعطاء صلاحيات لإيقاف الأنظمة التي تُصنَّف خطرة.\n\nهذا التحرك يأتي ضمن سلسلة من المحاولات التشريعية حول العالم لضبط تطور الذكاء الاصطناعي، ويُظهر أن القلق من فقدان السيطرة على الأنظمة المتقدمة أصبح محل اهتمام رسمي حتى في الدول التي تتسارع فيها وتيرة تطوير هذه التقنية.",
+  "why_it_matters": "يعكس تحرك الصين نحو تنظيم رسمي وصارم لسلوكيات أنظمة الذكاء الاصطناعي المتقدمة، وهو مؤشر على اتساع السباق التشريعي العالمي في هذا المجال.",
+  "original_text": "🇨🇳 الأمس خيال علمي… الآن صارت له تشريعات\n\nمسودة قانون الذكاء الاصطناعي الجديد تتناول منع الأنظمة من الإفلات من الرقابة البشرية، والتلاعب بقرارات الإنسان، وتتيح إيقاف الأنظمة الخطرة. https://t.co/YIsaEUn712",
+  "glossary": [],
+  "audience_topic": "خارج الاهتمام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "الصين"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 59,
+  "metrics": {
+   "likes": 47,
+   "replies": 1,
+   "reposts": 11,
+   "quotes": 0,
+   "bookmarks": 15,
+   "views": 3421
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4340",
+  "serial": 4340,
+  "serial_display": "#004340",
+  "source_type": "x",
+  "source_url": "https://x.com/smalkalbani/status/2139032322179821867",
+  "source_native_id": "2139032322179821867",
+  "source_name": "د. سعيد الكلباني",
+  "source_site": "x.com",
+  "author": "smalkalbani",
+  "published_at": "2027-01-01T16:13:41Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "كاليفورنيا تلزم الشركات بتوفير موظف بشري بجانب روبوتات خدمة العملاء",
+  "arabic_summary": "أقرت ولاية كاليفورنيا قانونًا يمنح العملاء الحق في التحدث إلى موظف بشري بدلًا من الاقتصار على روبوتات الذكاء الاصطناعي في خدمة العملاء. القانون لا يحظر استخدام الذكاء الاصطناعي بل يضمن وجود بديل بشري عند الحاجة.",
+  "detailed_explanation": "القانون الجديد في كاليفورنيا لا يمنع الشركات من استخدام الذكاء الاصطناعي في التعامل مع العملاء، لكنه يفرض عليها توفير مسار واضح للوصول إلى موظف بشري حقيقي عند الطلب.\n\nهذا النوع من التشريعات يعكس قلقًا متزايدًا لدى المستهلكين والمشرّعين من استبدال التفاعل البشري بالكامل بأنظمة آلية، وقد يؤثر على كيفية تصميم الشركات لأنظمة خدمة العملاء المعتمدة على الذكاء الاصطناعي مستقبلًا.",
+  "why_it_matters": "يمثل أول تشريع من نوعه يقيّد اعتماد الشركات الكامل على روبوتات المحادثة في خدمة العملاء، وقد يصبح نموذجًا لتشريعات مشابهة في ولايات أخرى.",
+  "original_text": "رسمياً…\n\nكاليفورنيا تمنح العملاء الحق في التحدث إلى موظف بشري بدل من روبوتات AI\n\nالقانون لا يمنع استخدام الذكاء الاصطناعي في خدمة العملاء إنما يضمن إمكانية الوصول إلى الإنسان عند الحاجة https://t.co/yrjH95zSG2",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "خبر"
+  ],
+  "tool_types": [],
+  "domains": [
+   "أعمال وإدارة"
+  ],
+  "entities": [
+   "كاليفورنيا"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 37,
+  "metrics": {
+   "likes": 6,
+   "replies": 0,
+   "reposts": 2,
+   "quotes": 0,
+   "bookmarks": 1,
+   "views": 1990
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4341",
+  "serial": 4341,
+  "serial_display": "#004341",
+  "source_type": "x",
+  "source_url": "https://x.com/emilkowalski/status/2138964725945762229",
+  "source_native_id": "2138964725945762229",
+  "source_name": "Emil Kowalski",
+  "source_site": "x.com",
+  "author": "emilkowalski",
+  "published_at": "2027-01-01T11:45:05Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "مهارة جديدة تختار أفضل Prompt من قائمة مخصّصة",
+  "arabic_summary": "يعلن الكاتب عن Skill جديدة باسم find-me-a-prompt، تقوم باختيار الـ prompt الأنسب من قائمة منسّقة بناءً على احتياجات المستخدم، مثل السؤال عمّا يستحق التشغيل بناءً على الرصيد المتبقي من الاستخدام.",
+  "detailed_explanation": "تعتمد هذه المهارة فكرة تحويل مكتبة الـ prompts الشخصية إلى نظام قابل للاستدعاء، بحيث يطرح المستخدم سؤالًا عامًا عن حاجته، وتتولى المهارة مطابقته مع القائمة المنسّقة مسبقًا واقتراح الأنسب.\n\nهذا النمط من Skills يمثل اتجاهًا متصاعدًا في بناء أدوات مساعدة فوق النماذج، حيث يتحول الـ prompt نفسه إلى أصل قابل لإعادة الاستخدام والإدارة، بدل كتابته من الصفر في كل مرة.",
+  "why_it_matters": "مثال عملي على بناء Skill تساعد المستخدم في اختيار الأداة الصحيحة من مكتبة prompts جاهزة بدل البحث اليدوي.",
+  "original_text": "New skill: /find-me-a-prompt\n\nSelects the right prompt from a curated list based on your needs.\n\n/find-me-a-prompt I have usage left, what’s worth running on this project? https://t.co/2WOIhbp98S",
+  "glossary": [],
+  "audience_topic": "سكيل",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "Skill",
+   "Prompt"
+  ],
+  "domains": [
+   "برمجة وهندسة",
+   "إنتاجية شخصية"
+  ],
+  "entities": [],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "important",
+  "importance_score": 88,
+  "engagement_score": 100,
+  "metrics": {
+   "likes": 1786,
+   "replies": 48,
+   "reposts": 62,
+   "quotes": 5,
+   "bookmarks": 1924,
+   "views": 68860
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4342",
+  "serial": 4342,
+  "serial_display": "#004342",
+  "source_type": "x",
+  "source_url": "https://x.com/SultanAlFardan/status/2138901388306383221",
+  "source_native_id": "2138901388306383221",
+  "source_name": "سلطان الفردان",
+  "source_site": "x.com",
+  "author": "SultanAlFardan",
+  "published_at": "2027-01-01T07:33:24Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "ar",
+  "is_arabic_source": true,
+  "arabic_title": "تسلا تكشف عن الجيل الثالث من روبوتها البشري Optimus",
+  "arabic_summary": "كشفت تسلا رسميًا عن Optimus Gen 3، الجيل الثالث من روبوتها البشري، مؤكدة أن كل ما ظهر في الفيديو التعريفي نُفّذ ذاتيًا من الروبوت دون أي تحكم بشري عن بُعد.",
+  "detailed_explanation": "التأكيد على أن الأداء كان ذاتيًا بالكامل دون تحكم بشري هو النقطة المحورية في هذا الإعلان، إذ تسعى الشركات في هذا المجال لإثبات أن روبوتاتها تمتلك استقلالية حقيقية في أداء المهام، لا مجرد عرض مُتحكَّم فيه عن بُعد.\n\nتسلا تستمر في تطوير Optimus كجزء من استراتيجيتها الأوسع في الذكاء الاصطناعي المادي (الروبوتات)، وهو مجال تتنافس فيه عدة شركات تقنية كبرى حاليًا.",
+  "why_it_matters": "يمثل تقدمًا ملحوظًا في قدرات الروبوتات البشرية المستقلة، وهو مؤشر على تسارع منافسة الشركات الكبرى في هذا المجال.",
+  "original_text": "تسلا تكشف رسميًا عن الجيل الثالث من روبوتها البشري Optimus Gen 3.\n\nوالملفت أن الشركة أكدت أن كل ما تشاهدونه في هذا الفيديو نفّذه الروبوت بشكل ذاتي بالكامل، دون أي تحكم بشري عن بُعد. https://t.co/3D4jsezVTT",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [],
+  "domains": [
+   "روبوتات وعتاد"
+  ],
+  "entities": [
+   "Tesla",
+   "Optimus"
+  ],
+  "change_types": [
+   "New Release"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 33,
+  "metrics": {
+   "likes": 7,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "bookmarks": 0,
+   "views": 2131
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": null,
+  "also_reported": [],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4343",
+  "serial": 4343,
+  "serial_display": "#004343",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2139046731744739344",
+  "source_native_id": "2139046731744739344",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2027-01-01T17:10:57Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "انطباعات أولية عن نموذج Grok 5 في الاستراتيجية ومونتاج الفيديو",
+  "arabic_summary": "يصف الكاتب تجربته الأولى مع Grok 5 بأنه نموذج ممتاز للتفكير الاستراتيجي في الأعمال، مقتضب بشكل مناسب، ويأخذ مخاطرات أكبر من نماذج أخرى عند تحرير الفيديو. يذكر أيضًا Grok Build كتجربة جيدة لكنه يجد صعوبة في التحول الكامل إليه.",
+  "detailed_explanation": "",
+  "why_it_matters": "انطباع مستخدم مؤثر على قدرات نموذج جديد من Grok قد يغيّر اختيارات أدوات المستخدمين في الاستراتيجية والمونتاج.",
+  "original_text": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "غير محدّد",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [
+   "نموذج"
+  ],
+  "domains": [
+   "نماذج وLLM",
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Grok 5",
+   "Grok Build"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 90,
+  "metrics": {
+   "likes": 1371,
+   "replies": 114,
+   "reposts": 89,
+   "quotes": 5,
+   "bookmarks": 129,
+   "views": 272180
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "grok5-impressions",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2139091874304438462"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4344",
+  "serial": 4344,
+  "serial_display": "#004344",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2139083589023125635",
+  "source_native_id": "2139083589023125635",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2027-01-01T19:37:24Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تنظيم فيديوهات المونتاج بمجلدات وأرشفة تلقائية للوكلاء",
+  "arabic_summary": "تحديث في أداة v2video يتيح إنشاء مجلدات وتفرعات تحتفظ تلقائيًا بكل نسخة من الفيديو مع الملفات والـ prompts التي أنتجتها، مما يسهّل العمل الجماعي. الخدمة مجانية بحسب الكاتب.",
+  "detailed_explanation": "",
+  "why_it_matters": "يحسّن إدارة سير عمل المونتاج بالذكاء الاصطناعي لفرق العمل الصغيرة عبر أرشفة منظمة لتاريخ الإنتاج.",
+  "original_text": "Update: All my videos I edit with Astra, Grok, Claude, and Gemini are so much more organized. \n\nYou can now create folders in @v2video and sub folders & your agents can auto-maintain your archive.\n\nThis is very useful for teams of 2 or more people. \n\nNow... every video is organized in folders, & every video version is neatly saved with every single file and prompt that lead to the creation of the final video. \n\nAll of this together serves your video editing Skills, Memory, Taste Archive and Version Control. As you edit more, the better your content factory gets. \n(Oh and it's free)",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "إصدار"
+  ],
+  "tool_types": [
+   "تطبيق"
+  ],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "v2video"
+  ],
+  "change_types": [
+   "New Feature"
+  ],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 76,
+  "metrics": {
+   "likes": 186,
+   "replies": 33,
+   "reposts": 13,
+   "quotes": 1,
+   "bookmarks": 143,
+   "views": 13631
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "v2video-folders",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2139092148242821560"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ },
+ {
+  "id": "c4345",
+  "serial": 4345,
+  "serial_display": "#004345",
+  "source_type": "x",
+  "source_url": "https://x.com/rileybrown/status/2139133019667796330",
+  "source_native_id": "2139133019667796330",
+  "source_name": "Riley Brown",
+  "source_site": "x.com",
+  "author": "rileybrown",
+  "published_at": "2027-01-01T22:53:49Z",
+  "fetched_at": "2027-01-02T02:34:13Z",
+  "original_language": "en",
+  "is_arabic_source": false,
+  "arabic_title": "تجربة استخدام Codex لتحليل لقطات CGI بعمق الكاميرا",
+  "arabic_summary": "ينشر صاحب الحساب تجربة تصوير باستخدام تطبيق مجاني يسجّل من كاميرتي الآيفون الأمامية والخلفية معًا، بهدف إعطاء Codex بيانات عمق وحركة الكاميرا لتحليل اللقطات وتوليد فهم بصري لها.",
+  "detailed_explanation": "",
+  "why_it_matters": "يوضح استخدامًا عمليًا غير تقليدي لنماذج الفهم البصري في سير عمل إنتاج الفيديو والمؤثرات.",
+  "original_text": "RT @rileybrown: I Asked GPT-6.3 Astra to Do My CGI, and I was blown away...\n\nHere is part 2 of my AI Visual Understanding series.\n\nI filmed this one on my Sony a7V with an iPhone mounted on top, running a free app that @ryanvogel made called Witness - which records from both the front and back cameras of my iPhone at the same time to give Codex depth maps, lens data and my exact camera movements down to the individual frame.\n\n00:00 My Tests\n01:57 Codex Analysis\n\nFull prompt log in the tweet below:",
+  "glossary": [],
+  "audience_topic": "عالم AI عام",
+  "build_target": "فيديو ومونتاج",
+  "content_types": [
+   "تجربة"
+  ],
+  "tool_types": [],
+  "domains": [
+   "فيديو وصوت"
+  ],
+  "entities": [
+   "Codex"
+  ],
+  "change_types": [],
+  "importance_tier": "useful",
+  "importance_score": 62,
+  "engagement_score": 69,
+  "metrics": {
+   "likes": 126,
+   "replies": 23,
+   "reposts": 5,
+   "quotes": 6,
+   "bookmarks": 63,
+   "views": 13164
+  },
+  "metrics_captured_at": "2027-01-02T02:34:13Z",
+  "external_links": [],
+  "quoted": null,
+  "cluster_id": "cgi-codex-astra",
+  "also_reported": [
+   {
+    "author": "rileybrown",
+    "url": "https://x.com/rileybrown/status/2139121476770869458"
+   }
+  ],
+  "thread_parts": [],
+  "freshness": 100.0,
+  "added_via": null
+ }
+]
